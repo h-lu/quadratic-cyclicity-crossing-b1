@@ -6,6 +6,8 @@ Haibo Lu · Shanghai Institute of Technology
 
 [Read the paper (PDF, 37 pages)](output/pdf/crossing.pdf) · [Download the reproduction ZIP](output/reproduction.zip) · [Build and verification guide](README.md)
 
+**Cite this version:** Lu, H. (2026). *Cyclicity across a line of equilibria at infinity in quadratic systems* (v1). Zenodo. [10.5281/zenodo.25139914](https://doi.org/10.5281/zenodo.25139914).
+
 ## What the paper proves
 
 The quadratic center family is $\dot x=-y+B_0 x^2$, $\dot y=x(1+y)$. Its outer period-annulus boundary gives the elliptic graphic $I_{6b}^1$ for $1/2<B_0<1$, the critical graphic $DI_{2b}$ at $B_0=1$, and the saddle graphic $I_{14}^1$ for $B_0>1$.
