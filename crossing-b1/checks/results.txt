@@ -1,0 +1,71 @@
+Running checks/identities.py
+ok marked conic and orientation
+ok two shear Jacobians
+ok time and space normalization
+ok reciprocal height and horizontal velocity
+ok full rational energy equation, including cubic term
+ok energy derivatives on each branch
+ok right chart and coefficient rank
+ok right chart moment gap
+ok zero energy and cancellation on the regular arc
+ok fixed k and nullcline
+ok variation in the five-parameter chart
+ok zero moment and three-term displacement for comparable turns
+ok scaled second variation and cancellation of the autonomous part
+ok turn and fixed-height derivatives for variation-bounds.md
+ok equatorial scaling and limiting speed
+ok profile and rational-field integrand
+Symbolic identities passed. No analytic bound is inferred by this test.
+Running checks/edge_identities.py
+ok matched cubic and two regularized integrands
+ok equilibrium product
+ok cubic integral coefficient -19
+ok limiting speed, moment and endpoint cancellation
+ok linear term in H and the 17/9 correction
+ok moving elliptic limit and its four test energies
+Edge identities passed. Analytic estimates are proved separately.
+Running checks/transition_bounds.py
+0.2485582316533990 < b_dagger < 0.2485582316533991
+0.6108870577108571 < b_c      < 0.6108870577108572
+Three sign tests +,-,+ on -1/32 <= b <= 3/10 checked.
+Endpoint polynomial from both integrals and the selected field verified.
+Running checks/witness.py
+W1: normalized displacement error < 1/1000
+h = 10^-12, B = 1, k = 10^-36, d = 10^-120
+  z = 1/32, sign +, limiting margin >= 6893/7680
+  z =  1/2, sign -, limiting margin >= 8/15
+  z =    2, sign +, limiting margin >= 68/105
+  z = 72/25, sign -, limiting margin >= 10914/15625
+Coefficient distance < 2k, spherical Hausdorff estimate < 50h
+Rational inequalities passed. Analytic arguments are in witness.md.
+Running checks/right_witness.py
+R3: normalized displacement error < 2^-400
+h = 2^-128, B = 17/16, k = 0, d = 2^-1280
+  z = 2^-64, sign +, first-order margin >= 4722366465277459169281/37778931862957161709568
+  z = 2^0, sign -, first-order margin >= 12
+  z = 2^32, sign +, first-order margin >= 64424509441/8
+Coefficient distance <= 2d, spherical Hausdorff estimate < 50*2^-48
+Rational inequalities passed. Analytic arguments are in right-witness.md.
+Running checks/edge_values.py
+Numerical diagnostics only
+bc = 0.610887057710857191  17*bc^2/9 = 0.7049012170818532
+h       b*(h)                (b*(h)-bc)/h     sign at bc
+1e-2   0.617845038212744084  0.6957980501887   +
+1e-3   0.611591007650628069  0.7039499397709   +
+1e-4   0.610957538254944724  0.7048054408753   +
+Two evaluations and a precision change agree to absolute 1e-26.
+Running checks/flow.py
+Numerical shooting only, h=0.005. Splits are (t_R+ - t_R-)/(d h^2).
+  b=0.20, z=0.02: +0.1306069627
+  b=0.20, z=0.6: -1.2191651108
+  b=0.20, z=2.4: +1.4711984142
+  b=0.20, z=6: -1.1205671303
+  b=0.20, separatrices: -8.2625927158
+  b=0.20, exponent gap / (d h): +7.1688339359
+  b=0.25, separatrices: -0.5139631015
+  b=0.25, exponent gap / (d h): +5.0150000000
+  b=0.255, separatrices: -0.1267381471
+  b=0.255, exponent gap / (d h): +4.8272663163
+  b=0.26, separatrices: +0.2180801496
+  b=0.26, exponent gap / (d h): +4.6436378478
+Two discretizations agree within 1e-12. No rigorous ODE error bound.

@@ -1,0 +1,298 @@
+\section{A displacement function for the complete graphic}\label{sec:return}
+
+To count cycles near the complete graphic, we need a single
+displacement function that remains valid across \(B_0=1\).
+We first normalize the field, keeping all directions of perturbation
+at the critical value. We then show that each cycle in a sufficiently
+small tube has a unique turn near infinity. The two branches from
+this turn satisfy scalar equations in which the contribution of \(d\)
+is explicit.
+
+\subsection{Normalization and the marked graphic}
+
+The equilibrium near the origin is simple. We translate it to the
+origin and apply the linear change of coordinates
+\((\widehat x,\widehat y)=(x+u y,y+v x)\).
+We want the coefficients of \(\widehat x\widehat y\) in
+\(\dot{\widehat x}\) and of \(\widehat y\) in \(\dot{\widehat y}\)
+to vanish. At \eqref{base} their Jacobian with respect to \((u,v)\) is
+\[
+ \begin{pmatrix}1-2B_0&0\\ -1&-1\end{pmatrix}.
+\]
+Since this matrix is invertible near \(B_0=1\), we can choose
+\((u,v)\) to set both coefficients to zero. Denote the coefficient
+of \(\widehat y\) in \(\dot{\widehat x}\) by \(l\), and those of
+\(\widehat x,\widehat x\widehat y\) in \(\dot{\widehat y}\) by
+\(n,j\), respectively. We rescale space and time by
+\[
+ \omega=\sqrt{-ln},\qquad \widehat x=(\omega/j)x,\quad
+ \widehat y=(n/j)y,\qquad
+ \text{new time}=\omega\,\text{old time}.
+\]
+The resulting field has the form \eqref{slice}. The normalization
+depends smoothly on the coefficients near \(X_1\) and fixes each
+member of \eqref{base} there.
+
+To extend each affine map to the disk, we apply its homogeneous
+matrix and normalize the image to unit length. These extensions
+converge uniformly to the identity as the coefficients tend to
+those of \(X_1\). The normalization thus preserves convergence to
+the marked graphic. Analytic conjugacy also preserves the
+multiplicities of limit cycles. Hence the bounds in this chart
+apply to every nearby quadratic field with the parameters of its
+normalized representative, after shrinking the neighborhoods if
+necessary.
+
+Along the parabola \eqref{graphic} the field is tangent and
+\(\dot x=x^2/2+1/(2B_0)>0\). Both ends approach \(N\).
+In the chart \((v,t)=(-x/(1+y),1/(1+y))\) the field
+\eqref{base}, multiplied by \(t\), becomes
+\[
+ v'=t(1-t)+(1-B_0)v^2,\qquad t'=tv.
+\]
+At \(B_0=1\) the entire equator consists of singular points,
+since the homogeneous quadratic part is then radial.
+The sets \(\Gamma_{B_0}\) depend continuously on \(B_0\) in
+Hausdorff distance. Indeed the two ends of the parabola
+approach \(N\) uniformly for \(B_0\) in a compact subinterval of
+\((1/2,\infty)\).
+
+In the same chart, the unscaled field \eqref{slice} satisfies
+\begin{equation}\label{eq:vt}
+ \dot t=v-dv^2-\mu(1-t)^2,\qquad
+ t\dot v=v\dot t+t(1-t)-m(1-t)^2-Bv^2+atv .
+\end{equation}
+For \(0\le t\le 3\) let \(\eta=\eta(t)\) be the small solution of
+\(\eta-d\eta^2=\mu(1-t)^2\), and put
+\[
+ \ell=1-2d\eta,\qquad j=d/\ell,\qquad w=v-\eta,\qquad E=w^2/2 .
+\]
+Then \(\dot t=\ell w(1-jw)\). We work with \(|v|\le 3\), where
+\(\ell>0,\ 1-jw>0\) for all sufficiently small perturbations.
+Thus turns can occur only on \(w=0\).
+
+\step{The energy equation.}
+Since \(\ell(1-jw)>0\), we can rescale time by a positive factor
+so that the derivative of \(t\) is \(w\). We call
+\(u=|w|=\sqrt{2E}\) the speed in this time variable.
+On both branches \(w=\ee u,\ \ee=\pm1\), we take \(t\) to be
+increasing. Thus we follow the positive branch forward in time
+and the negative branch backward. Define
+\begin{equation}\label{coeff}
+ \begin{aligned}
+ C_0&=t(1-t)-m(1-t)^2-B\eta^2+at\eta,&
+ C_1&=at-2B\eta,\\
+ A&=C_0/\ell,& P&=\eta-t\eta'+(C_1+jC_0)/\ell,\\
+ \lambda(t)&=1+(-B+jC_1+j^2 C_0)/\ell,&
+ c(t)&=(1-\lambda(t))/\ell .
+ \end{aligned}
+\end{equation}
+We write \(\lambda=\lambda(0)\) when no argument is given.
+By division in \eqref{eq:vt} we obtain
+\begin{equation}\label{eq:f}
+ \frac{\dd E}{\dd\log t}=f_\ee(t,E)
+ = A(t)+2\lambda(t)E+\ee P(t)u
+       -\ee d\,\frac{c(t)u^3}{1-\ee j(t)u}.
+\end{equation}
+Before division the right-hand side is
+\(w(\eta+w-t\eta')+(C_0+C_1 w-Bw^2)/(\ell(1-jw))\).
+We have \(A(0)=k,\ A(1)=0\), and at a turn
+\(\ddot t=\ell^2 A(t)/t\).
+
+\step{The unperturbed annulus.}
+For \(a=m=\mu=d=0\) the function
+\begin{equation}\label{eq:energy}
+ t^{-2r}E-U(t),\qquad
+ U(t)=\frac{t^p}{p}\left(1-\frac tR\right)
+\end{equation}
+is constant along orbits in \(t>0\). Indeed \(U'=t^{p-1}(1-t)\). Levels
+between \(-U(1)\) and zero are ovals. We take the zero level
+of \eqref{eq:energy} in \(t>0\) and then take its closure in the
+Poincar\'e disk. In the \((v,t)\)-chart this closure is
+\[
+ v=\pm\rho_B(t),\qquad
+ \rho_B(t)=\sqrt{\frac{2t}{p}\left(1-\frac{t}{R}\right)}
+ \quad(0\le t\le R).
+\]
+The part with \(t>0\) is the parabola in \eqref{graphic} with
+\(B_0=B\). Its closure adds only \((v,t)=(0,0)\), the point \(N\).
+For \(B>1\) both terms in \eqref{eq:energy} tend to zero as
+\(t\downarrow0\) for bounded \(E\). Extending the first integral
+before taking its zero level would therefore include the entire
+segment of the equator in this chart. For \(1/2<B<1\) the factor
+\(t^{-2r}\) is singular at zero.
+
+As the level tends to zero, the left turns of the ovals tend to
+\(0\), their right turns tend to \(R\), and \(|v|\le\rho_B(t)\)
+between them. Thus \(\Gamma_B\) is the outer boundary of the
+annulus. Write \(\rho=\rho_1\).
+
+\subsection{The two branches and their common domain}
+
+For the upper bounds we consider arbitrary sequences of fields
+tending to \(X_1\) and limit cycles contained in shrinking tubes
+about \(\Gamma_1\).
+By reflection \(x\mapsto-x\) and time reversal we may suppose
+\(d\ge0\). These operations negate \(a,d,\mu\) and preserve \(k\).
+Time reversal replaces the return by its local inverse and
+preserves the order of a fixed point.
+In the tubes, \(1+y>0,\ 0<t\le 2+o(1)\) and
+\(|v|\le 1+o(1)\). This follows from compactness and continuity of
+the chart up to \(N\). The polynomial relation defining \(\eta\)
+gives smooth dependence on all the parameters on this chart.
+
+\step{Uniqueness of the two turns.}
+Fix \(T>0\) so small that \(A'>1/2\) on \([0,2T]\).
+Let \(\sigma\) be the zero of \(A\) near \(0\) if that zero is
+nonnegative, and set \(\sigma=0\) otherwise. By \(C^1\) convergence
+to \(t(1-t)\), we have \(A>0\) on \((\sigma,1)\) and \(A<0\)
+on \((1,3]\) and \((0,\sigma)\). At an extremum of \(t\) on a
+cycle, \(A\ne0\) by uniqueness. The global minimum must therefore
+belong to \((\sigma,1)\). It follows that every minimum lies in
+\((\sigma,1)\) and every maximum in \((1,3]\).
+
+There is exactly one of each. The image of the cycle in \((t,w)\)
+is a simple closed curve. Its transverse crossings, taken in order
+along the line \(w=0\), alternate in orientation. Yet on each side
+of \(t=1\) all crossings have the same orientation. The interval
+between the two crossings on \(w=0\) lies inside the curve and
+contains \((1,0)\). Thus distinct cycles are nested, and the
+outermost has the smallest minimum of \(t\). We call the minimum
+the left turn and the maximum the right turn.
+
+The crossings at \(t=1\) converge to \(v=\pm1\). Continuous
+dependence along the regular arcs of the parabola down to any
+fixed \(t>0\) on the left shows that the minimum \(s\) tends to
+\(0\). The arc from \(t=T,\ w>0\) through the maximum back to
+\(t=T,\ w<0\) defines a regular analytic transition
+\[
+ E\longmapsto\Phi(E)
+\]
+on a fixed neighborhood of \(\rho(T)^2/2\). It is the identity
+for \(a=d=\mu=0\) by \eqref{eq:f}. Thus, writing
+\begin{equation}\label{eq:D}
+ D=|a|+d+|\mu|,
+ \qquad \Phi-\id=O(D),\qquad \log\Phi'=O(D),
+\end{equation}
+the last two estimates hold in every fixed finite differentiability
+norm after shrinking the neighborhood. We have \(D>0\) if there
+is a limit cycle in question. For \(D=0\) the two scalar equations
+coincide and every such return is locally the identity.
+
+\step{Variation with the left turn.}
+For a left turn \(s\), let \(E_\ee(t,s)\) solve \eqref{eq:f}
+with zero initial energy at \(t=s\), and write
+\(u_\ee(t,s)=\sqrt{2E_\ee(t,s)}\).
+Throughout \(s<t\le T\) the following partial derivative, taken
+with \(E\) fixed, satisfies
+\begin{equation}\label{eq:ft}
+ 0<c_1\le f_{\ee,t}(t,E)\le c_2
+\end{equation}
+on the bounded chart under consideration. This follows from
+\eqref{coeff}--\eqref{eq:f}, since the limit is \(1-2t\).
+Near a turn the expansion is
+\begin{equation}\label{eq:sqrt}
+ u_\ee=\sqrt{\tau}\big(\sqrt{2A(s)}+O(\sqrt\tau)\big),
+ \qquad \tau=\log(t/s).
+\end{equation}
+The factor in parentheses is smooth in \((s,\sqrt\tau)\)
+locally for \(s>\sigma\). This follows by inverting the signed
+square root of \(\tau\) in flow time at the nondegenerate turn.
+
+We use the \emph{depth} \(X=\log(T/s)\) as the coordinate on the
+section of left turns. Subscripts \(X\) denote derivatives at
+fixed \(t\) with the field held fixed. Omitting the branch index
+for the moment, we obtain the variations
+\begin{equation}\label{eq:MN}
+ \begin{aligned}
+ M(t)&=E_X(t,s)=A(s)\exp\left(\int_s^t f_E(\xi,E(\xi,s))
+                                  \frac{\dd\xi}{\xi}\right),\\
+ N_1(t)&= f(t,E(t,s))-M(t),\\
+ \frac{\dd N_1}{\dd\tau}&=f_E N_1+t f_t,\qquad N_1(s)=0
+ \end{aligned}
+\end{equation}
+by differentiating \eqref{eq:f}. The initial value
+\(M(s+)=A(s)\) and local integrability of \(f_E\) follow from
+\eqref{eq:sqrt}. In particular \(M>0,\ N_1>0\) for \(t>s\)
+and \(E\) increases with \(t\). At fixed \(\tau\),
+\(s\partial_s E(se^\tau,s)=N_1\).
+
+Both branches reach \(T\) for every turn between those of the
+innermost and outermost cycles under consideration. By uniqueness
+each branch stays below the corresponding branch from the deepest
+turn and hence remains in the chart. It cannot return to zero
+because \(A>0\).
+On this entire interval the values at \(T\) converge uniformly to
+\(\rho(T)^2/2\) by monotonicity. The same comparison gives
+\begin{equation}\label{eq:compact}
+ u_\ee(t,s)\longrightarrow \rho(t)
+ \quad\text{locally uniformly on }(0,T].
+\end{equation}
+The near-zero portions are uniformly small since \(u_\ee\)
+increases with \(t\).
+
+\subsection{The displacement and its critical points}
+
+The two branches form a closed orbit if the regular transition
+takes the energy of the positive branch at \(T\) to that of the
+negative branch. To measure the difference and compare the two
+derivatives, we write \(e_\ee=E_\ee(T,s)\) and set
+\begin{equation}\label{eq:displacement}
+ \Delta=\Phi(e_+)-e_-,\qquad
+ \LL=\log\frac{(\Phi(e_+))_X}{(e_-)_X},
+ \qquad
+ \Delta_X=M_-(T)(\exp\LL-1).
+\end{equation}
+Both terms of \(\Delta\) are energies on the same section
+\(t=T,\ w<0\). The first comes from following the orbit forward
+through the right turn and the second from following it backward
+from the left turn. On this section \(w=-\sqrt{2E}\), so equality
+joins the actual trajectories. By \eqref{eq:MN} the second
+arrival \(e_-\) is locally invertible. Near a zero the first
+return to \(w=0,\ \sigma<t<1\) in the \(X\)-coordinate is
+\[
+ \mathcal P=e_-^{-1}\circ\Phi\circ e_+ .
+\]
+The signs of \(w\) on the two arcs exclude an earlier return.
+Between two zeros the inverse is also defined, since both arrival
+maps are increasing and agree at both endpoints. The
+definitions of \(\Delta,\LL\) require only the two arrivals, so we
+can use them even when \(\Phi(e_+)\) lies outside the range of
+\(e_-\).
+
+Near a zero, \(\Delta=e_-\circ\mathcal P-e_-\) has the same order
+of vanishing as \(\mathcal P-\id\) because \(e_-'>0\). Thus the
+correspondence between isolated zeros and limit cycles preserves
+multiplicity. At a zero \(\mathcal P'=\exp\LL\), so a simple zero
+is hyperbolic. By Rolle's theorem and \eqref{eq:displacement},
+\(\LL\) vanishes between any two successive zeros of \(\Delta\).
+
+\step{The logarithm of the derivative ratio.}
+To separate the term singular at a possible saddle, define
+\begin{equation}\label{eq:alpha}
+ \alpha=P(\sigma),\qquad P(t)=\alpha+(t-\sigma)q(t),\qquad
+ G_\ee(t,u)=\frac{c(t)u(3-2\ee j(t)u)}{(1-\ee j(t)u)^2}.
+\end{equation}
+Here \(q=O(D)\) with all fixed orders of derivatives.
+The function \(G_\ee\) is the \(E\)-derivative of
+\(c(t)u^3/(1-\ee j(t)u)\), and \(G_\ee/u\to3\),
+\(\partial_uG_\ee\to3\) uniformly. Formula \eqref{eq:MN} gives
+\begin{equation}\label{eq:log}
+ \begin{aligned}
+ \LL&=\alpha J-dK+\RR+\OO,\\
+ J&=\sume\int_s^T \frac{1}{u_\ee}\dl,\qquad
+ K=\sume\int_s^T G_\ee(t,u_\ee)\dl,\\
+ \RR&=\sume\int_s^T\frac{(t-\sigma)q(t)}{u_\ee}\dl,
+ \qquad \OO=\log\Phi'(e_+).
+ \end{aligned}
+\end{equation}
+For \(J\), differentiation at fixed \(\tau\) gives
+\begin{equation}\label{eq:Jmono}
+ J_X=\sume\left(\frac{1}{u_\ee(T,s)}
+            +\int_s^T\frac{N_{1,\ee}(t)}{u_\ee^3}\dl\right)>0.
+\end{equation}
+For \(K\), differentiation at fixed \(t\) gives \(K_X>0\)
+since \(G_\ee(t,0)=0,\ \partial_uG_\ee>0\) and \(M_\ee>0\).
+The derivatives at a moving turn are justified by \eqref{eq:sqrt}.
+Thus \(J\) and \(K\) are strictly increasing in depth, regardless
+of the size of the integrals in \eqref{eq:log}.

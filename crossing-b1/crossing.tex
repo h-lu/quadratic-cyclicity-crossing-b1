@@ -1,0 +1,192 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[a4paper,hmargin=25mm,vmargin=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{microtype}
+\usepackage{tikz}
+\usepackage[hidelinks,bookmarksdepth=3,bookmarksopen,bookmarksopenlevel=1]{hyperref}
+\ifdefined\pdfglyphtounicode
+  % Preserve the mathematical operators and sized delimiters in text extraction.
+  \pdfgentounicode=1
+  \newcommand{\sizedglyphs}[1]{%
+    \pdfglyphtounicode{parenleft#1}{0028}\pdfglyphtounicode{parenright#1}{0029}%
+    \pdfglyphtounicode{bracketleft#1}{005B}\pdfglyphtounicode{bracketright#1}{005D}%
+    \pdfglyphtounicode{braceleft#1}{007B}\pdfglyphtounicode{braceright#1}{007D}%
+    \pdfglyphtounicode{radical#1}{221A}}
+  \sizedglyphs{big}\sizedglyphs{Big}\sizedglyphs{bigg}\sizedglyphs{Bigg}
+  \pdfglyphtounicode{summationtext}{2211}\pdfglyphtounicode{summationdisplay}{2211}
+  \pdfglyphtounicode{integraltext}{222B}\pdfglyphtounicode{integraldisplay}{222B}
+  \pdfglyphtounicode{hatwide}{0302}\pdfglyphtounicode{hatwider}{0302}
+  \pdfglyphtounicode{hatwidest}{0302}
+\fi
+\hypersetup{pdfauthor={Haibo Lu},pdftitle={Cyclicity across a line of equilibria at infinity in quadratic systems}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\numberwithin{equation}{section}
+\renewcommand{\bibliofont}{\small}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\dl}{\,\frac{\mathrm dt}{t}}
+\newcommand{\ee}{\epsilon}
+\newcommand{\sume}{\sum_{\ee=\pm1}}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\bc}{b_{\mathrm c}}
+\newcommand{\de}{\delta}
+\newcommand{\step}[1]{\par\addvspace{.36\baselineskip}%
+  \noindent\textbf{#1}\enspace\ignorespaces}
+\newcommand{\partproof}[1]{\par\noindent\textbf{#1}\enspace\ignorespaces}
+\newcommand{\outlineentry}[3]{\pdfbookmark[#1]{#2}{#3}\nopagebreak}
+\newcommand{\paperfigure}[1]{%
+  \tikzset{every node/.append style={font=\small}}%
+  \input{build/#1}}
+\clubpenalty=10000
+\widowpenalty=10000
+\newcommand{\secnum}[1]{Section~\ref{#1}}
+\title[Cyclicity across a line of equilibria at infinity]%
+{Cyclicity across a line of equilibria\\
+ at infinity in quadratic systems}
+\author{Haibo Lu}
+\thanks{Haibo Lu, Shanghai Institute of Technology, Shanghai 201418, China.
+\href{mailto:luhaibo1985@gmail.com}{\nolinkurl{luhaibo1985@gmail.com}}.
+ORCID: \href{https://orcid.org/0009-0000-2717-5968}{0009-0000-2717-5968}.}
+\date{December 13, 2026}
+\begin{document}
+\begin{abstract}
+How many limit cycles can bifurcate from the outer boundary of a
+quadratic center when a nilpotent singularity at infinity changes
+from elliptic to saddle type? At the critical value \(B_0=1\) the
+entire equator consists of equilibria. We prove that the complete
+graphic \(DI_{2b}\) has cyclicity three under arbitrary real quadratic
+perturbations. For each fixed \(1<B_0<9/8\) the saddle graphic
+\(I_{14}^1\) has cyclicity two. The bound of three holds uniformly
+across the transition, counting multiplicities. We compare two
+transition maps from a common turn to determine which normalized
+pairs \((B,k)\) admit three cycles. Near \((1,0)\) this region
+has two boundary branches, \(k=0,\ B\le1\) and a curve
+with \(B-1\sim(3/(2\pi))^{2/3}k^{1/3}\) as \(k\downarrow0\).
+The maximum at each boundary pair is two. In an explicit family,
+three hyperbolic cycles coexist with exponentially small minima
+of the reciprocal height. The outer cycle approaches a closed chain
+through two saddles at infinity while the other two persist.
+\end{abstract}
+\maketitle
+\raggedbottom
+\input{sections/introduction}
+\flushbottom
+\input{sections/return}
+\input{sections/balance}
+\input{sections/derivatives}
+\input{sections/upper}
+\input{sections/scale}
+\input{sections/edge}
+\input{sections/realization}
+\input{sections/attainment-edge}
+\input{sections/loss}
+\input{sections/right}
+\section*{Declaration of generative AI use}
+During the preparation of this manuscript, the author used OpenAI's
+GPT-6.3 Astra to assist with research, drafting, and revision. The author
+reviewed and edited the resulting material and takes full responsibility
+for the content of the manuscript.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{DRR94}
+F.~Dumortier, R.~Roussarie and C.~Rousseau,
+\emph{Hilbert's 16th problem for quadratic vector fields},
+J. Differential Equations \textbf{110} (1994), 86--133,
+\href{https://doi.org/10.1006/jdeq.1994.1061}{doi:10.1006/jdeq.1994.1061}.
+
+\bibitem{RR}
+R.~Roussarie and C.~Rousseau,
+\emph{Finite cyclicity of some center graphics through a nilpotent
+point inside quadratic systems},
+Trans. Moscow Math. Soc. \textbf{76} (2015), 181--218,
+\href{https://doi.org/10.1090/mosc/248}{doi:10.1090/mosc/248}.
+
+\bibitem{Z94}
+H.~\.Zo{\l}\k{a}dek,
+\emph{Quadratic systems with center and their perturbations},
+J. Differential Equations \textbf{109} (1994), 223--273,
+\href{https://doi.org/10.1006/jdeq.1994.1049}{doi:10.1006/jdeq.1994.1049}.
+
+\bibitem{CJ91}
+C.~Chicone and M.~Jacobs,
+\emph{Bifurcation of limit cycles from quadratic isochrones},
+J. Differential Equations \textbf{91} (1991), 268--326,
+\href{https://doi.org/10.1016/0022-0396(91)90142-V}{doi:10.1016/0022-0396(91)90142-V}.
+
+\bibitem{DEMR96}
+F.~Dumortier, M.~El Morsalani and C.~Rousseau,
+\emph{Hilbert's 16th problem for quadratic systems and cyclicity of
+elementary graphics},
+Nonlinearity \textbf{9} (1996), 1209--1261,
+\href{https://doi.org/10.1088/0951-7715/9/5/008}{doi:10.1088/0951-7715/9/5/008}.
+
+\bibitem{ZR02}
+H.~Zhu and C.~Rousseau,
+\emph{Finite cyclicity of graphics with a nilpotent singularity of
+saddle or elliptic type},
+J. Differential Equations \textbf{178} (2002), 325--436,
+\href{https://doi.org/10.1006/jdeq.2001.4017}{doi:10.1006/jdeq.2001.4017}.
+
+\bibitem{RSZ16}
+C.~Rousseau, C.~Shan and H.~Zhu,
+\emph{Finite cyclicity of some graphics through a nilpotent point of
+saddle type inside quadratic systems},
+Qual. Theory Dyn. Syst. \textbf{15} (2016), 237--256,
+\href{https://doi.org/10.1007/s12346-015-0143-2}{doi:10.1007/s12346-015-0143-2}.
+
+\bibitem{DIR02}
+F.~Dumortier, Y.~Ilyashenko and C.~Rousseau,
+\emph{Normal forms near a saddle-node and applications to finite
+cyclicity of graphics},
+Ergodic Theory Dynam. Systems \textbf{22} (2002), 783--818,
+\href{https://doi.org/10.1017/S0143385702000391}{doi:10.1017/S0143385702000391}.
+
+\bibitem{RZ04}
+C.~Rousseau and H.~Zhu,
+\emph{PP-graphics with a nilpotent elliptic singularity in quadratic
+systems and Hilbert's 16th problem},
+J. Differential Equations \textbf{196} (2004), 169--208,
+\href{https://doi.org/10.1016/S0022-0396(03)00119-0}{doi:10.1016/S0022-0396(03)00119-0}.
+
+\bibitem{RR08}
+R.~Roussarie and C.~Rousseau,
+\emph{Finite cyclicity of nilpotent graphics of pp-type surrounding
+a center},
+Bull. Belg. Math. Soc. Simon Stevin \textbf{15} (2008), 889--920,
+\href{https://doi.org/10.36045/bbms/1228486414}{doi:10.36045/bbms/1228486414}.
+
+\bibitem{DR09}
+F.~Dumortier and C.~Rousseau,
+\emph{Study of the cyclicity of some degenerate graphics inside
+quadratic systems},
+Commun. Pure Appl. Anal. \textbf{8} (2009), 1133--1157,
+\href{https://doi.org/10.3934/cpaa.2009.8.1133}{doi:10.3934/cpaa.2009.8.1133}.
+
+\bibitem{ADL09}
+J.~C.~Art\'es, F.~Dumortier and J.~Llibre,
+\emph{Limit cycles near hyperbolas in quadratic systems},
+J. Differential Equations \textbf{246} (2009), 235--260,
+\href{https://doi.org/10.1016/j.jde.2008.06.032}{doi:10.1016/j.jde.2008.06.032}.
+
+\bibitem{MVsep}
+D.~Mar\'in and J.~Villadelprat,
+\emph{Derivatives of the separation function of generalized saddle
+connections},
+Qual. Theory Dyn. Syst. \textbf{24} (2025), article~227,
+\href{https://doi.org/10.1007/s12346-025-01379-8}{doi:10.1007/s12346-025-01379-8}.
+
+\bibitem{MVhem}
+D.~Mar\'in and J.~Villadelprat,
+\emph{The cyclicity of hyperbolic hemicycles},
+J. Differential Equations \textbf{433} (2025), article~113281,
+\href{https://doi.org/10.1016/j.jde.2025.113281}{doi:10.1016/j.jde.2025.113281}.
+\end{thebibliography}
+\end{document}

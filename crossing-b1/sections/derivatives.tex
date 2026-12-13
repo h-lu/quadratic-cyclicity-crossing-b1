@@ -1,0 +1,422 @@
+\section{Derivatives on long passages near infinity}\label{sec:derivatives}
+
+For \(k>0\) the interval from \(s\) to \(k\) can be arbitrarily
+long in the variable \(\log t\). We need estimates for the first
+two derivatives of \(\LL\) even on such passages. The variation
+\(M\) in \eqref{eq:MN} may then be very small. To control the sign
+of the second derivative, we retain a factor of \(M\) in the error
+estimate for each branch.
+
+Consider a sequence of turns in the domain of \eqref{eq:log}.
+We assume that the fields tend to \(X_1\), that the speeds satisfy
+\eqref{eq:compact}, and that
+\begin{equation}\label{eq:hypdeep}
+ \begin{gathered}
+ k>0,\qquad s/k\to0,\qquad |\alpha|/\sqrt k\to0,\qquad
+ d>0,\quad \beta=d/D,\\
+ \beta\log(k/s)\to\infty,\qquad |\lambda|=o(\beta).
+ \end{gathered}
+\end{equation}
+Here \(\sigma=0\). The last two conditions are automatic if
+\(D=O(d)\). Otherwise Lemma~\ref{lem:alternative} supplies them
+on \(I\) after passing to a subsequence. We do not require a zero
+of \(\LL\) at the turn under consideration.
+
+\subsection{Where to split the integrals}
+
+Near the turn it is convenient to differentiate at fixed
+\(\tau=\log(t/s)\). Farther along each branch we differentiate at
+fixed \(t\) to retain the factor \(M\). To choose where to switch
+variables, we use the ratio \(t/u_\ee^2\), which falls to small values
+and recovers before \(T\). For a fixed small \(\de>0\)
+we take the last solution \(l_\ee\) of
+\begin{equation}\label{eq:cut}
+ l_\ee=\de V_\ee^2,\qquad
+ V_\ee=u_\ee(l_\ee,s),\qquad M_{\ee,*}=M_\ee(l_\ee).
+\end{equation}
+We call these two heights the cuts. We choose them at the turn
+under consideration and hold their numerical values fixed in
+both differentiations. An error \(O(\de)+o_\de(1)\) has a first term bounded by
+\(C\de\) with \(C\) independent of small \(\de\), and a second
+term tending to zero for each fixed \(\de\).
+
+\begin{proposition}\label{prop:derivatives}
+Under \eqref{eq:hypdeep} the cuts exist and \(l_\ee/k\to\infty\).
+At the given turn
+\begin{align}
+ \LL_X
+ &=\sume\left(\frac{\alpha}{V_\ee}-3d V_\ee\right)
+ +\big(O(\de)+o_\de(1)\big)
+   \sume\left(\frac{|\alpha|}{V_\ee}+d V_\ee\right),
+     \label{eq:Lx}\\
+ \LL_{XX}
+ &=-\sume\frac{M_{\ee,*}}{V_\ee}
+               \left(\frac{\alpha}{V_\ee^2}+3d\right)
+ +\big(O(\de)+o_\de(1)\big)
+   \sume\frac{M_{\ee,*}}{V_\ee}
+               \left(\frac{|\alpha|}{V_\ee^2}+d\right).
+     \label{eq:Lxx}
+\end{align}
+In particular \(\LL_X<0\) eventually if \(\alpha\le0\), and
+\(\LL_{XX}<0\) eventually if \(\alpha\ge0\).
+\end{proposition}
+
+We prove Proposition~\ref{prop:derivatives} in two stages.
+First we control the variations along a single branch. We then
+differentiate the integrals and sum over the two branches.
+Until that summation we suppress the index \(\ee\).
+We fix \(\gamma=1/40\) for the power estimates below.
+
+\begin{lemma}\label{lem:cut}
+For \(s<t\le2s\) one has
+\begin{equation}\label{eq:cutshort}
+ u^2\asymp k\tau,\qquad M\asymp k,\qquad
+ N_1\asymp s\tau,\qquad
+ |s\partial_s [N_1(se^\tau,s)]|\le C s\tau
+ \quad\text{at fixed }\tau .
+\end{equation}
+On \(2s\le t\le T\) one has \(N_1\asymp t\),
+\(u^2\ge c_9(k+t)\), and \(|f_E|\le\gamma\) eventually.
+For a cut \eqref{eq:cut} we have \(l/k\to\infty,\ l\to0\) and
+\begin{equation}\label{eq:cutbounds}
+ \begin{aligned}
+ u(t)&\ge c_{10} V(t/l)^\gamma && (2s\le t\le l),\\
+ u(t)&\ge c_{10}\sqrt t &&(l\le t\le T),\\
+ M(t)&\le M_*\max\{(t/l)^\gamma,(l/t)^\gamma\}
+                                        &&(2s\le t\le T).
+ \end{aligned}
+\end{equation}
+If \(L=l/s,\ m_*=M_*/V^2\), then
+\begin{equation}\label{eq:loss}
+ V^2\le Ck L^{2\gamma},\qquad
+ s/k\le C\de L^{-1+2\gamma},\qquad
+ m_*\ge c_{11} L^{-3\gamma},\qquad
+ 1/\beta=o(\log L).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We first estimate the variations, then locate the cut and
+compare the speeds on either side of it.
+
+\step{Step 1. Variations near the turn and up to \(T\).}
+The proofs of \eqref{eq:short}--\eqref{eq:long} use only the
+speed equation and the smallness condition on \(\alpha\)
+in \eqref{eq:hypdeep}. The integral of \(|f_E|\) to \(2s\)
+is \(o(1)\), and \(|f_E|=o(1)\) uniformly thereafter, by
+\[
+ |f_E|\le C\left(|\lambda(t)|+
+     (|\alpha|+Dt)/u+d u\right).
+\]
+Here \(\lambda(t)\to0\) uniformly by \eqref{coeff}.
+Thus \eqref{eq:MN} and \eqref{eq:ft} give the assertions on
+\(M,N_1\). For example the propagator over
+\([\xi,t]\subset[2s,T]\) lies between \((\xi/t)^\gamma\)
+and \((t/\xi)^\gamma\). In the equation for \(N_1\) we integrate
+it against \(f_t\dd\xi\).
+
+For the last estimate in \eqref{eq:cutshort}, let
+\(N_2=s\partial_s[N_1(se^\tau,s)]\). Differentiation at fixed \(\tau\)
+gives
+\[
+ \frac{\dd N_2}{\dd\tau}=f_E N_2+ f_{EE}N_1^2+
+              2t f_{tE}N_1+t f_t+t^2 f_{tt},\qquad N_2(s)=0.
+\]
+The inhomogeneous part is \(O(s)\) on this short interval by
+\eqref{coeff}, \(u^2\asymp k\tau,\ N_1\asymp s\tau\), and
+\begin{equation}\label{eq:fder}
+ |f_{tE}|\le C(1+D/u),\qquad
+ |f_{EE}|\le C\big((|\alpha|+Dt)/u^3+d/u\big).
+\end{equation}
+Integration proves \eqref{eq:cutshort}.
+
+\step{Step 2. Existence and location of the cut.}
+For any fixed \(C_{12}>0\), \(u(C_{12}k)^2/k\to\infty\).
+Indeed, on \([2s,C_{12}k]\) we have
+\(\dd E/\dd\tau\ge k-o(1)E\) since \(A\ge k\) and
+\((|\alpha|+Dt)/u+d u=o(1)\).
+The interval has unbounded length in \(\tau\). Integrating over
+a final subinterval of arbitrarily large fixed length proves the
+claim. At \(T\),
+\(T>\de u(T,s)^2\) for small \(\de\), and \eqref{eq:compact}
+excludes cuts bounded away from zero. This proves existence
+and both limits for \(l\).
+
+\step{Step 3. Comparison with the speed at the cut.}
+For \(2s\le t\le l\), integration of
+\(\dd E/\dd\tau\le C(k+t)+\gamma E\) gives
+\[
+ V^2\le C\big(u(t)^2+k\big)(l/t)^\gamma+C l .
+\]
+We absorb \(Cl=C\de V^2\) and use \(u(t)^2\ge c_9 k\).
+This proves \eqref{eq:cutbounds} and the first estimate of
+\eqref{eq:loss}. The second follows from \(l=\de V^2\).
+The lower bound on \(m_*\) follows from \(M(2s)\asymp k\)
+and the propagator bound. Finally \(l>k\) and
+\eqref{eq:hypdeep} give the last estimate.
+\end{proof}
+
+\subsection{The relative size of the two variations}
+
+The regular part of \(\LL\) has coefficients of order \(D\), which
+may be much larger than \(d\). We therefore need more than the
+propagation bounds of Lemma~\ref{lem:cut}. We compare \(M_*/V^2\)
+and the logarithmic derivative of \(M\) with
+\[
+ \omega_*=\min\left(1,\ \beta+\frac{|\alpha|}{DV^2}\right).
+\]
+Since \(D\omega_*\le d+|\alpha|/V^2\), this comparison will
+allow us to estimate the regular terms on the scale of the
+leading terms in Proposition~\ref{prop:derivatives}.
+
+\begin{lemma}\label{lem:variation}
+Write \(H=M_X/M\) at fixed \(t\). For each fixed small \(\de\),
+\begin{equation}\label{eq:mH}
+ m_*=o_\de(\omega_*),\qquad
+ |H(t)|\le o_\de(\omega_*)\big(1+(l/t)^{3\gamma}\big)
+                                      \quad(2s\le t\le T).
+\end{equation}
+We also have, with a constant independent of \(\de\),
+\begin{equation}\label{eq:Nx}
+ \frac{|(N_1)_X(t)|}{M(t)}
+ \le C\left(\frac{s}{k}+\frac{t}{V^2}(l/t)^{2\gamma}\right)
+                                      \quad(2s\le t\le l).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We first estimate the coefficients at the cut. To bound \(M\)
+there, we subtract the part of the equation obtained by setting
+\(t=0\). We then estimate the logarithmic derivative.
+
+\step{Step 1. Coefficients at the cut.}
+By \eqref{eq:hypdeep} and \eqref{eq:loss},
+\begin{equation}\label{eq:smallcoeff}
+ \frac{s}{k}+|\lambda|+\frac{|\alpha|}{V}+d V
+       +\frac{k}{V^2}=o_\de(\omega_*).
+\end{equation}
+For the third term, \(|\alpha|/V=o(1)\) and its ratio to
+\(|\alpha|/(DV^2)\), when nonzero, is \(DV\to0\).
+For the last term use \(f_t>0\) and \(u(t)\le V\) up to \(l\).
+Integration of \eqref{eq:f} with \(f(t,E)\ge f(0,E)\) gives
+\[
+ k\le \frac{V^2}{2\log L}
+        +C\big(|\lambda|V^2+|\alpha|V+dV^3\big).
+\]
+The conclusion follows since \(1/\log L=o(\beta)\).
+
+\step{Step 2. The first variation.}
+We write \(F(E)=f(0,E)\) and \(f=F+tB_1(t,E)\).
+By \eqref{coeff} and \eqref{eq:fder},
+\[
+ |(B_1)_E|\le C(1+D/u),\quad |(B_1)_{EE}|\le CD/u^3,
+ \quad |F_{EE}|\le C(|\alpha|/u^3+d/u).
+\]
+In the equation for \(M-F(E)\) the terms \(F_E M\) cancel.
+By \eqref{eq:MN},
+\begin{equation}\label{eq:MF}
+ \frac{\dd}{\dd\tau}(M-F(E))=t(B_1)_E M-F_E N_1,
+ \qquad (M-F)(s)=A(s)-k=O(s).
+\end{equation}
+The terms on \([s,2s]\) have total absolute integral \(O(s)\)
+by \eqref{eq:cutshort} and \(|\alpha|=o(\sqrt k)\).
+On \([2s,l]\), \eqref{eq:cutbounds} gives
+\begin{align*}
+ \int_{2s}^l t|(B_1)_E|M\dl&\le C l(1+D/V)M_*,\\
+ \int_{2s}^l |F_E|N_1\dl&\le C l(|\lambda|+|\alpha|/V+dV).
+\end{align*}
+Here and below, integrals with a factor \(t\) use
+\(\int_0^l(l/t)^{a\gamma}\dd t=l/(1-a\gamma)\) for
+\(a\gamma<1\). Since \(l(1+D/V)\to0\), we absorb that multiple
+of \(M_*\) in \eqref{eq:MF}. Now
+\(|F(V^2/2)|/V^2\le C(k/V^2+|\lambda|+|\alpha|/V+dV)\).
+This proves the first estimate in \eqref{eq:mH}.
+
+\step{Step 3. Logarithmic derivative of \(M\).}
+We split the exponent in \eqref{eq:MN} using the decomposition
+of \(f\) from Step~2. We differentiate the integral of \(F_E\)
+at fixed \(\tau\), including the contribution of its moving
+upper endpoint. For the remaining term we write
+\[
+ H_1(t)=\partial_X\int_s^t \xi (B_1)_E(\xi,E(\xi,s))
+                       \frac{\dd\xi}{\xi}.
+\]
+We obtain
+\begin{equation}\label{eq:H}
+ H(t)=-sA'(s)/A(s)+F_E(E(t,s))
+       -\int_s^t F_{EE}N_1\,\frac{\dd\xi}{\xi}+H_1(t),
+\end{equation}
+where the integrand is evaluated on the branch at \(\xi\).
+On \([s,2s]\) use fixed \(\tau\) to differentiate the integral
+in \(H_1\). The bounds in Step~2 also hold for the indicated
+\(E\)-derivatives of \(\partial_t B_1\), by smoothness in
+\((t,u)\) and \eqref{coeff}. With \eqref{eq:cutshort}, this
+part and the moving lower endpoint of \([2s,t]\) contribute
+\(O(s+Ds/\sqrt k)\). At fixed height the remaining integral is
+bounded by \(CD\int_{2s}^t M(\xi)u(\xi)^{-3}\dd\xi\).
+Consequently for \(2s\le t\le l\),
+\[
+ |H_1(t)|\le C(s+Ds/\sqrt k+D l M_*/V^3).
+\]
+The integral in \eqref{eq:H} has absolute value at most
+\[
+ C\left[\frac{s}{k}\left(\frac{|\alpha|}{\sqrt k}+d\sqrt k\right)
+       +\frac{l}{V^2}\left(\frac{|\alpha|}{V}+dV\right)\right]
+\]
+by \eqref{eq:cutshort}--\eqref{eq:cutbounds}.
+Also \(|F_E|\le C(|\lambda|+|\alpha|/u+d u)\).
+These inequalities, \eqref{eq:smallcoeff} and Step~2 give
+\eqref{eq:mH} up to \(l\). For \(l\le t\le T\), differentiating
+at fixed height gives
+\[
+ |H(t)-H(l)|\le\int_l^t |f_{EE}|M\,\frac{\dd\xi}{\xi}
+ \le C_\de m_*\big(|\alpha|/V+(d+D)V\big)
+\]
+by \eqref{eq:fder} and \eqref{eq:cutbounds}.
+This proves the remaining estimate for \(H\).
+
+To prove \eqref{eq:Nx}, we differentiate the full exponent in
+\eqref{eq:MN} at fixed \(\tau\). Since \((N_1)_X/M=f_E-H\),
+the endpoint term cancels and we obtain
+\[
+ \frac{(N_1)_X}{M}=\frac{sA'(s)}{A(s)}
+  +\int_s^t(\xi f_{tE}+ f_{EE}N_1)\frac{\dd\xi}{\xi}.
+\]
+The integral up to \(2s\) is \(O(s/k)\).
+For larger heights the integrand in parentheses is bounded by
+\(C\xi/u(\xi)^2\) using \eqref{eq:fder}, \(N_1\le C\xi\)
+and \((|\alpha|+D\xi)/u+d u=O(1)\).
+Equation \eqref{eq:cutbounds} yields \eqref{eq:Nx}.
+\end{proof}
+
+\subsection{Differentiation of the three integrals}
+
+We can now separate the two leading terms of \(\LL\) from the
+regular contributions. Below the cut, differentiation at fixed
+\(\tau\) avoids a singular lower endpoint. Above it, differentiation
+at fixed \(t\) retains the factor \(M\).
+
+\begin{proof}[Proof of Proposition~\ref{prop:derivatives}]
+We first treat the speed and reciprocal speed terms together.
+We then use Lemma~\ref{lem:variation} to bound the contributions
+of \(\RR,\OO\).
+
+\step{Step 1. The \(J\) and \(K\) terms.}
+We treat \(g=1/u\) and \(g=G_\ee(t,u)\) simultaneously, taking
+\(i=-1\) and \(i=1\), respectively. In derivatives with respect
+to \(E\) we substitute
+\(u=\sqrt{2E}\). For \(0\le a,b\le2\),
+\[
+ |\partial_t^a\partial_E^b g|\le C u^{i-2b}.
+\]
+For \(I_g=\int_s^T g\dl\), differentiation on the two sides
+of the fixed cut gives
+\begin{equation}\label{eq:Ig}
+ (I_g)_X=g(l,V)-J_g+\int_l^T g_E M\dl,\qquad
+ J_g=\int_s^l(tg_t+g_E N_1)\dl .
+\end{equation}
+The upper limit \(\log(l/s)\) of the \(\tau\)-integral accounts
+for \(g(l,V)\). We claim that
+\begin{equation}\label{eq:Jg}
+ |J_g|\le(C\de+o_\de(1))V^i,\qquad
+ |(J_g)_X|\le(C\de+o_\de(1))m_*V^i .
+\end{equation}
+
+To keep track of the endpoint contributions, we write
+\(p_g=tg_t+g_E N_1\) and let
+\(N_2=s\partial_s[N_1(se^\tau,s)]\) at fixed \(\tau\).
+Splitting \(J_g\) at \(2s\), we obtain
+\[
+ \begin{aligned}
+ (J_g)_X
+ &=-\int_s^{2s}\!
+ \big(tg_t+t^2g_{tt}+2tN_1g_{tE}+N_1^2g_{EE}+N_2g_E\big)\dl\\
+ &\quad +p_g(2s)
+    +\int_{2s}^l\!\big[M(tg_{tE}+N_1g_{EE})+g_E(N_1)_X\big]\dl .
+ \end{aligned}
+\]
+The first integral uses \(0<\tau\le\log2\), where the variation
+of the energy at fixed \(\tau\) is \(-N_1\).
+The term \(p_g(2s)\) enters with a plus sign because the lower
+limit of the fixed-height integral satisfies \(\partial_X\log(2s)=-1\).
+By \eqref{eq:cutshort} both \(p_g\) and the integrand in the
+first line are bounded by \(C(s/k)(k\tau)^{i/2}\) on this
+short interval. This gives \(O((s/k)k^{i/2})\) for the short
+parts of \(J_g,(J_g)_X\), including the boundary term.
+By \eqref{eq:loss} this is \(o_\de(m_*V^i)\).
+In fact the ratio is at most
+\(C_\de L^{-1+6\gamma}\), since \(V^2\ge c_9 k\).
+On \([2s,l]\), \(|tg_t+g_E N_1|\le Ct u^{i-2}\), so its
+integral is at most \(Cl V^{i-2}=C\de V^i\).
+The absolute integral of the derivative at fixed \(t\) is bounded by
+\begin{align*}
+ C\int_{2s}^l\left[t u^{i-4} M+
+ u^{i-2}M\left(\frac{s}{k}+\frac{t}{V^2}(l/t)^{2\gamma}\right)
+                  \right]\dl
+ &\le C M_* V^{i-2}
+       \left(\de+\frac{s}{k}L^{4\gamma}\right),
+\end{align*}
+using \eqref{eq:Nx}. The last term in parentheses tends to
+zero by \eqref{eq:loss}. This proves \eqref{eq:Jg}.
+
+For the last integral in \eqref{eq:Ig} the inequalities
+\eqref{eq:cutbounds} and \eqref{eq:mH} give
+\[
+ \int_l^T |g_E| M\dl\le C_\de m_* V^i,\qquad
+ \int_l^T \big(|g_{EE}|M^2+|g_E|M |H|\big)\dl
+     =o_\de(m_*V^i).
+\]
+For instance on this interval \(u\ge c_{10}\sqrt t\),
+\(M\le M_*(t/l)^\gamma\), and the largest power of \(t/l\)
+in the first integral is \(-1/2+\gamma<0\).
+Thus the leading terms in the two derivatives of \(I_g\)
+are \(g(l,V)\) and \(g_E(l,V)M_*\), with the errors in
+\eqref{eq:Jg}. For \(i=-1\) these terms are \(1/V,-M_*/V^3\).
+For \(i=1\) they are \((3+o(1))V,(3+o(1))M_*/V\).
+
+\step{Step 2. Regular terms.}
+For one branch of \(\RR\) let \(g=tq(t)/u\).
+After the split at \(2s\), the endpoint terms from the upper
+interval in the two derivatives are respectively
+\[
+ g(2s),\qquad -p_g(2s)+M(2s)g_E(2s).
+\]
+Here we differentiate \(g(2s)\) along the moving endpoint
+\(\tau=\log2\).
+These terms and the derivatives of the integral up to \(2s\)
+are \(O(Ds/\sqrt k)\) by \eqref{eq:cutshort}, since at \(2s\) we have
+\[
+ M/u^2=O(1),\qquad
+ |t\partial_t u|/u=|f|/u^2=O(1).
+\]
+The bound \(Ds/\sqrt k\) is \(o_\de(D\omega_* M_*/V)\)
+by \eqref{eq:loss} and \(\omega_*\ge\beta\).
+The remaining fixed-height derivatives have respective bounds
+\begin{align}
+ CD\int_{2s}^T\frac{M}{u^3}\dd t
+     &\le C_\de D M_*/V,\label{eq:regular1}\\
+ CD\int_{2s}^T\frac{M}{u^3}
+           \left(|H|+\frac{M}{u^2}\right)\dd t
+     &=o_\de(D\omega_* M_*/V).\label{eq:regular2}
+\end{align}
+Indeed for \(2s\le t\le l\) we have
+\(M/u^3\le C M_* V^{-3}(l/t)^{4\gamma}\). The extra factor
+in \eqref{eq:regular2} is at most
+\(o_\de(\omega_*)(l/t)^{3\gamma}\). Above \(l\) the first
+density is at most \(C M_* t^{-3/2}(t/l)^\gamma\), and the
+extra factor is \(o_\de(\omega_*)\).
+
+The term \(\OO\) depends on the arrival energy of the positive
+branch.
+Its first and second derivatives are bounded by
+\(CDM(T)\) and \(CDM(T)(|H(T)|+M(T))\),
+respectively, by \eqref{eq:D}. These satisfy the same bounds
+as \eqref{eq:regular1}--\eqref{eq:regular2}, since
+\(M(T)\le C_\de M_* V^{-2\gamma}\).
+Finally \(M_*/V=m_* V=o_\de(\omega_* V)\).
+Using \(D\omega_*\le d+|\alpha|/V^2\), the regular terms
+therefore contribute only the small remainders in
+\eqref{eq:Lx}--\eqref{eq:Lxx}. Summation of \eqref{eq:Ig}
+and its derivative with coefficients \(\alpha,-d\) proves
+the proposition.
+\end{proof}

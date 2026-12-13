@@ -1,0 +1,181 @@
+\section{The sharp bound at a fixed saddle graphic}\label{sec:right}
+
+We return to the pointwise bound in Theorem~\ref{thm:main}.
+For each fixed \(1<B_0<9/8\) we can replace the concavity
+argument of Proposition~\ref{prop:derivatives} by a direct
+monotonicity argument. Three cycles would require two zeros of the logarithm of
+the derivative ratio, counted with multiplicity. We show that its
+derivative has a fixed nonzero sign on the interval they span.
+Both the normalization and the contraction
+rate in this proof depend on \(B_0-1\).
+
+\begin{proposition}\label{prop:right}
+For each \(1<B_0<9/8\) there are neighborhoods of \(X_{B_0}\)
+and \(\Gamma_{B_0}\) such that at most two limit cycles of any
+field in the first neighborhood are contained in the second,
+counted with multiplicities.
+\end{proposition}
+
+\begin{proof}
+We first explain the change of chart, then identify the sign of
+the singular contribution and estimate the slope.
+
+\step{Step 1. Eliminating the cubic term at fixed \(B_0\).}
+We again use the two shears of \secnum{sec:return}, but change
+the second normalization condition. We set the coefficients
+of \(\widehat x\widehat y\) in \(\dot{\widehat x}\) and of
+\(\widehat x^2\) in \(\dot{\widehat y}\) equal to zero.
+The Jacobian is \(\operatorname{diag}(1-2B_0,B_0-1)\).
+For \(B_0>1\) it is invertible, so the two conditions determine
+the shears locally. Rescaling as in \secnum{sec:return} gives
+\[
+ \dot x=-y+Bx^2+m y^2+a x,\qquad
+ \dot y=x(1+y)+\mu y^2+\nu y.
+\]
+In the notation of \cite[(3.2)]{RR} we have \(m=\mu_2,\ \mu=\mu_3,\)
+\(a=\mu_4+B\mu_5,\ \nu=(1-2B)\mu_5,\ B=B_0+\mu_0\).
+In \eqref{coeff} take \(d=0,\ \eta=\mu(1-t)^2+\nu t(1-t)\).
+Thus \(\lambda(t)=r=1-B<0\), and
+\begin{equation}\label{eq:saddleP}
+ \begin{gathered}
+ P(t)=P_0+b_1 t+c_1 t^2,\\
+ (P_0,b_1,c_1)=(-p\mu,\ a-2B(\nu-2\mu),\ (1+2B)(\nu-\mu)).
+ \end{gathered}
+\end{equation}
+The linear map in \eqref{eq:saddleP} is invertible. In this
+proof we set
+\(D=|P_0|+|b_1|+|c_1|\).
+We still have \(A(1)=0,\ A\to t(1-t)\) in \(C^1\) and
+\(f_t\to1-2t\). Here \(k\) denotes \(A(0)\) in this new chart
+only. The turning argument, \eqref{eq:MN}, \eqref{eq:log} with
+\(dK=0\), \eqref{eq:Jmono} and \eqref{eq:outer} apply without
+change. The limiting speed in \eqref{eq:compact} is
+\(\rho_{B_0}\). As before, \(D=0\) gives an identity return.
+
+Suppose that three cycles occur along a sequence tending to the
+given field and graphic. We choose \(I\), \(\alpha=P(\sigma)\)
+and the first listed cycle as in \secnum{sec:balance}.
+The speed estimates \eqref{eq:short}--\eqref{eq:regsmall} hold,
+and \(|\alpha|=o(\sqrt{k_++s})\).
+Indeed, the first barrier in Lemma~\ref{lem:small} still applies
+because \(2rE\le0\). For the lower bound on \([t/2,t]\) we can
+choose the speed barrier so small that below it the magnitude of
+\(2rE\) is an arbitrarily small multiple of \(t\). Since \(d=0\),
+only \(\RR,\OO\) enter the contradiction at the last zero.
+
+On the short interval the sign of \(2rE\) favors the upper
+barrier. At the lower barrier \(E=C_7 V_0\) of the same proof,
+the magnitude of \(2rE\) is less than \(A/2\) for sufficiently
+small \(C_7\). The same choice works for the lower barrier on
+\([2s,T]\).
+It follows from \eqref{eq:log} and \eqref{eq:Jmono} that
+\begin{equation}\label{eq:hyper}
+ |\alpha|J=O(D),\qquad
+ \int_s^T\frac{|P|}{u_\ee}\dl=O(D)
+\end{equation}
+over the interval from the first listed cycle through \(I\).
+Since \(J\to\infty\), we have \(P_0=o(D)\).
+
+\step{Step 2. The sign at the proposed zeros.}
+We pass to a subsequence with \((b_1,c_1)/D\to(\bar b,\bar c)\).
+With \(p_0=2B_0-1,\ R_0=(p_0+1)/p_0,\ r_0=1-B_0\), the first
+listed cycle satisfies the limiting moment condition
+\begin{equation}\label{eq:fixedmoment}
+ \int_0^{R_0} t^{-2r_0}(\bar b+\bar c t)\rho_{B_0}(t)\dd t=0.
+\end{equation}
+To obtain it, we multiply \eqref{eq:Z} with \(d=0\) by
+\(t^{-2r}\) and integrate between the two turns, where \(Z=0\).
+Equation \eqref{eq:hyper} gives the same relative energy bound
+as in Lemma~\ref{lem:moment}. In particular at a fixed small
+\(\zeta\) the absolute value of
+\(\zeta^{-2r}Z(\zeta)/D\) has upper limit at most
+\(C\zeta^{-2r_0}\rho_{B_0}(\zeta)^2\), which tends to zero.
+This proves \eqref{eq:fixedmoment}.
+
+The weight in \eqref{eq:fixedmoment} is proportional to
+\(t^{p_0-1/2}(1-t/R_0)^{1/2}\). Its mean is
+\(R_0(p_0+1/2)/(p_0+2)\) by integration by parts.
+Since \(|\bar b|+|\bar c|=1\), we have
+\(\bar c\ne0,\ \bar b/\bar c=-R_0(p_0+1/2)/(p_0+2)\).
+At either chosen zero of \(\LL\) we obtain a different weighted
+mean. By \eqref{eq:regsmall} and \eqref{eq:outer},
+\begin{equation}\label{eq:fixedslope}
+ -\alpha J/D\longrightarrow
+ 2\int_0^{R_0}\frac{\bar b+\bar c t}{\rho_{B_0}(t)}\dd t\ne0 .
+\end{equation}
+Indeed the mean for the latter weight is \(R_0/2\), which
+differs from the former mean since \(p_0>1\). By monotonicity
+\(|\alpha|J\asymp D\) throughout \(I\).
+
+\step{Step 3. Strict monotonicity on \(I\).}
+We fix \(0<\vartheta<\min(1,-2r_0)\).
+By \eqref{eq:hyper} and \eqref{eq:MN}, on either branch we have
+\[
+ M(t)\le C A(s)(s/t)^\vartheta,\qquad N_1(t)\asymp t-s .
+\]
+The latter estimate follows by integrating the propagator
+\((t/\xi)^{2r}\exp(O(D))\) against \(f_t\dd\xi\).
+
+If \(k\le C_0s\), then \eqref{eq:shallow} holds since \(r<0\).
+The proof of Lemma~\ref{lem:shallow} from \eqref{eq:shallowMN}
+onwards gives \(J_X\ge cJ\) and
+\(\RR_X+\OO_X=o(D)\). Hence \(\LL_X\) has the sign of \(\alpha\).
+
+It remains to consider sequences with \(s/k\to0,\ k>0\).
+For \(2s\le t\le T\) we have
+\[
+ u^2\asymp k+t .
+\]
+The lower bound is \eqref{eq:long}. For the upper bound use
+variation of constants in \eqref{eq:f} with coefficient
+\(2r+2\ee P/u\). By \eqref{eq:hyper} the propagator is at
+most \(C(\xi/t)^\vartheta\) and \(A(\xi)\le C(k+\xi)\).
+Consequently with \(L_0=\log(k/s)\),
+\[
+ J\le C(1+L_0)/\sqrt k,\qquad J_X\ge c/\sqrt k .
+\]
+The second estimate uses just \([k,2k]\) in \eqref{eq:Jmono}.
+In \(\RR_X\) the integral up to \(2s\) and the endpoint terms
+contribute \(O(Ds/\sqrt k)\) by differentiation at fixed \(\tau\),
+\eqref{eq:short} and \(N_1\asymp t-s\).
+The rest has absolute value bounded by
+\[
+ CD k s^\vartheta\int_{2s}^T\frac{t^{-\vartheta}}{(k+t)^{3/2}}\dd t
+       \le C D\sqrt k\,(s/k)^\vartheta .
+\]
+Also \(\OO_X=O(Dk s^\vartheta)\). These errors are
+\(o(D/(1+L_0))\), whereas
+\(|\alpha|J_X\ge c D/(1+L_0)\).
+Hence \(\LL_X\) has the sign of \(\alpha\) also in this case.
+Its nonvanishing throughout \(I\) excludes both two distinct
+zeros of \(\LL\) and one double zero.
+\end{proof}
+
+\newpage
+As \(B_0\downarrow1\), the Jacobian in Step~1 becomes singular.
+Both the difference of the two means in Step~2 and the available
+exponent \(\vartheta\) tend to zero as well.
+The contribution of \(d\) in \eqref{eq:log} and the scale in
+Theorem~\ref{thm:transition} describe what replaces this
+strict monotonicity in the critical chart.
+
+\outlineentry{2}{Proof of Theorem 1}{main-proof}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+At \(B_0=1\) the upper bound is Proposition~\ref{prop:upper}
+and the lower bound follows from \eqref{eq:rational}.
+By continuity of \eqref{base} and \eqref{graphic}, shrinking
+the coefficient and tube radii at \(X_1,\Gamma_1\) by half
+gives a uniform bound of three for all nearby \(B_0\).
+
+For each fixed \(1<B_0<9/8\), Proposition~\ref{prop:right}
+gives the upper bound of two and part~(\ref{it:two}) of
+Theorem~\ref{thm:transition} gives the matching lower bound.
+
+To exclude uniform radii for this bound, we fix \(0<b<\bc\)
+in part~(\ref{it:three}) of
+Theorem~\ref{thm:transition}. The fields approach \(X_{1+bh}\)
+in coefficient distance, and all three cycles approach
+\(\Gamma_{1+bh}\) in Hausdorff distance by continuity.
+Thus any fixed pair of positive radii would admit all three
+cycles for sufficiently small \(h\), as claimed.
+\end{proof}

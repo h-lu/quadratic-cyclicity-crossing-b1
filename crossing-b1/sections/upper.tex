@@ -1,0 +1,132 @@
+\section{A uniform bound of three}\label{sec:upper}
+
+Proposition~\ref{prop:derivatives} applies to long passages with
+\(s/k\to0\). To use it at a critical point of \(\LL\) in \(I\),
+we must first rule out all other scales. We do so by estimating
+\(\LL_X\) for \(k\le C_0s\), a range that includes turns
+arbitrarily close to a saddle in the finite plane.
+
+\begin{lemma}\label{lem:shallow}
+Along a sequence in \(I\) with \(k\le C_0 s\) for fixed \(C_0>0\),
+one has \(\LL_X>0\) eventually.
+\end{lemma}
+
+\begin{proof}
+We show that the derivative of \(\alpha J\) is positive and
+dominates the derivatives of the other terms in \eqref{eq:log}.
+
+\step{Step 1. A lower bound for \(J_X\).}
+Since \(X_1^*\le X\), the inequality \(k\le C_0s\)
+also holds at \(X_1^*\). Lemma~\ref{lem:alternative} gives \(a/d\to1\)
+and \(\alpha J(X_1^*)/d\to4\pi\).
+By \eqref{eq:Jmono}, \(\alpha J/d\) is bounded below by a
+positive constant at the turn under consideration.
+
+To estimate the variations in \eqref{eq:Jmono}, we first bound
+the integral of the difference between \(f_E\) and \(2\lambda(t)\).
+If \(k\ge0\), then
+\(J\le C/\sqrt s\) by \eqref{eq:short}--\eqref{eq:long}, so
+\(|\alpha|J=o(1)\) by \eqref{eq:small}. If \(k<0\), the bound
+\eqref{eq:shallow} holds at \(X_m^*\), and \eqref{eq:log}
+gives \(|\alpha|J(X_m^*)=O(D)\). In either case, using also
+\eqref{eq:regsmall} and \eqref{eq:shallow}, we have
+\[
+ \int_s^T |f_E-2\lambda(t)|\dl=o(1)
+\]
+on each branch. Thus, with \(\gamma=1/40\),
+\begin{equation}\label{eq:shallowMN}
+ M(t)\le C A(s)(t/s)^\gamma,\qquad
+ N_1(t)\ge c_{13}(t-s).
+\end{equation}
+The latter estimate follows from \eqref{eq:MN} by integrating
+the propagator lower bound \(c(\xi/t)^\gamma\) against
+\(f_t\dd\xi\). Also \(u^2\le C(t-s)\) by
+\eqref{eq:short} and \eqref{eq:shallow}. It follows from
+\eqref{eq:Jmono} that \(J_X\ge c_{14}J\).
+
+\step{Step 2. The other derivatives.}
+For the terms involving the speed we use
+\begin{equation}\label{eq:intM}
+ \int_s^T \frac{M}{u}\dl=O(\sqrt s).
+\end{equation}
+To prove \eqref{eq:intM}, set \(g=k_++s-\sigma\asymp A(s)\).
+On \((s,2s]\) the integral is bounded by
+\(Cg\int_0^{\log2}(g\tau+s\tau^2)^{-1/2}\dd\tau
+ \le C\sqrt g\). On \([2s,T]\) use \(g\le Cs\),
+\eqref{eq:long} and \eqref{eq:shallowMN}.
+Hence \(K_X=O(\sqrt s)\) and
+\(\OO_X=O(D s^{1-\gamma})\).
+
+Direct differentiation of \(\RR\) would introduce \(u^{-3}\)
+at the moving endpoint. We avoid this singularity by integrating
+by parts. Let \(Q=(P-\alpha)/A\). Then \(|Q|+|tQ'|\le CD\).
+For \(k\le0\) this follows by cancelling \(t-\sigma\) in numerator
+and denominator, and for \(k>0\) it follows from \(A\asymp k+t\).
+Adding the speed equations with
+\(W=u_++u_-\) gives
+\begin{equation}\label{eq:parts}
+ \RR=\int_s^T Q(t)\left(\frac{\dd W}{\dd\log t}
+      -\lambda(t)W+
+       d c(t)\sume\frac{\ee u_\ee^2}{1-\ee j(t)u_\ee}\right)\dl .
+\end{equation}
+When we integrate the first term of \eqref{eq:parts} by parts,
+the lower boundary value vanishes, and the differentiated integrals
+are bounded by
+\(CD\sum_\ee\int_s^T M_\ee/u_\ee\dl\). This uses
+\(\partial_X u=M/u\) and the vanishing of all the undifferentiated
+speed terms at \(s\). The upper boundary term has derivative
+\(O(Ds^{1-\gamma})\). By \eqref{eq:intM} we get
+\(\RR_X=O(D\sqrt s)\). Now \eqref{eq:log} gives the desired
+sign since \(\alpha J_X\ge c_{14}\alpha J\) and \(D\asymp d\).
+\end{proof}
+
+We can now bound the number of critical points of \(\LL\) in
+\(I\). In the case of three cycles we also locate the maximum
+that determines how far the cycles can extend to the saddle side.
+
+\begin{proposition}\label{prop:upper}
+There are coefficient and tube neighborhoods of \(X_1,\Gamma_1\)
+with at most three limit cycles per field, counted with multiplicities.
+Along any sequence with three such cycles in shrinking neighborhoods,
+\(k>0,\ d>0\)
+and \(\alpha>0\) eventually, in the normalization \(d\ge0\).
+At a depth in \([X_1^*,X_2^*]\), the function \(\LL\) has a
+strict local maximum with \(\LL\ge0\) and \(s/k\to0\).
+At this maximum the hypotheses \eqref{eq:hypdeep} hold and
+\begin{equation}\label{eq:product}
+ \alpha\asymp d V_+ V_-
+\end{equation}
+for sufficiently small fixed \(\de\) in \eqref{eq:cut}.
+\end{proposition}
+
+\begin{proof}
+By Rolle's theorem, \(\LL_X\) vanishes between successive
+chosen zeros of \(\LL\), or at their common depth if they coincide.
+By Lemma~\ref{lem:shallow}, every sequence of these derivative
+zeros has \(k>0\) eventually and \(s/k\to0\).
+Lemma~\ref{lem:small} gives \(|\alpha|/\sqrt k\to0\).
+Passing to subsequences on which \(d/D\) has a limit, we get
+\eqref{eq:hypdeep} either directly or by
+Lemma~\ref{lem:alternative}. In particular \(d>0\) eventually.
+By \eqref{eq:Lx}, \(\alpha>0\) eventually and
+\(\alpha\sum 1/V_\ee\asymp d\sum V_\ee\), proving
+\eqref{eq:product}. Since we can make this argument on every subsequence, the
+estimates hold along the original sequence.
+
+Two zeros of \(\LL_X\) in \(I\) would give a zero of
+\(\LL_{XX}\) between them or at their common depth. Its turn would again satisfy
+\eqref{eq:hypdeep}, since \(s\) decreases with \(X\) and the
+field is fixed throughout \(I\). This contradicts
+\eqref{eq:Lxx}. Thus along a sequence with three cycles there
+is just one critical point of \(\LL\) in \(I\) eventually.
+It is a strict local maximum by \eqref{eq:Lxx}. Its value is
+positive if \(X_1^*<X_2^*\) and zero if \(X_1^*=X_2^*\).
+The smallest of the three minima is at most the value of \(s\)
+at this maximum and is therefore \(o(k)\).
+
+If the stated neighborhoods did not exist, one could take a
+sequence of fields tending to \(X_1\) with four cycles each in
+tubes shrinking to \(\Gamma_1\). There would be at least three
+chosen zeros of \(\LL\) and hence at least two of \(\LL_X\).
+The contradiction proves the uniform upper bound.
+\end{proof}

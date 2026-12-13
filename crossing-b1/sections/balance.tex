@@ -1,0 +1,287 @@
+\section{Restrictions imposed by a cycle and a critical point}\label{sec:balance}
+
+A cycle gives a zero of \(\Delta\), while a critical point of
+\(\Delta\) gives a zero of \(\LL\). We use these two conditions
+together to restrict the coefficients. Throughout the upper bounds
+we count cycles and zeros with multiplicity.
+
+Suppose that at least three cycles occur along the sequence of
+\secnum{sec:return}. For each field we select a finite list of
+\(m+1\ge3\) cycles in order of nondecreasing depth, repeating each
+depth at most as often as its multiplicity allows. To each
+consecutive pair we associate a zero \(X_i^*\) of \(\LL\).
+
+For two distinct depths we choose the first zero of \(\LL\) in
+the open interval between them. Rolle's theorem gives a zero, and
+analyticity on a neighborhood of the closed interval ensures that
+there is a first one. Indeed, if \(\LL\) vanished identically there,
+\(\Delta\) would be constant by \eqref{eq:displacement}, contrary
+to isolation.
+
+For two equal depths we take their common value. By
+\eqref{eq:displacement}, a zero of \(\Delta\) of order \(j\ge2\)
+is a zero of \(\LL\) of order \(j-1\). Thus the \(m\) chosen zeros
+of \(\LL\) respect their multiplicities. We use the same convention
+when applying Rolle's theorem to \(\LL\) and to \(\LL_X\). Write
+\[
+ I=[X_1^*,X_m^*],\qquad k_+=\max(k,0).
+\]
+The interval \(I\) may consist of a single point. All estimates on
+such intervals are uniform along the sequence. Equivalently, we
+can test each estimate on arbitrary sequences of points in these
+intervals. The first cycle in the list has depth at most \(X_1^*\).
+We will use this fact to transfer bounds on the integrals at
+\(X_1^*\) to that cycle.
+
+\subsection{The two speeds at a turn}
+
+The ratio \(|\alpha|/\sqrt{k_++s}\) controls the two speeds just
+after the turn. To estimate it we first use a zero of \(\LL\)
+without assuming comparability of the speeds.
+
+\begin{lemma}\label{lem:small}
+At every chosen zero and throughout the interval from the first listed
+cycle to \(X_m^*\),
+\begin{equation}\label{eq:small}
+ |\alpha|=o(\sqrt{k_++s}),\qquad
+ \alpha=o(D),\qquad \mu=o(D).
+\end{equation}
+On this interval, with \(0<\tau=\log(t/s)\le\log2\) in the first
+estimate, one has
+\begin{align}
+ u_\ee^2&\asymp (k_++s-\sigma)\tau+s\tau^2
+                                  &&(s<t\le2s),\label{eq:short}\\
+ u_\ee&\ge c_3\sqrt{k_++t}         &&(2s\le t\le T),\label{eq:long}\\
+ \sume\int_s^\zeta\frac{t-\sigma}{u_\ee}\dl
+     &\le C\sqrt\zeta              &&(s<\zeta\le T).\label{eq:regsmall}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+We begin at the deepest chosen zero, derive bounds for both
+speeds, and then compare \(\alpha\) and \(\mu\) with \(D\).
+
+\step{Step 1. Smallness of \(\alpha\) at \(X_m^*\).}
+Suppose that \(|\alpha|\ge c_4\sqrt{k_++s}\) along a
+subsequence at \(X_m^*\), for some \(c_4>0\). We choose
+\(t_0=C_4\alpha^2\) with \(C_4\) fixed large enough that
+\(t_0\ge4s\), and set \(L_0=\log(t_0/s)\).
+On \([s,t_0]\), \(A=O(\alpha^2)\) and
+\(P=\alpha+O(D\alpha^2)\). On the branch with \(\ee\alpha<0\)
+we have \(u_\ee\le C_5|\alpha|\). Indeed at this upper barrier
+the term \(-C_5\alpha^2\) dominates \(A\) for large fixed \(C_5\),
+and the other terms of \eqref{eq:f} are \(o(\alpha^2)\) after
+fixing \(C_5\). Thus \(|\alpha|J\ge L_0/C_5\).
+
+On \([t_0,T]\) both speeds are bounded below by a constant times
+\(\sqrt t\). To see this on any \([t/2,t]\) with \(t\ge t_0\),
+use \(A(\xi)\ge c_6 t\) there and \(|P(\xi)|\le C\sqrt t\).
+As long as the speed is below a sufficiently small multiple of
+\(\sqrt t\), \(\dd E/\dd\log\xi\ge c_6t/2\).
+The speed is increasing by \eqref{eq:MN}. Consequently
+\[
+ |\RR|\le CD(\alpha^2J+1).
+\]
+Also \(K=O(1+L_0)\). If \(L_0\ge|\log|\alpha||\), this follows
+from boundedness of the speeds and \(\log(T/s)=O(1+L_0)\).
+Otherwise \(\log(T/s)\le3|\log|\alpha||+O(1)\), and
+\eqref{eq:f} gives \(\dd E/\dd\tau\le C(t+\alpha^2)+E/4\)
+by Young's inequality. Integration gives
+\(u_\ee\le C(\sqrt t+|\alpha|(t/s)^{1/8})\), whose integral
+in \(\dd\tau\) is bounded. At the chosen zero,
+\eqref{eq:log} would now give \(|\alpha|J=o(|\alpha|J)\).
+This proves the first estimate in \eqref{eq:small} at \(X_m^*\),
+hence at all smaller depths.
+
+\step{Step 2. Bounds for the speeds.}
+On \([s,2s]\), \(A\asymp k_++s-\sigma+s\tau\).
+Let \(V_0=(k_++s-\sigma)\tau+s\tau^2\). At \(E=C_7 V_0\)
+with \(C_7>0\) fixed, the last three terms of \eqref{eq:f}
+are \(o(A)\) since \(\sqrt{V_0}/A\le C/\sqrt{k_++s}\) and
+\(V_0/A\) is bounded. Using small and large values of \(C_7\)
+as barriers gives \eqref{eq:short}. For \(t\ge2s\) we have
+\(A\asymp k_++t\). A small multiple of \(k_++t\) is a lower
+barrier for \(E\) by \eqref{eq:f} and \eqref{eq:short}.
+This proves \eqref{eq:long}. To obtain \eqref{eq:regsmall}, we
+use \((t-\sigma)/u_\ee\le C\sqrt{s/\tau}\) on \([s,2s]\) and
+\eqref{eq:long} above \(2s\).
+
+\step{Step 3. Comparison with \(D\).}
+Since \(\int_0^T\dd t/(t\rho(t))=\infty\), it follows from
+\eqref{eq:compact} that \(J\to\infty\).
+To see that \(K/J\to0\), we split the integrals at a fixed
+\(\zeta\), use \(u_\ee(t,s)\le u_\ee(\zeta,s)\) below \(\zeta\),
+and then let \(\zeta\downarrow0\). Dividing \eqref{eq:log} by \(DJ\)
+at a zero yields \(\alpha=o(D)\).
+By \eqref{coeff}, \(P(0)=(1-2B)\mu+o(D)\) and
+\(P(\sigma)-P(0)=O(D\sigma)\), so \(\mu=o(D)\).
+\end{proof}
+
+\subsection{A moment of the full cycle}
+
+On a cycle the two energies agree at the right turn. If the
+difference near the left turn is negligible in the sense of
+\eqref{eq:tailmoment}, integrating over the finite arc determines
+the limiting ratio of \(a\) to \(d\).
+
+\begin{lemma}\label{lem:moment}
+Suppose \(\mu=o(D)\). If on a cycle with turn \(s\)
+\begin{equation}\label{eq:tailmoment}
+ \lim_{\zeta\downarrow0}\limsup
+ \frac{|E_+(\zeta,s)-E_-(\zeta,s)|}{D}=0 ,
+\end{equation}
+then \(a-d=o(D)\), so \(D\asymp d\) and \(a/d\to1\).
+A sufficient condition for \eqref{eq:tailmoment} on a cycle
+in the interval of Lemma~\ref{lem:small} is
+\begin{equation}\label{eq:integrated}
+ |\alpha|J+dK=O(D).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For fixed \(\zeta>0\) we follow both branches from \(\zeta\)
+to their common right turn and write \(Z=E_+-E_-\).
+On either side of \(T\) the difference equation is
+\begin{equation}\label{eq:Z}
+ \frac{\dd Z}{\dd\log t}
+ =2\lambda(t)Z+
+ \sume\left(P(t)u_\ee-d\,\frac{c(t)u_\ee^3}{1-\ee j(t)u_\ee}\right).
+\end{equation}
+Take a subsequence with \((a,d)/D\to(\bar a,\bar d)\).
+On compact height intervals,
+\(P/D\to\bar a t+\bar d t(1-t)\) by \eqref{coeff}.
+The integrating factor for \(2\lambda(t)\) on the finite interval
+tends to one. At the right turn \(Z=0\), and that turn tends to
+\(2\). The speeds converge to \(\rho\) in the interior and are
+bounded up to the turn. Thus \eqref{eq:Z} divided by \(D\), followed
+by \eqref{eq:tailmoment}, gives
+\[
+ 0=2\int_0^2\big[(\bar a+\bar d(1-t))\rho
+                  -\bar d\rho^3/t\big]\dd t
+   =2(\bar a-\bar d)\int_0^2\rho\dd t .
+\]
+Since \(|\bar a|+\bar d=1\), this proves the conclusion.
+
+To prove sufficiency of \eqref{eq:integrated}, we write \eqref{eq:f} as
+\(\dd E_\ee/\dd\tau=A+(2\lambda(t)+g_\ee)E_\ee\).
+Here \(|g_\ee|\le C(|P|/u_\ee+d u_\ee)\).
+By \eqref{eq:regsmall} and \eqref{eq:integrated} the integral
+of \(|g_\ee|\) up to \(T\) is \(O(D)\).
+Variation of constants and \(A>0\) show that the two energies
+differ by a factor \(1+O(D)\), irrespective of the size of the
+common integrating factor for \(2\lambda(t)\).
+Equation \eqref{eq:compact} now gives \eqref{eq:tailmoment}.
+\end{proof}
+
+\step{Contribution of the regular arc.}
+To compute \(\OO\), we parametrize the regular arc by its right
+turn \(t_R\) and denote its two speeds by \(\widehat u_\ee\).
+We differentiate both branches with respect to \(t_R\) as in
+\eqref{eq:MN}. In the quotient defining \(\Phi'\), the negative
+branch supplies the numerator and the common initial factor
+\(-A(t_R)/t_R\) cancels. Hence
+\begin{equation}\label{eq:outer}
+ \OO=\sume\int_T^{t_R}
+     \left(\frac{P(t)}{\widehat u_\ee}-dG_\ee(t,\widehat u_\ee)\right)\dl.
+\end{equation}
+The singularity at \(t_R\) is bounded by a constant times
+\((t_R-t)^{-1/2}\) uniformly, since \(A(t_R)\to-2\).
+If \(a/d\to1,\ \mu=o(d)\), then
+\(P(t)/d\to t(2-t)\). The limiting integrand in
+\eqref{eq:outer} divided by \(d\), for each branch and with
+measure \(\dd t/t\), is \(-2\rho\). The same calculation applies
+below \(T\) for \(-K+\RR/d\) whenever the part of \(K\) near zero
+is uniformly small. In that case \eqref{eq:regsmall} yields
+\begin{equation}\label{eq:fourpi}
+ -K+(\RR+\OO)/d\longrightarrow
+ -4\int_0^2\rho(t)\dl=-4\pi .
+\end{equation}
+
+\subsection{The alternative when the integral of speed is large}
+
+When \(K\) is large, the sufficient condition
+\eqref{eq:integrated} for the moment argument may fail. In that
+case we use the length of the passage and the sign of \(\lambda\)
+to obtain the bounds needed for differentiation.
+
+\begin{lemma}\label{lem:alternative}
+Along any subsequence with \(d/D\to0\), one has
+\(d>0,\ k>0\) eventually and
+\begin{equation}\label{eq:alternative}
+ \frac dD K(X_1^*)\longrightarrow\infty,\qquad
+ |\lambda|=o(d/D),\qquad
+ \frac dD \log(k/s)\longrightarrow\infty\quad(X\in I).
+\end{equation}
+If \(k\le C s\) at \(X_1^*\) for any fixed \(C>0\), then
+\(D\asymp d,\ a/d\to1\) and
+\begin{equation}\label{eq:shallowzero}
+ \alpha J(X_1^*)/d\longrightarrow 4\pi .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We first treat the case of bounded \(dK/D\) at \(X_1^*\).
+For \(d/D\to0\) we then estimate the length of the passage and
+bound \(|\lambda|\) by considering the two possible signs of
+\(\lambda\).
+
+\step{Step 1. Bounded \(dK/D\).}
+If \(dK=O(D)\) at \(X_1^*\), then \eqref{eq:log} and
+\eqref{eq:regsmall} imply \(|\alpha|J=O(D)\).
+By monotonicity both estimates apply to the first listed cycle.
+Lemma~\ref{lem:moment} gives \(a/d\to1\). In particular this
+covers \(k\le C s\) at \(X_1^*\), since then
+\begin{equation}\label{eq:shallow}
+ u_\ee\le C'\sqrt t\quad(s\le t\le T)
+\end{equation}
+by integrating \(\dd E/\dd\tau\le C't+E/4\), using
+\eqref{eq:small}. Equation \eqref{eq:fourpi} applies and gives
+\eqref{eq:shallowzero}.
+
+\step{Step 2. Length of the passage when \(d/D\to0\).}
+In this case Step~1 rules out bounded \(dK/D\) even on a
+subsequence. This proves the first limit in \eqref{eq:alternative}
+and also gives \(k/s\to\infty\) at \(X_1^*\).
+For \(k>s\), Young's inequality and \eqref{eq:small} give
+\begin{equation}\label{eq:rough}
+ u_\ee\le C\left(\sqrt t+\sqrt k(t/s)^{1/8}\right),\qquad
+ K\le C(1+\log(k/s)).
+\end{equation}
+For the second inequality use boundedness up to \(t=k(k/s)\)
+or \(T\), whichever comes first. Above \(k(k/s)\) the second
+term in the speed estimate is at most \(\sqrt t\).
+This proves the last assertion of \eqref{eq:alternative} by
+monotonicity of \(X\).
+
+\step{Step 3. The size of \(\lambda\).}
+Suppose that \(|\lambda|\ge c_8 d/D\) along a subsequence.
+If \(\lambda>0\), the terms involving \(P\) cancel when we add
+the two equations for \(u_\ee\).
+For \(W=u_++u_-\), using \(A>0\) and bounded
+speeds, we obtain
+\[
+ \frac{\dd W}{\dd\tau}
+ \ge(\lambda-Ct-Cd)W\ge(\lambda/2-Ct)W .
+\]
+Thus \(\lambda\int_s^T W\dl\le C\) by integration, contradicting
+\(dK/D\to\infty\).
+
+If \(\lambda<0\), the propagator for
+\(2\lambda(t)\) between \(\xi\) and \(t\) is bounded by
+\(C(\xi/t)^{2|\lambda|}\), since
+\(\lambda(t)=\lambda+O(t)\). At \(X_1^*\),
+\[
+ |\alpha|\le C(dK+D)/J=o(d)
+\]
+by \eqref{eq:log}, \(dK/D\to\infty\) and \(K/J\to0\).
+We now integrate \eqref{eq:Z} on the first listed cycle up to
+\(\zeta\le T\).
+Since \(P=\alpha+O(Dt)\) and the speeds increase, we have
+\[
+ |Z(\zeta)|\le C\left[
+  \frac{|\alpha| W(\zeta)+dW(\zeta)^3}{|\lambda|}
+       +D\zeta W(\zeta)\right].
+\]
+By \eqref{eq:compact} this proves \eqref{eq:tailmoment},
+again contradicting \(d/D\to0\).
+\end{proof}

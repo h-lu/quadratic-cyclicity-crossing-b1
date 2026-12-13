@@ -1,0 +1,240 @@
+\section{Attainment near the boundary and on the elliptic side}\label{sec:rates}
+
+For \(k=h^3>0\), the sign changes in \secnum{sec:realization}
+occur at bounded positive values of \(z=h\log(k/s)\). By
+continuity of the limit and a finite covering argument, these
+constructions suffice for \(b=(B-1)/h\) in any compact subset of
+\((-\infty,\bc)\). Two limiting regimes remain. When \(b\to\bc\),
+the maximum in \eqref{eq:maximum} can approach the endpoint of the
+speed interval. When \(b\to-\infty\), the two powers of \(t\)
+in the unperturbed energy separate on a different scale.
+
+In both regimes we use the path \eqref{eq:path}. For fixed
+\(B,k\) and a compact interval of regular turns, the first
+variation formulas \eqref{eq:mel}--\eqref{eq:derivmel} follow
+from the fixed-parameter calculation in Lemma~\ref{lem:error}.
+We first find four strictly alternating signs of \(D_1\).
+Analytic dependence and compactness then allow us to choose
+\(\theta>0\) small enough to preserve all four signs for
+\(\Delta/\theta\) and to keep the displacement defined throughout
+the intervening interval. This choice may depend on both \(B\)
+and \(k\).
+
+\subsection{Approach to \texorpdfstring{\(b=b_*(h)\)}{b = b*(h)} from below}
+
+Suppose \(h\to0,\ b\to\bc,\ b<b_*(h)\). We start with the
+matched parameters \(n_1,a_1\) from \eqref{eq:balanceedge}.
+For the unperturbed energy \(E^0\) in \eqref{eq:us}, we have
+\begin{equation}\label{eq:us-edge}
+ u_s^2=S(t)-S(s)(s/t)^{2e}\qquad(0<s\le k,\ s\le t\le t_s).
+\end{equation}
+We use \(D_1(0)\) for the limit as \(s\downarrow0\), at fixed
+parameters. By \eqref{eq:balanceedge},
+\eqref{eq:Hexplicit} and Lemma~\ref{lem:asymptote},
+\begin{equation}\label{eq:endpoint}
+ D_1(0)=0,\qquad \lim_{s\downarrow0}L_1(s)=\HH(h,b)>0 .
+\end{equation}
+In applying that lemma, the path \eqref{eq:path} with
+\(n_1=(k-\chi w_0^2)/p\) has the same first jet as
+\eqref{eq:normalized} at \(d=\theta=0\).
+
+\step{The sign at \(s=k\).}
+We claim that \(D_1(k)>0\) for all sufficiently small \(h\)
+in this regime. To see the contribution from the lower endpoint,
+we compare the moments at \(s=k\) with their limits at \(s=0\).
+Write
+\[
+ M_j(s)=\int_s^{t_s} t^{2e+j}u_s\dl,\qquad j=0,1,2.
+\]
+For \(s\downarrow0\) these tend to the \(M_j\) of
+Proposition~\ref{prop:edge}, for fixed \(h>0\).
+As \(h\to0,\ b\to\bc\),
+\begin{equation}\label{eq:masses}
+ \begin{aligned}
+ M_0&=\pi+Q_0/2+o(1),& M_0(k)&=\pi+o(1),\\
+ M_j&=\pi/2+o(1),& M_j(k)&=\pi/2+o(1)\quad(j=1,2).
+ \end{aligned}
+\end{equation}
+Indeed \(|\sqrt S-w_0|\le C\sqrt t\) up to \(T_*\).
+The subtracted constant contributes
+\(w_0 T_*^{2e}/(2e)=Q_0/2+o(1)\) to \(M_0\).
+For \(M_j(k)\) we have \(u_k\le C\sqrt t\) by \eqref{eq:us}
+and \(r=-e<0\). The remaining limits follow by dominated
+convergence. Likewise \(\int_k^{t_k}u_k\dd t/t\to\pi\).
+
+Using \(\psi-B S=2B w_0^2+q_1t-(p+2)n_1t^2\) as in the proof
+of Proposition~\ref{prop:edge}, subtract the moment in
+\eqref{eq:balanceedge} from \eqref{eq:mel} at \(s=k\).
+Since \(q_1,n_1=O(w_0^2)\), \eqref{eq:us-edge} and
+\eqref{eq:masses} give
+\begin{align*}
+ \frac{D_1(k)}{2T^{-2e}w_0^2}
+ &=2B[M_0(k)-M_0]+
+    B\frac{S(k)k^{2e}}{w_0^2}\int_k^{t_k}u_k\dl+o(1)\\
+ &\longrightarrow \pi-\bc^{-3/2}=\pi/3 .
+\end{align*}
+Here \(k^{2e}\to1,\ S(k)/w_0^2\to1\).
+
+\step{Three further signs at smaller turns.}
+We now fix one such pair \(h,b\).
+By \eqref{eq:endpoint} and \eqref{eq:derivmel}, \(D_1\)
+increases to zero with increasing \(X\) at sufficiently large
+depth. There is therefore \(s_1\in(0,k)\) with \(D_1(s_1)<0\).
+
+We decrease \(\chi\) slightly from \(3B\), set
+\(n_1=(k-\chi w_0^2)/p\), and choose \(a_1\) again so that
+\(D_1(0)=0\). This equation is linear in \(a_1\) with strictly
+positive coefficient. We can thus preserve the strict signs at
+\(k,s_1\). Now \(\Sigma=2(\chi-3B)<0\) at \(d=0\), so
+\(L_1\to-\infty\) by \eqref{eq:asymptote}. Consequently \(D_1\)
+decreases to zero at large depth, and \(D_1(s_2)>0\) for some
+\(0<s_2<s_1\).
+
+Finally we decrease \(a_1\) slightly while preserving these three
+signs. Then \(D_1(0)<0\), so \(D_1(s_3)<0\) for some \(0<s_3<s_2\).
+The four signs \(+,-,+,-\) at \(k,s_1,s_2,s_3\) now hold for a
+single pair \(a_1,n_1\).
+This construction works for every positive value of \(\HH(h,b)\)
+in this regime, without a lower bound on its size.
+
+\subsection{Separated scales on approach from the elliptic side}
+
+For the remaining regime we take \(r=1-B\downarrow0,\ k>0\)
+with \(\kappa=\sqrt{k/r^3}\to0\). We now choose the four turns
+in an interval of energies that shrinks with \(r\), before varying
+the field. Write \(w_1^2=k/r=r^2\kappa^2\)
+and \(L_k,N_k\) as in \eqref{eq:S}. For a real number \(y\)
+near \([-1,4]\) choose \(s\) by the equation
+\begin{equation}\label{eq:ymatch}
+ y=\frac{w_1^2-L_k s+N_k s^2}{r^2 s^{2r}} .
+\end{equation}
+The right side \(y(s)\) has derivative
+\(\dd y/\dd X=2A_k(s)s^{-2r}/r^2>0\) for \(0<s<T\), and
+\[
+ \lim_{s\downarrow0}y(s)=+\infty,\qquad
+ \lim_{r,\kappa\downarrow0}y(t)=-\infty
+      \quad\text{for every fixed }0<t\le T.
+\]
+Thus the indicated turns exist uniquely and tend uniformly to zero.
+Formula \eqref{eq:us} now gives
+\begin{equation}\label{eq:uy}
+ u_s^2=L_k t-N_k t^2-w_1^2+r^2 y t^{2r}.
+\end{equation}
+On \(0<t\le3\) we extend the speed by zero outside the two
+turns, equivalently taking the square root of the positive part
+of the right side. Indeed, if we multiply the right-hand side of \eqref{eq:uy}
+by \(t^{-2r}\) before taking the positive part, its derivative
+has the sign of \(A_k\).
+
+For this choice of turns we set
+\[
+ n_1=\frac{k-6r^2\kappa}{p},\qquad
+ a_1=1/p-r^2/(2\pi).
+\]
+We claim that at each of the four test values of \(y\) below
+\begin{equation}\label{eq:corner}
+ D_1(s)/r^2\longrightarrow
+       -\tfrac12-2\pi y+3\pi y_+-2(y_+)^{3/2},
+       \qquad y_+=\max(y,0).
+\end{equation}
+To isolate the contribution from \(t=0\), we set
+\(g(t)=r\sqrt{(y t^{2r}-\kappa^2)_+}\).
+By \eqref{eq:uy}, \(|u_s-g|\le C\sqrt t\), and \(u_s-g\)
+tends pointwise to \(\rho\) extended by zero.
+For \(y>0\) substitute \(z=\sqrt y\,t^r\).
+Then
+\begin{align*}
+ \int_0^3 g\dl
+ &=\int_\kappa^{\sqrt y\,3^r}\frac{\sqrt{z^2-\kappa^2}}{z}\dd z
+       \longrightarrow\sqrt y,\\
+ \kappa\int_0^3 t^{-2r} g\dl
+ &= y\int_1^{\sqrt y\,3^r/\kappa}
+        \frac{\sqrt{x^2-1}}{x^3}\dd x\longrightarrow\pi y/4 .
+\end{align*}
+For \(y\le0\) both are zero. Dominated convergence for
+\(u_s-g\) gives
+\[
+ \int_0^3u_s\dl\to\pi+\sqrt{y_+},\quad
+ \kappa\int_0^3 t^{-2r}u_s\dl\to\pi y_+/4,\quad
+ \int_0^3 t^{-2r}u_s\dd t\to\pi/2 .
+\]
+On the support of \(u_s\), substitution in \eqref{eq:psi} gives
+\[
+ \frac{\psi-Bu_s^2}{r^2}
+   =6\kappa+B\kappa^2-B y t^{2r}
+               -\frac{t}{2\pi}+O(\kappa t).
+\]
+This proves \eqref{eq:corner} by \eqref{eq:mel}.
+The signs at \(y=-1,0,1,4\) are \(+,-,+,-\).
+
+\subsection{Attainment along an arbitrary sequence of pairs}
+
+In both constructions we need convergence to the complete
+graphic at \(B_0=1\) for every cycle obtained from the sign
+changes. We first check convergence of the unperturbed arcs
+over the entire interval of test turns. Indeed \eqref{eq:us-edge} gives
+\(u_s\le C(w_0+\sqrt t)\) and
+\(S(s)(s/t)^{2e}=O(h^2)\) for \(s\le k\).
+Equation \eqref{eq:uy} gives \(u_s\le C(r+\sqrt t)\) on
+\(-1\le y\le4\). In each case the speeds converge to \(\rho\)
+on compact subintervals of \((0,2)\), the right turns tend to
+\(2\), and at the left end the only limiting point on the
+equator is \(N\). For each fixed pair \(B,k\), the compact
+interval of positive turns consists of regular orbits.
+By continuous dependence up to the transverse section, we may
+take the same \(\theta\) used for the signs small enough to keep
+both branches and the regular arcs uniformly close in the disk
+to the unperturbed ones, with error tending to zero along the
+sequence. We may also require \(\theta\to0\). Thus the isolated
+zeros give three cycles in a single field approaching \(X_1\),
+and each cycle approaches the entire graphic.
+
+\outlineentry{3}{Proof of Theorem 2}{transition-proof}
+\begin{proof}[Proof of Theorem~\ref{thm:transition}]
+\partproof{(1)}
+Proposition~\ref{prop:upper} bounds the total multiplicity by
+three and gives the smallest turn estimate. Any failure of the
+bound of two where \(n(B,k)=2\) in arbitrarily small neighborhoods
+would give a sequence with three cycles there. Such a sequence has
+\(k>0\) eventually by Proposition~\ref{prop:upper} and
+\(B<1+h b_*(h)\) by Lemma~\ref{lem:envelope} and
+Propositions~\ref{prop:signs} and~\ref{prop:edge}, a contradiction.
+The second turn estimate follows from Lemma~\ref{lem:barrier}
+and the argument following it. Propositions~\ref{prop:signs}
+and~\ref{prop:escape} give the remaining limits.
+
+\partproof{(2)}
+We treat the two values of \(n\) separately. For a sequence
+\((B_j,k_j)\to(1,0)\) with \(n(B_j,k_j)=2\), we use
+\eqref{eq:twofield} with the auxiliary parameter
+\(h_j=1/j+|k_j|^{1/10}\) in place of \(h\). Then
+\(|k_j|\le h_j^{10}\) and \(h_j\to0\).
+
+For pairs with \(n(B,k)=3\), consider any sequence
+\((B,k)\to(1,0)\) with \(k>0\) and \(B<1+h b_*(h)\),
+\(h=k^{1/3}\).
+Every subsequence has a further subsequence with \(b=(B-1)/h\)
+converging in \([-\infty,\bc]\). For a finite limit below
+\(\bc\), the sign brackets in \secnum{sec:realization} persist
+by Lemma~\ref{lem:profile}. At the two endpoints the constructions
+of this section apply.
+
+To pass to the whole sequence, consider for each pair the
+infimum over realizing fields and triples of cycles. The quantity
+to be minimized is the maximum of the coefficient distance to
+\(X_1\) and the three Hausdorff distances to \(\Gamma_1\).
+We take the infimum over the empty set to be \(+\infty\).
+If these infima failed to tend to zero, a subsequence with a
+positive lower bound would contradict the preceding constructions.
+Choosing within a vanishing error of each infimum gives the
+required fields. For each fixed \(b<\bc\) the disjoint intervals in
+\eqref{exp:scale} come from the three crossings obtained using
+\eqref{eq:maximum}.
+
+\partproof{(3)}
+Take \(B=B_0,\ k=0\) in \eqref{eq:twofield}. By
+\eqref{eq:twosigns} the sign at \(1\) persists on a fixed
+interval about \(1\), giving the stated separation.
+The convergence of the full cycles was proved at the end of
+\secnum{sec:realization}.
+\end{proof}

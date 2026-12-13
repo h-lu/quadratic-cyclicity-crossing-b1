@@ -1,0 +1,421 @@
+\section{How far three cycles extend to the saddle side}\label{sec:scale}
+
+For three cycles to coexist, the maximum of \(\LL\) in
+Proposition~\ref{prop:upper} must be nonnegative. The finite
+part of the orbit contributes a negative term. We use the equation
+on the equator \(t=0\) to bound the positive contribution on the
+saddle side, allowing the depth of the maximum to grow without
+bound.
+
+Consider a sequence with three cycles. To prove \eqref{limit:bound}
+it suffices to consider subsequences on which
+\begin{equation}\label{eq:saddle}
+ h=k^{1/3},\qquad (B-1)/h\ge b_0>0 .
+\end{equation}
+Since \(\sigma=0\), \eqref{coeff} gives
+\(\alpha=(1-2B/\ell(0))v_0+j(0)k\).
+At the maximum \(|\alpha|=o(\sqrt k)\), so
+\(|v_0|=o(\sqrt k)\). In particular
+\[
+ \lambda=1-B+O(d|v_0|+d^2 k)=1-B+o(h).
+\]
+Define positive quantities
+\begin{equation}\label{eq:ew}
+ e=B-1,\qquad w_0=\sqrt{k/e},\qquad
+ Q_0=\frac{w_0}{e}=\left(\frac{h}{e}\right)^{3/2}.
+\end{equation}
+Thus \(e\to0,\ w_0\to0,\ Q_0=O(1)\) and \(\lambda/e\to-1\).
+
+\subsection{Speed bounds and concavity beyond the maximum}
+
+The cubic term in \eqref{eq:f} has opposite signs on the two
+branches. We estimate the speeds separately, starting with the
+branch on which the linear term is \(-\alpha u\). At the maximum
+we can then use \eqref{eq:product} to bound \(\alpha\) itself.
+
+\begin{lemma}\label{lem:barrier}
+Under \eqref{eq:saddle} we have
+\begin{equation}\label{eq:alphaw}
+ 0<\alpha\le C d w_0^2,\qquad D\asymp d,\qquad a/d\to1.
+\end{equation}
+For all turns \(0<s<T\) both branches extend up to \(T\) and
+\begin{equation}\label{eq:barrier}
+ u_\ee(t,s)\le C(w_0+\sqrt t)\qquad(s\le t\le T).
+\end{equation}
+For all depths beyond the maximum of Proposition~\ref{prop:upper}
+the regular transition is defined and \(\LL_{XX}<0\) eventually.
+\end{lemma}
+
+\begin{proof}
+We first construct barriers for the speeds. We then apply the
+moment condition on a cycle and the derivative estimates at
+larger depths.
+
+\step{Step 1. Barriers for the two branches.}
+On the negative branch \eqref{eq:f} implies
+\[
+ f_-(t,E)\le k+C t-3e u^2/4+C d u^3
+\]
+for bounded \(u\), since \(\lambda(t)=-e(1+o(1))+O(t)\) and
+\(P=\alpha+O(Dt)\). On \(u^2=C_1(w_0^2+t)\) the cubic term is
+bounded by \(C_2 d(w_0^3+t^{3/2})\) for fixed \(C_1\).
+Here \(d w_0^3=o(k)\), since \(d w_0/e\to0\). Thus for \(C_1\)
+large and the parameters sufficiently close, \(f_-<C_1 t/2\)
+on the barrier. On the positive branch use
+\(\alpha u\le e u^2/2+\alpha^2/(2e)\) and omit the negative
+cubic term. The same argument gives a barrier
+\(u^2=C_3(w_0^2+(\alpha/e)^2+t)\).
+For this preliminary estimate \(\alpha/e=o(1)\), by
+\(|\alpha|=o(\sqrt k)\) and \eqref{eq:saddle}.
+The constants can first be chosen on a bounded chart. Both
+barriers then lie in it up to a fixed \(T_0\le T\).
+The cuts at the maximum tend to zero by Lemma~\ref{lem:cut}
+and hence lie below \(T_0\). We keep the section \(T\) defining
+\(\LL\) fixed.
+
+We evaluate the barriers at the cuts \eqref{eq:cut} for the
+maximum. Choosing \(\de\) small enough to absorb the multiples
+of \(\de V_\ee^2\), we obtain
+\(V_-\le C w_0,\ V_+\le C(w_0+\alpha/e)\).
+Equation \eqref{eq:product} gives
+\(\alpha\le Cd w_0(w_0+\alpha/e)\). Since \(d w_0/e=o(1)\),
+this proves the bound on \(\alpha\) and hence \eqref{eq:barrier}
+up to \(T_0\).
+The barriers and \(A>0\) give continuation up to \(T_0\).
+If \(T_0<T\), on \([T_0,T]\) we have
+\(f_\ee=t(1-t)+o(1)\) uniformly on the bounded chart.
+Starting at \(T_0\)
+with \(u^2\le C(w_0^2+T_0)\), or from a turn above \(T_0\),
+integration gives \(u^2\le C(w_0^2+T_0)+2(t-T_0)+o(1)\).
+Taking \(T_0\) small first excludes exit and proves
+\eqref{eq:barrier} up to \(T\).
+
+\step{Step 2. The moment condition.}
+On a cycle the source term in \eqref{eq:Z} is now bounded by
+\(CD(w_0^3+t^{3/2})\). Integrating with the propagator
+bounded by \(C(\xi/t)^e\) gives
+\[
+ |Z(\zeta)|\le CD\big(w_0^3/e+\zeta^{3/2}\big).
+\]
+As \(w_0^3/e=w_0^2 Q_0\to0\), Lemma~\ref{lem:moment}
+proves the rest of \eqref{eq:alphaw}.
+
+\step{Step 3. Concavity at larger depths.}
+For any sequence of larger depths, \eqref{eq:barrier} implies
+\eqref{eq:compact}. Indeed, on a fixed interval \([\zeta,T]\),
+\eqref{eq:f} converges uniformly for bounded energies to
+\(\dd E/\dd\log t=t(1-t)\), and \(E(\zeta)=O(w_0^2+\zeta)\).
+We integrate on the fixed interval before letting \(\zeta\downarrow0\).
+Thus the regular transition is eventually defined at all these
+depths. The corresponding turns satisfy \eqref{eq:hypdeep}, since \(D=O(d)\)
+and their turns are no larger than that of the maximum.
+Proposition~\ref{prop:derivatives} gives strict negativity of
+\(\LL_{XX}\) throughout. Otherwise a sequence violating the
+assertion would contradict \eqref{eq:Lxx}.
+\end{proof}
+
+Under \eqref{eq:saddle} we have \(s/k\to0\) even at the first
+chosen zero \(X_1^*\). If \(k\le C s\) there on
+a subsequence, then \(J\le C'/\sqrt{s}\) as in
+Lemma~\ref{lem:shallow} and
+\[
+ \alpha J/d\le C w_0^2/\sqrt k=C\sqrt k/e\to0 ,
+\]
+contrary to \eqref{eq:shallowzero}.
+The second cycle has depth at least \(X_1^*\). Its minimum is
+therefore also \(o(k)\), as asserted in
+Theorem~\ref{thm:transition}.
+
+\subsection{The slope and intercept at infinite depth}
+
+Under \eqref{eq:saddle} the speed on each branch of the equation
+on \(t=0\) approaches a positive equilibrium. We use these two
+equilibria to compute the linear asymptote of \(\LL\) as depth
+tends to infinity. Both the slope and the intercept matter because
+the maximum in Proposition~\ref{prop:upper} can recede to infinite
+depth as the coefficients vary.
+
+With the notation of \eqref{eq:ew}, we set
+\begin{equation}\label{eq:normalized}
+ \chi=\frac{\alpha}{d w_0^2},\qquad a_1=\frac ad,\qquad
+ v_0=d w_0^2 n,\qquad
+ \chi=(1-2B/\ell(0))n+e/\ell(0).
+\end{equation}
+Here \(v_0=\eta(0)\) as in \eqref{def:k}. By
+Lemma~\ref{lem:barrier}, \(\chi\) stays bounded and \(a_1\to1\)
+for the sequence of three cycles. Conversely, for such \(\chi,a_1\) and small \(d,e\),
+we can solve the last equation in \eqref{eq:normalized} for
+bounded \(n\). Indeed, after substituting \(\ell(0)=1-2d^2 w_0^2 n\),
+the derivative of the right-hand side with respect to \(n\)
+tends to \(-1\). Then \(a=d a_1,\ \mu=v_0-dv_0^2,\)
+\(m=-k\ell(0)-Bv_0^2\). This includes the extension to \(d=0\)
+with \(\chi,a_1\) held fixed. In particular \(P/d\) is smooth.
+
+Write \(c_0=c(0),\ j_0=j(0)\). Freezing \(t\) at zero in
+\eqref{eq:f}, we use \(\xi=e\log(t/s)\) and speed \(w_0 v\).
+The resulting autonomous equation is
+\begin{equation}\label{eq:auto}
+ \frac{\dd(v^2/2)}{\dd\xi}=F_\ee(v)
+ =1+\frac{\lambda}{e}v^2+\ee d Q_0
+  \left(\chi v-\frac{c_0v^3}{1-\ee j_0 w_0 v}\right).
+\end{equation}
+Now \(\lambda/e=-1+O(d^2 w_0^2/e)\). For bounded
+\(Q_0,\chi,a_1\) and sufficiently small \(e,d\), \(F_\ee\)
+is close to \(1-v^2\) in \(C^1[0,2]\).
+Inverting \(\int_0^v z\dd z/F_\ee(z)\), we see that the speed
+starting at zero increases to the first positive equilibrium
+\(v_\ee^*\) near \(1\). To express the logarithm in these variables,
+we introduce
+\begin{equation}\label{eq:g}
+ \begin{aligned}
+ g_\ee(v)&=\frac{\chi}{v}
+  -\frac{c_0v(3-2\ee j_0 w_0 v)}{(1-\ee j_0 w_0 v)^2},\\
+ H_\ee(t,u)&=\frac{P(t)}{d u}-G_\ee(t,u),\qquad
+ H_\ee(0,w_0v)=w_0 g_\ee(v).
+ \end{aligned}
+\end{equation}
+The functions \(H_\ee\) are the integrands for the local part
+of \(\LL/d\). We use the equilibrium sum and the integral of
+the excess over the equilibrium value,
+\begin{equation}\label{eq:SigmaI}
+ \Sigma=\sume g_\ee(v_\ee^*),\qquad
+ I_0=\sume\int_0^{v_\ee^*}
+ [g_\ee(v)-g_\ee(v_\ee^*)]\frac{v\dd v}{F_\ee(v)}.
+\end{equation}
+The singularities at both endpoints of the integrals for \(I_0\)
+are removable. Neither \(\Sigma\) nor \(I_0\) depends on \(a_1\).
+
+We need a branch \(\bar E_\ee\) of \eqref{eq:f} with
+\(\bar E_\ee(0)=w_0^2(v_\ee^*)^2/2\). Put
+\(\bar u_\ee=\sqrt{2\bar E_\ee},\ \bar e_\ee=\bar E_\ee(T)\).
+We will show that the functionals
+\begin{equation}\label{eq:DPi}
+ \begin{aligned}
+ \mathcal D&=\frac{\Phi(\bar e_+)-\bar e_-}{d},\\
+ \Pi&=\frac{\log\Phi'(\bar e_+)}d+Q_0 I_0+
+     \sume\int_0^T
+       \big[H_\ee(t,\bar u_\ee)-w_0g_\ee(v_\ee^*)\big]\dl
+ \end{aligned}
+\end{equation}
+give the normalized limiting displacement and intercept.
+At \(d=0\) quotients by \(d\) denote their continuous extensions.
+
+\begin{lemma}\label{lem:asymptote}
+Fix bounded ranges of \(\chi,Q_0\) with \(Q_0>0\), and \(a_1\)
+near \(1\). For sufficiently small \(e>0\) and \(|d|\)
+the branches \(\bar E_\ee\) exist. For each fixed choice of
+parameters,
+\begin{equation}\label{eq:asymptote}
+ \Delta/d\longrightarrow\mathcal D,\qquad
+ \LL/d=w_0\Sigma X+\Pi+o(1)\qquad(X\to\infty).
+\end{equation}
+These formulas hold also for the first variations at \(d=0\).
+
+As \(e\downarrow0\) with \(w_0=eQ_0\), the quantities
+\(\Sigma,\mathcal D,\Pi\) have limits given by the continuous
+extensions of \eqref{eq:auto}--\eqref{eq:DPi}. The convergence
+holds with derivatives up to order two in \(d,\chi,a_1\), uniformly
+on smaller compact parameter sets, including \(Q_0\) approaching
+zero. For \(e=bh,\ Q_0=b^{-3/2}\) with \(b\) near a fixed
+positive value it holds also with a derivative in \(b\) at
+fixed \(h\).
+\end{lemma}
+
+\begin{proof}
+We construct the limiting branches and establish uniform bounds
+for their parameter derivatives. We then let \(X\to\infty\) for a
+fixed field. In this last step the estimates may depend on the
+contraction rate of the field.
+
+\step{Step 1. Branches from the equilibria.}
+We suppress the branch index and write
+\(E_*=w_0^2(v^*)^2/2\). For \(\bar E=E_*+tY(t)\) the equation
+is equivalent to
+\begin{equation}\label{eq:contraction}
+ Y(t)=\frac1t\int_0^t
+  \frac{f(\xi,E_*+\xi Y(\xi))-f(0,E_*)}{\xi}\dd\xi .
+\end{equation}
+On the closed ball \(\|Y-1\|_\infty\le1/2\) in \(C[0,T]\),
+the speed has size comparable to \((w_0^2+t)^{1/2}\).
+For small \(T,e,|d|\) the right-hand side is a contraction of
+this ball into itself. To see this, consider the segments
+\((\xi',E_*+\xi'Y(\xi))\), \(0\le \xi'\le\xi\). Along these segments we have
+\[
+ |f_t-1|\le C(T+e+|d|),\qquad
+ |f_E|\le C(e+|d|\sqrt{w_0^2+T}).
+\]
+These follow from \eqref{coeff}, \(P/d=\chi w_0^2+O(t)\)
+and \eqref{eq:g}. The divided difference in \eqref{eq:contraction}
+is the average of \(f_t+Y(\xi)f_E\) on such a segment.
+The Lipschitz constant in \(Y\) is at most \(\sup|f_E|\).
+The construction extends to \(w_0=0,\ e=0\) by continuity
+on these segments. The value at the single endpoint \(t=0\)
+is understood by a one-sided limit.
+
+\step{Step 2. Uniform bounds for the parameter derivatives.}
+For each small real \(e>0\) and bounded real \(Q_0\), we extend
+\(d,\chi,a_1\) to small complex neighborhoods of their compact
+ranges. We can choose the sizes independently of \(e,Q_0\).
+Indeed \eqref{eq:normalized} has a uniformly nonzero derivative
+in \(n\) and \(\lambda/e=-1+O(d^2 eQ_0^2)\).
+The roots \(v_\ee^*\) are analytic near \(1\) by the implicit
+function theorem. In \eqref{eq:SigmaI} one may set
+\(v=v_\ee^* x\), \(0\le x\le1\), and cancel \(1-x\)
+in the integrand. The remaining denominator stays away from zero,
+as it is close to \(1+x\).
+For differentiation in \(b\) we take \(e=bh,\ w_0=h/\sqrt b\)
+and a small complex disk about the positive base value of \(b\).
+Then \(E_*\) stays in a sector about the positive real axis.
+In either extension the real part of \(E_*+tY\) is at least
+a fixed positive multiple of \(|w_0|^2+t\).
+Thus the same square root and contraction estimates apply.
+
+The operators in \eqref{eq:contraction} converge uniformly on
+the ball to their limiting operators. In the average of
+\(f_t+Y f_E\), convergence away from \(\xi'=0\) is uniform by
+the formulas. Near zero \(f_t\to1,\ f_E\to0\) jointly as
+\(e,\xi'\to0\) by \eqref{coeff} and the speed comparison.
+This proves the uniform convergence, and hence convergence of
+the fixed points. Iteration gives holomorphic dependence on
+the extended parameters. In the integral in \eqref{eq:DPi}
+the subtracted integrand is \(O(\sqrt t)\) uniformly.
+In fact
+\[
+ |\bar u-w_0v^*|\le C t/\sqrt{|w_0|^2+t},
+\]
+and \(P/d=\chi w_0^2+O(t)\). In particular
+\[
+ |w_0|^2\left|\frac1{\bar u}-\frac1{w_0v^*}\right|
+ \le C\frac{|w_0|t}{|w_0|^2+t}\le C\sqrt t .
+\]
+This gives an integrable majorant independent of \(Q_0\) even
+when \(Q_0\to0\). The regular flow defining \(\Phi\)
+is analytic near the compact arc by transverse hitting at \(T\).
+The numerators divided by \(d\) in \eqref{eq:DPi} vanish at
+\(d=0\) since the branches then coincide and \(\Phi=\id\).
+Cauchy's formula on smaller disks gives the asserted convergence
+of the quotients and derivatives.
+
+\step{Step 3. The asymptote at a fixed field.}
+We now fix real parameters with \(e,w_0>0\).
+By \eqref{eq:ft} and scalar comparison the speed from a turn
+satisfies
+\begin{equation}\label{eq:compare}
+ w_0 v^0(e\tau)\le u(t,s)\le\bar u(t),
+ \qquad \tau=\log(t/s),
+\end{equation}
+where \(v^0\) solves \eqref{eq:auto} from zero. The lower
+comparison follows by \eqref{eq:sqrt} and \(f(t,E)>f(0,E)\).
+The upper comparison uses uniqueness at positive speed.
+In particular the branches reach \(T\).
+For fixed \(\tau\) the lower comparison becomes an equality
+in the limit \(s\downarrow0\). For an upper bound over this finite interval we can also
+compare with the autonomous equation frozen at \(t=s\exp(\tau)\).
+Separation of variables then gives the same limit.
+
+Near \((0,E_*)\), \(f_E\) is strictly negative since
+\(F_\ee'(v_\ee^*)<0\). By \eqref{eq:compare}, for large fixed
+\(\tau_0\) and small fixed \(t_0\),
+both the energy from the turn and the limiting energy are in this
+neighborhood if \(\tau\ge\tau_0,\ t\le t_0\).
+The difference of the two energies then decays as
+\(O(\exp(-c_{16}\tau))\) for some \(c_{16}>0\).
+From \(t_0\) to \(T\) the propagator of the difference is
+bounded, so the same estimate holds after increasing the
+constant. In particular \(e_\ee\to\bar e_\ee\).
+For \(H_\ee(t,u_\ee)-H_\ee(t,\bar u_\ee)\) the same exponential
+bound holds for large \(\tau\). Near \(\tau=0\) the difference
+is \(O(1+\tau^{-1/2})\) by \eqref{eq:compare}.
+Consequently dominated convergence in \(\tau\) gives
+\[
+ \lim_{s\downarrow0}
+ \sume\int_s^T\big[H_\ee(t,u_\ee)-H_\ee(t,\bar u_\ee)\big]\dl
+   =Q_0 I_0 ,
+\]
+using \(\xi=e\tau\) and then \(\dd\xi=v\dd v/F_\ee(v)\).
+In the remaining terms of \eqref{eq:log} divided by \(d\), we
+subtract the equilibrium contribution \(w_0\Sigma X\). Together
+with \(Q_0 I_0\) the limit is precisely \(\Pi\) in \eqref{eq:DPi}.
+This proves \eqref{eq:asymptote} for \(d\ne0\).
+
+At \(d=0\) the argument for \(\LL/d\) uses the same integrands
+with \(P/d\) extended and the common unperturbed speed.
+For \(\Delta/d\), the first variation of the inner energy
+difference integrates the source in \eqref{eq:Z} divided by \(d\)
+at \(d=0\) against \((t/T)^{2e}\dd t/t\).
+This weight is integrable at zero for the fixed \(e>0\).
+Dominated convergence gives the same integral with \(\bar u\)
+and lower endpoint zero. It is the first variation of the
+limiting difference, since any bounded solution of the linear
+variation with homogeneous coefficient \(-2e\) has zero lower
+boundary term after multiplication by \(t^{2e}\).
+Since the regular arc depends smoothly on the arrival energy,
+this proves \eqref{eq:asymptote} for the first variations as well.
+\end{proof}
+
+\subsection{Necessary signs and the leading scale}
+
+For three cycles, concavity beyond the maximum of \(\LL\)
+restricts the signs of the slope, the intercept and the limiting
+displacement in \eqref{eq:asymptote}. Their limiting values at
+\(d=0\) determine the leading bound on \((B-1)/h\).
+
+\begin{proposition}\label{prop:signs}
+Along any sequence as in \eqref{eq:saddle} with three cycles,
+eventually
+\begin{equation}\label{eq:signs}
+ \Sigma<0,\qquad \mathcal D<0,\qquad \Pi>0.
+\end{equation}
+Consequently \(\limsup(B-1)/h\le\bc\).
+If \((B-1)/h\to\bc\), then \(\chi\to3\).
+\end{proposition}
+
+\begin{proof}
+We first determine the three signs at fixed parameters and then
+pass to the limit in the coefficients.
+
+\step{Step 1. Signs at infinite depth.}
+By Lemma~\ref{lem:barrier}, \(\LL\) is strictly concave from
+the maximum in Proposition~\ref{prop:upper} onwards.
+At any strictly larger depth the derivative is negative
+and bounds the asymptotic slope \(d w_0\Sigma\) from above.
+After \(X_2^*\) the displacement decreases strictly by
+\eqref{eq:displacement}. The last listed cycle has depth at
+least \(X_2^*\), so \(\mathcal D<0\).
+By concavity \(\LL/d-w_0\Sigma X\) is nondecreasing from the
+maximum onwards. Indeed its derivative is nonnegative by
+comparison with all secants to points of larger depth and
+\eqref{eq:asymptote}. At the maximum, \(\LL\ge0,\ X>0\) and
+\(\Sigma<0\). Thus \(\LL/d-w_0\Sigma X>0\) there,
+whence \(\Pi>0\) even for a triple zero of \(\Delta\).
+
+\step{Step 2. The leading bound.}
+For fixed bounded \(Q_0\) the limiting formulas at \(e=d=0\)
+are
+\begin{equation}\label{eq:limits}
+ \begin{aligned}
+ \Sigma&=2(\chi-3),&
+ \mathcal D&=\pi(a_1-1),\\
+ \Pi&=-4\pi+2\pi(a_1-1)
+      +Q_0\big[6+2(\chi-3)\log2\big].
+ \end{aligned}
+\end{equation}
+Indeed, in the limit we have \(\bar u_\ee=\rho\) and
+\(P/d=t(a_1+1-t)\). The limiting energy difference integrates
+\(2(a_1-1)\rho\dd t\) along the two branches as in
+\eqref{eq:Z}. For the logarithm the integrand on each branch is
+\(-2\rho+(a_1-1)t/\rho\) in \(\dd t/t\), including
+\eqref{eq:outer}. Finally \(v_\ee^*=1\) and
+\[
+ I_0=2\int_0^1
+   [\chi(1/v-1)+3(1-v)]\frac{v\dd v}{1-v^2}
+    =6+2(\chi-3)\log2 .
+\]
+These calculations at the limiting parameters are justified by
+Lemma~\ref{lem:asymptote}.
+
+Since \(a_1\to1\), the first and last inequalities of
+\eqref{eq:signs} give \(\chi\le3+o(1)\) and
+\(4\pi\le6Q_0+o(1)\). As \(Q_0=(h/(B-1))^{3/2}\), this proves
+the claimed bound. Equality in the limit requires \(\chi\to3\).
+\end{proof}

@@ -1,0 +1,360 @@
+\section{Loss of a cycle at two saddles at infinity}\label{sec:loss}
+
+Theorem~\ref{thm:transition} allows us to adjust the remaining
+coefficients at each pair \((B,k)\). We now fix the family
+\eqref{eq:selected} and ask when the outermost cycle disappears.
+The two inner cycles stay in bounded intervals of
+\(z=h\log(k/s)\). For the outermost cycle the relevant condition
+is the vanishing of the limiting displacement \(\mathcal D\)
+in \eqref{eq:DPi}.
+
+\subsection{Two persistent crossings on the exponential scale}
+
+The family \eqref{eq:selected} corresponds to \(A_1=7,\ C=2\pi/5\)
+in \eqref{eq:choice}.
+In the variable \(v=V_b(z)\) the limiting displacement
+in Lemma~\ref{lem:profile} takes the form
+\begin{equation}\label{eq:profilev}
+ \mathcal F_b(v)=\frac{2\pi}{5}-2\pi v^2+
+ \int_0^v \frac{(7-3u^2)(v^2-u^2)}{1-bu^2}\dd u .
+\end{equation}
+Indeed \(\dd F_{b,7}/\dd v=v\Lambda_{b,7}\) by
+\eqref{eq:profile}, and integration of \eqref{eq:maximum} gives
+\eqref{eq:profilev}. The three tests
+\begin{equation}\label{eq:threeTests}
+ \mathcal F_b(1/4)>0,\qquad \mathcal F_b(1)<0,\qquad
+ \mathcal F_b(\sqrt3)>0
+\end{equation}
+hold on the whole interval \(-1/32\le b\le 3/10\).
+All test speeds are strictly below \(v_{\max}\), and the
+corresponding values of \(z\) stay in a compact subset of
+\((0,\infty)\).
+
+\step{The three signs.}
+At \(v=1/4\), both \(2\pi(1/5-v^2)\) and the integral are
+positive. At \(v=1\), the integral is at most
+\[
+ \int_0^1(7-3u^2)(1-u^2)(1+u^2/2)\dd u
+       =64/15+8/21<8\pi/5 .
+\]
+For the last sign write
+\[
+ \mathcal F_b(\sqrt3)
+ =\frac{52\sqrt3-28\pi}{5}
+  +b\int_0^{\sqrt3}\frac{R_1(u)}{1-bu^2}\dd u,\qquad
+ R_1(u)=u^2(7-3u^2)(3-u^2).
+\]
+The first term exceeds \(1/3\), using
+\(\sqrt3>19/11,\ \pi<22/7\).
+The integral of \(R_1\) is \(132\sqrt3/35\), between \(6\)
+and \(7\). Its negative part has integral less than \(1/4\),
+since it is at most one and supported on
+\([\sqrt{7/3},\sqrt3]\). For \(b\ge0\) the weight lies in
+\([1,10]\), so the weighted integral is positive. For \(b<0\)
+it is at most \(7+1/4\). This proves \eqref{eq:threeTests}.
+
+\step{The endpoint of the speed interval.}
+For \(b>0\) the endpoint value of \(\mathcal F_b\) is
+\(P_\dagger(1/\sqrt b)\) by cancellation in \eqref{eq:profilev},
+or by dominated convergence using
+\((v^2-u^2)/(1-bu^2)\le1/b\).
+The polynomial in \eqref{eq:polyloss} is strictly decreasing
+for \(V\ge2\), since
+\(P_\dagger'(V)/V=-4\pi+21V-5V^3\).
+It is positive at \(2\) and negative at \(\sqrt5\).
+On \([\sqrt{10/3},2]\) the derivative divided by \(V\) is
+decreasing, so the minimum is at an endpoint. Both endpoint
+values are positive, using \(3<\pi<22/7\).
+This proves the assertion about \(V_\dagger\) and the sign change
+at \(b_\dagger\).
+
+For \(0<b\le1/5\) the endpoint value is strictly negative.
+For \(b\le0\), \(\mathcal F_b(v)\to-\infty\) as \(v\to\infty\)
+by \eqref{eq:maximum}. Thus for each \(b\in[-1/32,1/5]\)
+there is a fourth test at finite \(z\) beyond the first three
+with negative limiting displacement. By continuity, finitely
+many such choices suffice on this compact interval.
+For \(b\ge1/5\) we need the sign of the actual displacement at
+infinite depth near \(b_\dagger\). The convergence in
+\eqref{eq:profilelimit} holds on bounded \(z\)-intervals and
+does not determine this sign.
+
+\subsection{The zero of the displacement at infinite depth}
+
+On \(1/5\le b\le3/10\) we have \(e=bh,\ w_0=h/\sqrt b\).
+In the coordinates \eqref{eq:normalized} the coefficients of
+\eqref{eq:selected} satisfy \(d=h^{10}\) and
+\[
+ a_1=1/p-33h^2/5,\quad n_1=(h^3-7h^2)/p,\quad
+ n=n_1/w_0^2,\quad \chi=7b+O(d^2 w_0^2).
+\]
+The last relation follows from \eqref{eq:normalized} and holds
+also with a derivative in \(b\). Thus the hypotheses of
+Lemma~\ref{lem:asymptote} hold uniformly. We now evaluate
+\(\mathcal D\) to order \(h^2\).
+
+\begin{lemma}\label{lem:lossslope}
+Along \eqref{eq:selected},
+\begin{equation}\label{eq:losslimit}
+ h^{-2}\mathcal D\longrightarrow P_\dagger(1/\sqrt b)
+     \quad\text{in }C^1[1/5,3/10].
+\end{equation}
+Consequently for all sufficiently small \(h>0\) the equation
+\(\mathcal D=0\) on this interval has a unique solution
+\(b_{\rm out}(h)\). It is simple, tends to \(b_\dagger\)
+and is real analytic for \(h>0\). The sign of \(\mathcal D\)
+is the sign of \(b-b_{\rm out}(h)\).
+\end{lemma}
+
+\begin{proof}
+We first reduce the calculation to the first variation.
+By Lemma~\ref{lem:asymptote}, replacing \(d,\chi\) by \(0,7b\)
+in \(\mathcal D\) introduces an error of \(O(h^{10})\) in
+\(C^1\). The simultaneous complex extensions in that proof give
+uniform bounds on the mixed derivatives over this compact interval.
+At \(d=0\), \eqref{eq:Z} with the weight \(t^{2e}\) gives
+\[
+ \mathcal D=2T^{-2e}\int_0^{T_*}
+             t^{2e}(\psi-BS)\sqrt S\dl,
+\]
+as for \eqref{eq:balanceedge}, but now with \(n_1,a_1\)
+as above. From \eqref{eq:S}--\eqref{eq:psi},
+\[
+ \frac{\psi-BS}{h^2}
+ \longrightarrow 7-1/b+(2/5-35)t+21t^2
+\]
+coefficientwise in \(C^1\). For example the linear coefficient
+before division is \(a_1-(1-2k)/p+(2p+2)n_1\).
+
+We also need the limits for \(M_j\) in \eqref{eq:masses}
+in \(C^1\) on the entire interval. To justify differentiation in
+\(b\), we set \(t=T_* x\) and write
+\[
+ S(T_*x)=(1-x)(w_0^2+N_k T_*^2 x),\qquad 0\le x\le1.
+\]
+On small complex disks in \(b\) about the interval, \(\Re e>0\)
+and the second factor has real part at least
+\(c(|w_0|^2+x)\) for some \(c>0\).
+Thus \(\sqrt{S(T_*x)}-w_0=O(\sqrt x)\) uniformly,
+by division by \(\sqrt{S(T_*x)}+w_0\). The integrals after
+subtraction converge uniformly on smaller disks, while the
+subtracted term for \(M_0\) contributes \(w_0T_*^{2e}/(2e)\).
+Cauchy's formula gives the derivative convergence.
+Hence the limit in \eqref{eq:losslimit} is
+\[
+ 2(7-1/b)(\pi+Q_0/2)+(2/5-14)\pi
+   =2\pi/5-2\pi/b+(7-1/b)b^{-3/2}.
+\]
+It has a single simple zero and positive derivative there.
+This proves existence, uniqueness, convergence and the signs.
+For positive \(h\) near any fixed small value, the contraction
+and the regular flow of Lemma~\ref{lem:asymptote} also depend
+analytically on \(h\), since \(e,w_0>0\). The implicit function
+theorem gives analytic dependence of the zero.
+\end{proof}
+
+\subsection{The two families and the limiting connections}
+
+The upper bounds count multiplicities, so once we have the
+required number of sign changes we can also determine the
+stability of each cycle. For the outer cycle we then compute
+the rate at which its minimum vanishes and use the solutions
+of \eqref{eq:contraction} to identify the entire limit set.
+
+\outlineentry{3}{Proof of Theorem 3}{branches-proof}
+\begin{proof}[Proof of Theorem~\ref{thm:branches}]
+\partproof{(1)}
+We take \eqref{eq:path} and \eqref{eq:twofield} with \(k=0\)
+and \(\theta=h^{10}\). For small fixed \(\delta,\eta\) and
+small \(h>0\), the fields and the \(\eta\)-tubes of \(\Gamma_B\)
+lie in the neighborhoods of Theorem~\ref{thm:transition}(1),
+uniformly for \(|B-1|<\delta\). The fields approach \(X_B\)
+and the cycles from the brackets of \eqref{eq:twosigns} approach
+\(\Gamma_B\) uniformly by \secnum{sec:realization} and compactness.
+Each bracket therefore contains just one zero, and it is simple.
+The depth increases as \(z=s/h\) decreases. In increasing depth
+the signs are \(+,-,+\), so \(\Delta_X\) is negative at the
+first zero and positive at the second. By \eqref{eq:displacement}
+the return derivative is respectively below and above \(1\).
+The implicit function theorem gives analytic minima locally in
+\((B,h)\) for \(h>0\), and uniqueness in each bracket gives
+analytic functions on the stated domain.
+
+\partproof{(2)}
+We first count the cycles of \eqref{eq:selected}, then study the
+outermost one as \(b\) increases to \(b_{\rm out}(h)\) at fixed
+\(h\).
+
+\step{Step 1. The number and stability of the cycles.}
+By \eqref{eq:threeTests} and Lemma~\ref{lem:profile} the first
+three signs of \(\Delta\) in increasing depth are \(+,-,+\).
+These give two cycles on the whole interval \(-1/32\le b\le3/10\).
+Up to \(b=1/5\) the fourth test gives a third cycle. All these
+cycles converge uniformly to the graphic as shown in
+\secnum{sec:realization}.
+
+For \(1/5\le b\le3/10\) and small \(h>0\), the displacement is
+defined throughout \(0<s\le k\). All cycles obtained on this
+interval approach the graphic uniformly.
+Indeed \eqref{eq:compare} gives
+\(u_\ee(t,s)\le \bar u_\ee(t)\le C(w_0+\sqrt t)\).
+For \(t\ge k\) these speeds lie between those from \(k\) and
+\(\bar u_\ee\), both of which converge to \(\rho\) locally
+uniformly in \(0<t\le T\). In particular the regular transition
+is defined, and the argument for the whole graphic at the end of
+\secnum{sec:realization} applies.
+
+If \(b<b_{\rm out}(h)\) in this range, Lemma~\ref{lem:lossslope}
+and \eqref{eq:asymptote} give a negative displacement at
+sufficiently large depth. This gives the third cycle.
+For \(b\ge b_{\rm out}(h)\) we have \(\mathcal D\ge0\).
+By Proposition~\ref{prop:signs} at most two cycles can occur,
+counting multiplicities, in a fixed tube for all sufficiently
+small \(h\) in this range. Otherwise, taking \(h\to0\) and tube
+radii tending to zero, we would have a sequence with three
+cycles contradicting \eqref{eq:signs}. This argument uses
+\(\Gamma_B\to\Gamma_1\). In the remaining range the uniform
+bound of three applies. After reducing \(\eta,h_0\) the bounds
+hold on the stated tube and all the constructed cycles lie
+within distance \(\eta/2\) of \(\Gamma_B\).
+
+Thus every crossing giving one of these cycles is simple,
+and there is one in each indicated interval. The signs
+\(+,-,+\), followed by a minus when the third exists, give the
+stabilities as in (1). Analytic dependence follows by the same
+argument, with the third minimum uniquely determined below the
+minimum for the test \(v=\sqrt3\).
+
+\step{Step 2. The minimum of the outer cycle.}
+Fix \(h>0\) sufficiently small. As \(b\uparrow b_{\rm out}(h)\)
+the third minimum tends to zero. Otherwise a positive limit point
+would give a third zero at \(b_{\rm out}(h)\), distinct from the
+others by the strict sign at \(v=\sqrt3\). It would be isolated
+by analyticity on the common interval, and the resulting cycle
+would lie inside the tube by continuous dependence. This contradicts
+the bound of two.
+
+To compute the rate of convergence, we compare the contraction
+rates on the two branches. For \(b\) near \(b_{\rm out}(h)\) let
+\[
+ \nu_\ee(b)=-f_{\ee,E}(0,\bar E_\ee(0))
+    =-e F_\ee'(v_\ee^*)/v_\ee^*>0.
+\]
+Here \(\Sigma\to2(7b-3)<0\) uniformly as \(h\to0\),
+so \(\nu_+-\nu_-=-d w_0\Sigma>0\).
+There are positive continuous functions \(C_\ee(b)\)
+such that, uniformly near \(b_{\rm out}(h)\) for fixed \(h\),
+\[
+ M_\ee(T)\sim C_\ee(b)\exp(-\nu_\ee(b)X)
+                 \qquad(X\to\infty).
+\]
+Indeed \(f_{\ee,E}=2\lambda(t)+\ee d H_\ee(t,u_\ee)\).
+In \eqref{eq:MN}, after subtraction of the equilibrium value
+of this integrand, the term \(2(\lambda(t)-\lambda)\)
+is integrable and the remaining integral has a limit by Step~3
+of Lemma~\ref{lem:asymptote}. Its estimates hold on a compact
+interval of \(b\) about \(b_{\rm out}(h)\) since \(e,w_0\)
+and the two contraction rates have positive lower bounds
+there for fixed \(h\). Also \(A(s)\to k>0\).
+
+Since \(\Phi'\) stays bounded, \eqref{eq:displacement} gives
+\(\exp\LL=O_h(\exp(-c_hX))\), where \(c_h>0\) is a lower bound
+for \(\nu_+-\nu_-\) on this interval. Consequently
+\[
+ \begin{aligned}
+ \Delta(X)-d\mathcal D
+   &=\int_X^\infty M_-(T,x)\big(1-\exp\LL(x)\big)\dd x\\
+   &=\frac{C_-(b)}{\nu_-(b)}(s/T)^{\nu_-(b)}(1+o_h(1)).
+ \end{aligned}
+\]
+Here \(M_-(T,x)\) denotes the variation at depth \(x\).
+The relative error tends to zero uniformly in \(b\) at fixed
+\(h\), by bounding the relative error of the integrand on the
+whole tail. At the third zero the return derivative is
+\(\exp\LL\), which therefore tends to zero.
+At this zero \(\Delta=0\) and \(-\mathcal D\) is
+asymptotic to a positive multiple of \(b_{\rm out}(h)-b\)
+by Lemma~\ref{lem:lossslope}. Taking logarithms, we can replace
+\(\nu_-(b)\) by \(\nu_h=\nu_-(b_{\rm out}(h))\) in the power
+law since
+\((\nu_-(b)-\nu_h)\log(b_{\rm out}(h)-b)\to0\).
+Thus \eqref{eq:powerloss} holds with
+\[
+ C_h=T\left(\frac{d\,\nu_h\,\partial_b\mathcal D}
+                         {C_-(b_{\rm out}(h))}\right)^{1/\nu_h},
+ \qquad \partial_b\mathcal D\ \text{evaluated at }b_{\rm out}(h).
+\]
+The limit of \(\nu_h/h\) follows from
+\(F_\ee'(v_\ee^*)\to-2\) and \(e=bh\).
+
+\step{Step 3. The closed chain at \(b=b_{\rm out}(h)\).}
+We first identify the limiting affine arc.
+For each \(t>0\) up to \(T\), the two branches of the disappearing
+cycle converge to \(\bar u_\ee(t)\).
+For a fixed small \(s_0<t\) we bound the speeds from the third
+turn between those from \(s_0\) and those of the limiting branches
+at the same parameters. We let \(b\uparrow b_{\rm out}(h)\) first
+and then \(s_0\downarrow0\), using Step~3 of
+Lemma~\ref{lem:asymptote}. This comparison
+also gives uniform convergence on compact subintervals of
+\((0,T]\) by monotonicity and continuity of the limiting speeds.
+Since \(\mathcal D=0\), the regular arc connects the two limiting
+branches at \(T\).
+
+In \((t,w)\) the part of the Hausdorff limit on the equator is
+exactly
+\begin{equation}\label{eq:segment}
+ t=0,\qquad -w_0 v_-^*\le w\le w_0 v_+^* .
+\end{equation}
+The upper comparison in \eqref{eq:compare} excludes points
+outside this segment. Every intermediate speed on either side
+is attained near zero, since the speed starts at zero and
+\(\bar u_\ee(t)>\bar u_\ee(0)=w_0 v_\ee^*\) for every \(t>0\)
+up to \(T\) by \eqref{eq:contraction}. The endpoints follow by
+closure. This proves convergence of the entire orbit.
+
+To determine the orientation of the connections, we multiply the
+field by
+\(t/(\ell(1-jw))\). The compactified equations become
+\[
+ t'=tw,\qquad w'=f_\ee(t,w^2/2)\qquad(w=\ee |w|),
+\]
+with the same analytic extension at \(w=0\) from both sides.
+By \eqref{eq:auto} we have \(w'>0\) in the interior of
+\eqref{eq:segment}. At either endpoint the eigenvalues are
+\(w\) and \(w f_{\ee,E}(0,w^2/2)\), of opposite signs since
+\(F_\ee'(v_\ee^*)<0\). The equatorial trajectory therefore
+joins the two saddles and the limiting affine arc joins them
+in the reverse direction. As \(h\downarrow0\), the segment
+shrinks to \(N\) and the chain approaches \(\Gamma_1\).
+\end{proof}
+
+\step{The two limits in Figure~\ref{fig:loss}.}
+Panel~(a) shows the zeros of the limiting displacement for
+Theorem~\ref{thm:branches}(2), computed by bisection.
+The identity \(\dd\mathcal F_b/\dd v=v\Lambda_{b,7}\) and
+\eqref{eq:maximum} give exactly two interior extrema of
+\(\mathcal F_b\). Indeed \eqref{eq:threeTests} requires an
+increase, and \(\Lambda_{b,7}\) starts negative, increases
+up to \(v=\sqrt{7/3}\) and then decreases to \(-\infty\).
+Thus the first two crossings persist and the third tends to the
+endpoint \(v=1/\sqrt{b_\dagger}\) as \(b\uparrow b_\dagger\).
+We use the ordinate \(e^{-z/2}\) so that infinite depth
+corresponds to zero.
+
+For panel~(b) we set \(q=t/w_0^2,\ W=w/w_0\) in the chain
+at \(b_{\rm out}(h)\). On bounded \(q\)-intervals the function
+\(Y(w_0^2q)\) in \eqref{eq:contraction} tends to \(1\) by
+the estimates in Step~1 of Lemma~\ref{lem:asymptote}.
+Thus the two arcs have limiting equations
+\(W=\pm\sqrt{1+2q}\), and \eqref{eq:segment} tends to
+\(-1\le W\le1,\ q=0\).
+
+\begin{figure}[htbp]
+\centering
+\paperfigure{loss}
+\caption{(a) Zeros of \eqref{eq:profilev}. The dashed branch is
+repelling and the open circle marks infinite depth.
+(b) The rescaled limiting connections, with arrows in the direction of the flow.}
+\label{fig:loss}
+\end{figure}

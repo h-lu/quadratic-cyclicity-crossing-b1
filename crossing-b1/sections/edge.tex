@@ -1,0 +1,332 @@
+\section{The exact boundary for \texorpdfstring{\(k>0\)}{k > 0}}\label{sec:edge}
+
+The leading comparison in \eqref{eq:limits} becomes an equality
+at \(b=\bc,\ \chi=3,\ a_1=1\). To determine the boundary for
+positive \(h\), we now take \(B=1+bh,\ k=h^3\) with \(b\) near
+\(\bc\). The three strict inequalities in \eqref{eq:signs} allow
+us to reduce the problem to an integral on an unperturbed orbit.
+
+\subsection{The largest possible intercept}
+
+For fixed \(h,b\) we regard \(d,\chi,a_1\) in \eqref{eq:normalized}
+as independent parameters. We first match the two branches by
+requiring both the slope and the limiting displacement to vanish.
+By Lemma~\ref{lem:asymptote} and \eqref{eq:limits}, for small
+\(h\) we can solve the following equations locally and uniformly.
+\begin{equation}\label{eq:match}
+ \Sigma=0\quad\text{for }\chi=\chi_*(d),\qquad
+ \mathcal D=0\quad\text{for }a_1=a_*(d,\chi).
+\end{equation}
+Here \(\chi\) is near \(3\), \(a_1\) near \(1\), and \(d\)
+near zero. The implicit derivatives in the two equations tend
+to the corresponding ones in \eqref{eq:limits} at \(h=d=0\).
+Write
+\begin{equation}\label{eq:Pstar}
+ P_*(h,b,d)=\Pi\big|_{\chi=\chi_*(d),\,a_1=a_*(d,\chi_*(d))},
+ \qquad \HH(h,b)=P_*(h,b,0).
+\end{equation}
+
+\begin{lemma}\label{lem:envelope}
+If three cycles occur along a sequence with \(b\to\bc\), then
+\(\HH(h,b)>0\) eventually.
+\end{lemma}
+
+\begin{proof}
+We first bound the intercept by its value at the matched
+parameters. We then use symmetry in \(d\) and the sign of the
+second derivative to locate the maximum at \(d=0\).
+
+\step{Step 1. An upper bound from \eqref{eq:match}.}
+Along the sequence \(\chi\to3,\ a_1\to1\) by
+Proposition~\ref{prop:signs} and Lemma~\ref{lem:barrier}.
+In this range \(\partial_\chi\Sigma>0\),
+\(\partial_{a_1}\mathcal D>0\) and
+\(\partial_{a_1}\Pi>0\) by \eqref{eq:limits} and
+Lemma~\ref{lem:asymptote}. Also \(\Pi\) on
+\(a_1=a_*(d,\chi)\) is strictly increasing in \(\chi\).
+Indeed \(\partial_\chi a_*\to0\), and the limiting derivative of
+this restriction is \(2\bc^{-3/2}\log2>0\).
+It follows from \eqref{eq:signs} that
+\[
+ \chi<\chi_*(d),\qquad a_1<a_*(d,\chi),\qquad
+ 0<\Pi<P_*(h,b,d).
+\]
+
+\step{Step 2. Evenness in \(d\).}
+With \(\chi,a_1\) fixed, changing the sign of \(d\) interchanges
+the two branches and changes the signs of \(a,\mu\). The regular
+transition becomes its inverse.
+Consequently \(\Sigma\) is unchanged, and the matching equality
+\(\Phi(\bar e_+)=\bar e_-\) is preserved.
+By uniqueness in \eqref{eq:match}, both matched parameters are
+even in \(d\). At these values the logarithm of the derivative of
+the regular transition changes sign. Its quotient by \(d\)
+therefore contributes the same amount to \(\Pi\).
+The two sums of integrals in \eqref{eq:DPi} are unchanged.
+Thus \(P_*(h,b,d)\) is even in \(d\).
+
+\step{Step 3. The second derivative at the limiting parameters.}
+We set \(h=0\) in the continuous extensions of
+Lemma~\ref{lem:asymptote}, keeping \(Q_0=b^{-3/2}\). The matching
+value of \(a_1\) is exactly \(1\). Indeed, for
+\(B=1,\ m=\mu=0,\ a=d\), equation \eqref{eq:f} reads
+\[
+ f_\ee=t(1-t)+\frac{\ee d u}{1-\ee d u}
+                              \big(\rho(t)^2-u^2\big).
+\]
+Thus both branches have speed \(\rho\) and the regular arc joins
+them. Differentiating at \(u=\rho\) gives the contribution from
+the regular arc and the local branches in \eqref{eq:DPi},
+\begin{equation}\label{eq:outerd}
+ -4\int_0^2\frac{\rho(t)}{1-d^2\rho(t)^2}\dl
+       =-4\pi-2\pi d^2+O(d^4).
+\end{equation}
+Here \(\int_0^2\rho^3\dd t/t=\pi/2\).
+
+To compute \(I_0\), we set \(z=dQ_0\) and first take \(z>0\).
+The equations \eqref{eq:auto} and \eqref{eq:g} reduce to
+\[
+ F_\ee(v)=1-v^2+\ee z(\chi v-v^3),\qquad
+ g_\ee(v)=\chi/v-3v .
+\]
+Writing \(x=v_+^*,\ y=v_-^*\), we obtain \(\chi=3xy\) from
+\(\Sigma=0\). We factor the cubics as
+\[
+ F_+(v)=z(x-v)(v+y)(v+W),\qquad F_-(v)=F_+(-v).
+\]
+If \(P=xy\), comparison of coefficients gives
+\begin{equation}\label{eq:cubic}
+ W=1/(zP),\qquad x-y=2zP^2,\qquad P+2z^2P^3=1.
+\end{equation}
+The numerator \(v[g_+(v)-g_+(x)]=3(x-v)(v+y)\)
+cancels two factors, and the negative branch has the analogous
+cancellation with \(x,y\) interchanged. Thus
+\begin{equation}\label{eq:innerd}
+ I_0=\frac3z\log\frac{1+zPx}{1-zPy}
+       =6-19z^2+O(z^4).
+\end{equation}
+For the expansion use \(P=1-2z^2+O(z^4)\) and
+\(x,y=\sqrt{P+z^2P^4}\mathbin{\pm}zP^2\).
+The sum is analytic and even.
+
+Combining \eqref{eq:outerd} and \eqref{eq:innerd} gives
+\[
+ P_*(0,b,d)=-4\pi+6Q_0-(2\pi+19Q_0^3)d^2+O(d^4).
+\]
+Lemma~\ref{lem:asymptote} and implicit differentiation in
+\eqref{eq:match} give convergence with two derivatives in \(d\).
+Hence \(P_*(h,b,d)\) has strictly negative second derivative
+in a fixed neighborhood of \(d=0\) for \(b\) close to \(\bc\)
+and \(h\) small. By evenness,
+\(\HH(h,b)\ge P_*(h,b,d)>0\), as required.
+\end{proof}
+
+\subsection{The scalar equation for the boundary}
+
+At \(d=0\) we can compute \(\HH\) using one quadratic polynomial.
+Define
+\begin{equation}\label{eq:S}
+ \begin{gathered}
+ S(t)=w_0^2+L_k t-N_k t^2,\qquad L_k=\frac{2(1-2k)}p,\qquad
+ N_k=\frac{1-k}{B},\\
+ T_*=\frac{L_k+\sqrt{L_k^2+4N_k w_0^2}}{2N_k},\qquad
+ A_k(t)=t(1-t)+k(1-t)^2.
+ \end{gathered}
+\end{equation}
+The common limiting squared speed is \(S\), since
+\(t S'/2=A_k-eS\) and \(S(0)=w_0^2\).
+To express the first variation, for arbitrary \(a_1,n_1\) set
+\begin{equation}\label{eq:psi}
+ \psi(t)=a_1 t+A_k(t)+n_1[-p(1-t)^2+2t(1-t)] .
+\end{equation}
+For the family \eqref{eq:normalized} at \(d=0\) this is the
+derivative of \(P(t)\) in \(d\), with
+\(n_1=(k-\chi w_0^2)/p\). This follows by differentiating
+\eqref{coeff} with \(\partial_d\eta=n_1(1-t)^2\).
+The first variations of \(A,\lambda(t)\) vanish.
+
+At \(d=0\) the first equation in \eqref{eq:match},
+\(\Sigma=0\), reduces to \(\chi=3B\). To impose the second
+equation, we take
+\begin{equation}\label{eq:balanceedge}
+ n_1=(k-3B w_0^2)/p,\qquad
+ \int_0^{T_*} t^{2e}[\psi(t)-B S(t)]\sqrt{S(t)}\dl=0 .
+\end{equation}
+The integral condition determines \(a_1\) uniquely. It is equivalent
+to \(\mathcal D=0\), as we see by integrating the first variation
+of \eqref{eq:Z} with factor \(t^{2e}\) along the entire arc
+as in Lemma~\ref{lem:asymptote}. With these choices we obtain
+\begin{equation}\label{eq:Hexplicit}
+ \HH(h,b)=6B Q_0+
+ 2\int_0^{T_*}\frac{\psi(t)-3B S(t)}{\sqrt{S(t)}}\dl .
+\end{equation}
+Indeed \(I_0=6B\) in \eqref{eq:SigmaI} since
+\(F_\ee=1-v^2,\ g_\ee=3B(1/v-v)\).
+The integrand in \eqref{eq:Hexplicit} after subtraction of the
+equilibrium value is regular at zero, since \(\psi(0)=3B w_0^2\).
+The right turn contributes an integrable square root singularity.
+Equation \eqref{eq:outer} gives the part of the integral beyond \(T\).
+
+\begin{proposition}\label{prop:edge}
+For sufficiently small \(h>0\) the equation
+\(\HH(h,b)=0\) has a unique solution \(b_*(h)\) in a fixed
+neighborhood of \(\bc\). There \(\HH(h,b)>0\) exactly when
+\(b<b_*(h)\), and
+\begin{equation}\label{eq:edge}
+ b_*(h)=\bc+\frac{17}{9}\bc^2 h+O(h^2).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+By \eqref{eq:limits} and the parameter regularity of
+Lemma~\ref{lem:asymptote}, \(\HH(h,b)\to-4\pi+6b^{-3/2}\)
+in \(C^1\) on a fixed compact interval about \(\bc\).
+Since the limiting function has a simple zero at \(\bc\) and
+is strictly decreasing with nonzero derivative there, we obtain
+existence, uniqueness and the asserted sign. The zero depends
+continuously on \(h>0\), since the integrals in
+\eqref{eq:balanceedge} and \eqref{eq:Hexplicit} are continuous
+there after the substitution \(t=T_* x\).
+
+To expand \(\HH\), we write
+\[
+ \psi-B S=2B w_0^2+q_1t-(p+2)n_1t^2,\qquad
+ M_j=\int_0^{T_*} t^{2e+j}\sqrt S\dl .
+\]
+Since \(w_0/e=Q_0\) stays bounded and
+\(\sqrt S\le w_0+C\sqrt t\), \(M_0=O(1)\).
+Also \(M_1\asymp1,\ M_2=O(1)\). Thus \(q_1=O(h^2)\)
+by \eqref{eq:balanceedge}, since \(n_1=O(h^2)\).
+In \eqref{eq:Hexplicit} this gives
+\[
+ \HH=6B Q_0-4B\int_0^{T_*}\frac{L_k-N_kt}{\sqrt S}\dd t
+                  +O(h^2).
+\]
+Using \(L_k-N_k t=(L_k+S')/2\) and completing the square yields
+\begin{align*}
+ \int_0^{T_*}\frac{L_k-N_k t}{\sqrt S}\dd t
+ &=\frac{L_k}{2\sqrt{N_k}}\left(\pi-
+       \arctan\frac{2\sqrt{N_k}\, w_0}{L_k}\right)-w_0\\
+ &=\frac{\pi\sqrt B}{p}-2w_0+O(h^3).
+\end{align*}
+All errors are uniform for \(b\) near \(\bc\).
+As \(w_0=h/\sqrt b\) and \(B=1+bh\), we obtain
+\begin{equation}\label{eq:expansion}
+ \HH(h,b)=6b^{-3/2}-4\pi+
+             h\left(\frac{14}{\sqrt b}+2\pi b\right)+O(h^2).
+\end{equation}
+The leading term has derivative \(-6\pi/\bc\) at \(\bc\).
+Substitution of its perturbed zero, using
+\(\bc^{3/2}=3/(2\pi)\), proves \eqref{eq:edge}.
+\end{proof}
+
+It follows that every sequence of three cycles in shrinking tubes
+as in Theorem~\ref{thm:transition} satisfies \(B<1+h b_*(h)\)
+eventually. Otherwise Proposition~\ref{prop:signs} would give a
+subsequence with \(b\to\bc\) and \(b\ge b_*(h)\), contradicting
+Lemma~\ref{lem:envelope} and Proposition~\ref{prop:edge}.
+
+\subsection{The depths of the three cycles at the limiting ratio}
+
+As \(b\) approaches \(\bc\) along a sequence with three cycles,
+the scaled depth in \eqref{exp:scale} must tend to infinity for
+each of them. The shallowest of the three cycles requires a
+separate estimate on the displacement.
+
+\begin{proposition}\label{prop:escape}
+Suppose three limit cycles occur along a sequence tending to
+\(X_1,\Gamma_1\) with \(b=(B-1)/h\to\bc\).
+For each of the three minima \(s\) one has
+\begin{equation}\label{eq:escape}
+ h\log(k/s)\longrightarrow+\infty .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Here \(\chi\to3,\ a_1\to1,\ Q_0\to2\pi/3\), so
+\(\Pi\to0\) by \eqref{eq:limits}. We first exclude bounded
+scaled depths for the chosen zeros of \(\LL\). We then compare
+the decrease and the possible subsequent increase of \(\Delta\)
+between the first two cycles.
+
+\step{Step 1. The sign of \(\LL\) at bounded scaled depths.}
+For every fixed \(Z>0\) we claim that
+\begin{equation}\label{eq:negcompact}
+ \limsup\LL/d<0\quad\text{if }s\to0,\quad h\log(k/s)\le Z.
+\end{equation}
+For these turns both arrivals in \eqref{eq:displacement}
+are defined eventually by \eqref{eq:barrier} and the argument
+for \eqref{eq:compact} in Lemma~\ref{lem:barrier}.
+For \(s\ge k\) the claim follows from \eqref{eq:shallow},
+\(\alpha J/d=O(w_0^2/\sqrt k)=o(1)\) and \eqref{eq:fourpi}.
+The speed comparisons used here follow from
+\(\alpha=O(d w_0^2)=o(\sqrt k)\).
+
+For \(s<k\), the contribution to \(\LL/d\) from \([k,T]\)
+and the regular arc tends to \(-4\pi\).
+Indeed on \([k,2k]\) the reciprocal speed integral in
+\(\dd t/t\) is \(O(1/\sqrt k)\) by
+\eqref{eq:short}--\eqref{eq:long}. The full constant term
+above \(k\) is \(O(w_0^2/\sqrt k)\), and the speed integral
+near zero is uniformly small by \eqref{eq:barrier} and
+\(w_0|\log k|\to0\). The terms with \(q(t)\) satisfy
+\eqref{eq:regsmall}. Below \(k\) we may replace
+\(H_\ee(t,u)\) by \(H_\ee(0,u)\) at a cost \(O(\sqrt k)\)
+in the integral by \eqref{eq:regsmall} and smoothness of
+\(G_\ee\). Since \(g_\ee\) is decreasing on the bounded range
+of \(u/w_0\) here, \eqref{eq:compare} gives
+\[
+ \LL/d\le-4\pi+Q_0\sume\int_0^{e\log(k/s)}
+              g_\ee(v_\ee^0(\xi))\dd\xi+o(1).
+\]
+The upper endpoint stays bounded by \((\bc+o(1))Z\).
+The autonomous speeds converge to
+\(v(\xi)=\sqrt{1-\exp(-2\xi)}\), with a uniform lower bound
+by a positive multiple of \(\sqrt\xi\) near zero, by separation
+in \eqref{eq:auto}. The limiting integrand on each branch is
+\(3(1/v-v)=3v'\). Hence the upper limit is at most
+\(-4\pi+4\pi v(\bc Z)<0\). This proves \eqref{eq:negcompact}.
+
+In particular the first chosen zero of \(\LL\) satisfies
+\eqref{eq:escape}. The last two listed cycles lie at least as
+deep, so they satisfy it as well.
+
+\step{Step 2. The shallowest cycle.}
+Suppose the first cycle has \(h\log(k/s)\le Z\) on a subsequence,
+for some fixed \(Z>0\). Write \(X(z)=\log(T/k)+z/h\).
+On \(X(Z)\le X\le X(Z+1)\),
+\begin{equation}\label{eq:escM}
+ M_-(T)\ge c_{17}k,\qquad
+ \bar e_- - e_-(X(Z))\le C w_0^2 .
+\end{equation}
+We estimate the exponent in \eqref{eq:MN} to obtain the
+first bound.
+On \([s,k]\), \(\int_s^k|\lambda(t)|\dl=O(1)\) and the
+remaining terms in the exponent are bounded in absolute integral
+by
+\[
+ C d\int_s^k\big((w_0^2+t)/u_-+u_-\big)\dl=O(d)
+\]
+using \eqref{eq:compare}, \eqref{eq:barrier} and boundedness
+of \(w_0/e\). At \(k\) the two negative-branch energies being
+compared in \eqref{eq:escM} are \(O(w_0^2)\).
+Above \(k\) the speed on this branch is bounded below by a
+constant times \(\sqrt t\) by \eqref{eq:long}, and bounded
+above by \(C(w_0+\sqrt t)\), also for the limiting branch.
+The absolute integral of \(f_{-,E}\) between the two solutions
+is therefore bounded on \([k,T]\), using
+\(e|\log k|=o(1)\) and \(w_0^2/\sqrt k=o(1)\).
+This proves both bounds by propagation from \(k\).
+
+By \eqref{eq:negcompact}, the displacement decreases from the
+first cycle to \(X(Z+1)\). On the interval in \eqref{eq:escM}
+alone the decrease is at least \(c_{18}dk/h=c_{18}d h^2\)
+by \eqref{eq:displacement}.
+Until the first chosen zero, \(\LL\) remains negative by the
+choice of that zero. From there up to the second cycle
+\(\LL/d\le\Pi=o(1)\) by the maximum estimate in the proof of
+Proposition~\ref{prop:signs}. Thus the increase in \(\Delta\) is at
+most \(o(d)(\bar e_- - e_-(X(Z)))=o(dh^2)\).
+This contradicts vanishing on the second cycle and proves
+\eqref{eq:escape}.
+\end{proof}
