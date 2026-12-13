@@ -28,7 +28,7 @@ def digest(data, filename):
 
 
 def member(filename):
-    info = ZipInfo(f"crossing-b1/{filename}", (2026, 12, 12, 0, 0, 0))
+    info = ZipInfo(f"quadratic-cyclicity-crossing-b1/{filename}", (2026, 12, 12, 0, 0, 0))
     info.create_system = 3
     info.compress_type = ZIP_DEFLATED
     info.external_attr = 0o100644 << 16

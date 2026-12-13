@@ -4,7 +4,7 @@
 
 Haibo Lu · Shanghai Institute of Technology
 
-[Read the paper (PDF, 37 pages)](crossing-b1/output/pdf/crossing.pdf) · [Download the reproduction ZIP](crossing-b1/output/reproduction.zip) · [Build and verification guide](crossing-b1/README.md)
+[Read the paper (PDF, 37 pages)](output/pdf/crossing.pdf) · [Download the reproduction ZIP](output/reproduction.zip) · [Build and verification guide](README.md)
 
 ## What the paper proves
 
@@ -23,12 +23,11 @@ Use a single coordinate system that stays valid at $B=1$. Label candidate orbits
 
 ## Reproduce the calculations
 
-The [source tree](crossing-b1/) contains LaTeX, vector figure generation, seven Python checks, and their expected output. With Python, the dependencies in [requirements.txt](crossing-b1/requirements.txt), GNU Make, latexmk, pdfLaTeX and Poppler installed, run:
+The [LaTeX source](crossing.tex) contains LaTeX, vector figure generation, seven Python checks, and their expected output. With Python, the dependencies in [requirements.txt](requirements.txt), GNU Make, latexmk, pdfLaTeX and Poppler installed, run:
 
 ```sh
-cd crossing-b1
 sha256sum -c SHA256SUMS
 make -j1 clean verify
 ```
 
-The build uses the LaTeX `geometry` package for the A4 layout. See the [verification notes](crossing-b1/checks/verification.md) for how the algebraic checks, rational witnesses and numerical diagnostics support the paper.
+The build uses the LaTeX `geometry` package for the A4 layout. See the [verification notes](checks/verification.md) for how the algebraic checks, rational witnesses and numerical diagnostics support the paper.
