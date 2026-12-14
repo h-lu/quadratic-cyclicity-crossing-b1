@@ -31,6 +31,9 @@ pages = bbox.findall(".//{*}page")
 if not pages:
     raise SystemExit("Could not find the PDF pages")
 for i, page in enumerate(pages, 1):
+    for side, mm in [("width", 210), ("height", 297)]:
+        if abs(float(page.get(side)) - mm*72/25.4) > 0.1:
+            raise SystemExit(f"Expected portrait A4 on page {i}")
     words = page.findall("{*}word")
     if not words:
         raise SystemExit(f"Empty page {i}")
@@ -43,5 +46,5 @@ for i, page in enumerate(pages, 1):
             if not 0 <= lo <= hi <= float(page.get(size)):
                 raise SystemExit(f"Clipped text on page {i}: {word.text}")
 
-print(f"PDF: {len(pages)} pages, {len(fonts)} embedded fonts, vector graphics.")
+print(f"PDF: {len(pages)} A4 pages, {len(fonts)} embedded fonts, vector graphics.")
 print("No TeX warnings or boxes outside the page. Layout also needs visual inspection.")

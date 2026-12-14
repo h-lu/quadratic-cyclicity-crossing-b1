@@ -1,6 +1,6 @@
 # Verification notes for the crossing paper
 
-The [paper](../output/pdf/crossing.pdf) contains the proofs of the three
+The [paper](../crossing.tex) contains the proofs of the three
 theorems. This note gives a way to check where their quantifiers enter,
 how the limiting operations are ordered, and which calculations can
 be repeated separately. These notes and the reproducible checks
@@ -8,8 +8,12 @@ are separate from the proofs in the paper.
 
 ## Scope of the statements
 
-For the classification see [Roussarie and Rousseau](https://doi.org/10.1090/mosc/248),
-[Figure 1 and Theorem 3.1](https://arxiv.org/pdf/1506.07104v1).
+For the classification see Figure 1 and Theorem 3.1 of
+[Roussarie and Rousseau](https://doi.org/10.1090/mosc/248).
+The [journal text at Math-Net.Ru](https://www.mathnet.ru/eng/mmo576)
+uses the original pagination, pp. 205–248. Theorems 1.1 and 3.3
+concern the boundary limit periodic set after blow-up. Theorem 1.2
+and Section 3.4 treat the whole saddle graphic.
 Set the unfolding parameters in their equations (3.1)–(3.4) to zero.
 In Section 2 of the present paper, take the zero level of (2.4) for
 $t>0$ and then take its closure in the disk. The two ends of the conic
@@ -24,6 +28,11 @@ $1<B_0<9/8$. The construction in Section 9.2 on the elliptic side
 concerns the joint limit $B\uparrow1$, $k/(1-B)^3\to0$ with $k>0$.
 For each fixed $B_0$ with $|B_0-1|<1/8$, Theorem 2(3) constructs at least two cycles
 with $B=B_0$ and $k=0$.
+On that scale Section 8.1 gives the uniform error (8.5) on compact
+subintervals of the stated range. Section 8.4 uses $3/4<p<5/4$,
+$p=2B_0-1$, in (8.16)–(8.17). Thus the same three test values work
+in the construction. Section 11 supplies the matching upper bound
+at each fixed $1<B_0<9/8$.
 
 For an upper bound, one can disprove the existence of a pair of open
 neighborhoods only by producing counterexamples with fields arbitrarily
@@ -49,6 +58,18 @@ Theorem 2(3) realizes two with the pair fixed. Theorem 1 allows the
 pair to vary.
 
 ## Analytical checks
+
+### Notation across sections
+
+| Where | Quantity to follow |
+| --- | --- |
+| Theorems 1–3 | $B_0$ locates the unperturbed center. The pair $(B,k)$ refers to (1.3)–(1.4). For $k>0$ the boundary uses $h=k^{1/3}$. The two-cycle construction uses a separate small $h$ with $\lvert k\rvert\le h^{10}$. |
+| Section 2 | $\eta(t)$ is the small root defining the turning curve $v=\eta(t)$. The constant $\eta$ in $U_\eta$ is the tube radius. The coefficient $P(t)$ enters (2.3), and $\mathcal P$ is the return map. |
+| Sections 3–5 | $n_0+1$ is the list length, including repetitions. $m$ in (1.3) is a field coefficient. The $m$ in [the derivative calculation](variation-bounds.md) abbreviates $m_*=M_*/V^2$ on one branch. |
+| Section 4 | $L=l/s$ is a ratio of heights. $H=M_X/M$ and $H_1$ in (4.13) concern variations at fixed height. $\mathcal L$ is the logarithm in (2.10). |
+| Sections 6–7 | $H_\epsilon$ in (6.7) is a branch integrand. $\mathcal H$ is the matched intercept at $d=0$ in (7.2), evaluated by (7.8)–(7.9). The product $\varpi=xy$ in (7.4)–(7.5) is called P in [edge_identities.py](edge_identities.py). |
+| Sections 7–10 | $L_k$ is the linear coefficient of $S$ in (7.6). $L_1(s)$ is the first variation of $\mathcal L$ in (8.4). The boundary $b_*(h)$ in Theorem 2 and the exit $b_{\rm out}(h)$ for (1.9) are different. |
+| Section 11 | In the second normalization $\nu$ is a coefficient of $\dot y$, $k=A(0)$ is local to this chart, and $L_0=\log(k/s)$ is used when $s/k\to0$ with $k>0$. |
 
 ### Whole orbits, multiplicities and the section
 
@@ -128,8 +149,9 @@ pair to vary.
 - In [Section 5](../sections/upper.tex), when $k\le C s$, (5.3)
   removes the nonintegrable differentiated endpoint by integration
   by parts. The derivative of the reciprocal-speed integral
-  dominates even close to a finite saddle. All possible zeros of
-  $\mathcal L_X$ are therefore at $s=o(k)$, with positive $\alpha$.
+  dominates even close to a finite saddle. In the interval $I$ of
+  Section 3, zeros of $\mathcal L_X$ therefore require $s=o(k)$
+  and eventually positive $\alpha$.
   Two such zeros, counted with multiplicity, contradict (4.4).
   This is the upper bound for all real perturbations at $1$.
 
@@ -178,7 +200,7 @@ boundary the matching at $s=0$ is performed with fixed $h>0$.
 The positive contribution $Q_0/2$ in (9.3) is needed for the
 initial test. After all four strict signs are secured the amplitude
 is taken small for that one pair, however close to the boundary.
-For $b\to-\infty$ the energy variable in (9.6) also allows turns
+For $b\to-\infty$ the energy variable $y$ defined in (9.4) allows turns
 much smaller than any power of the coefficients. The final
 subsequence argument in Section 9 gives the assertion for every
 sequence of pairs, including sequences alternating between regimes.
@@ -199,7 +221,7 @@ to zero. This interval would be missed by looking only at the
 limiting affine arc.
 
 [Section 11](../sections/right.tex) uses a different chart at a fixed
-$B_0>1$. The two weighted means in (11.3) and (11.4) differ by
+$1<B_0<9/8$. The two weighted means in (11.3) and (11.4) differ by
 $R_0(p_0-1)/(2(p_0+2))>0$. The gap and the available decay exponent
 both tend to zero at the critical value. This comparison gives the
 pointwise bound of two, even when the physical turns are on vastly
@@ -333,8 +355,19 @@ for the true exit or a proof of a cycle count at this $h$.
 
 ### Figures and document checks
 
-The [figure source](../figures/transition.py) produces two editable
-vector figures in TikZ. Figure 1 evaluates two analytic functions by
+The [figure source](../figures/transition.py) generates the introductory
+disks and both numbered figures in TikZ. Each disk shows (1.2) at one
+base value. Set $x=\tan a$ and multiply $(x,y,1)$ by $\cos^2 a$ to
+obtain $(X,Y,Z)$. The plotted coordinates are
+$(X,Y)/(Z+\sqrt{X^2+Y^2+Z^2})$, up to the radius of the drawing.
+This is stereographic projection of the normalized hemisphere from
+the south pole. At $a=\pm\pi/2$ the displayed point is $N$. The
+highlighted rim of the middle disk indicates the line of equilibria.
+The [parameter diagram](../figures/parameters.tex) is a schematic
+of (1.6). Its curved stroke illustrates the cubic contact in the
+$(B,k)$ axes. Use (7.8)–(7.9) for values of the actual boundary.
+
+Figure 1 evaluates two analytic functions by
 cubic Hermite interpolation in 64 subintervals. The interpolation
 remainder from the fourth derivative is checked separately from
 roundoff. Figure 2(a) uses double precision and 55 bisections on
@@ -355,7 +388,8 @@ limiting parabolas by polynomial segments with their exact endpoint
 slopes and indicates the direction of the connections. The open
 point in Figure 2(a) is not a cycle.
 
-The PDF checks use the final TeX log and Poppler to detect unresolved
+The PDF checks use the final TeX log and Poppler to check each page
+for portrait A4 dimensions and to detect unresolved
 references, font embedding problems, unexpected raster content and
 out-of-page text. The build fixes the PDF date and packages only
 the files explicitly listed in [make_kit.py](make_kit.py). All paths

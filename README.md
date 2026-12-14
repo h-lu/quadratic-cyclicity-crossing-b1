@@ -1,35 +1,69 @@
 # Cyclicity across a line of equilibria at infinity in quadratic systems
 
-**One quadratic family, three boundary graphics, and a sharp transition from three limit cycles to two.** This paper studies how the limit cycles born near the outer edge of a center's period annulus change when a parameter crosses $B=1$. At that value, the full equator of the Poincaré disk becomes a line of equilibria.
-
 Haibo Lu · Shanghai Institute of Technology
 
-[Read the paper (PDF, 37 pages)](output/pdf/crossing.pdf) · [Download the reproduction ZIP](output/reproduction.zip) · [Build and verification guide](README.md)
+**Revised 15 December 2026.** This directory is self-contained.
 
-**Cite this version:** Lu, H. (2026). *Cyclicity across a line of equilibria at infinity in quadratic systems* (v1). Zenodo. [10.5281/zenodo.25139914](https://doi.org/10.5281/zenodo.25139914).
+[Read the A4 paper (38 pages)](output/pdf/crossing.pdf) · [Download the reproduction archive](output/reproduction.zip) · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25139913)
+The manuscript is [crossing.tex](crossing.tex). It reads the same
+[TeX abstract](abstract.tex) that can be used separately. The
+[verification guide](checks/verification.md) connects the proofs with the
+computations and records their limits.
 
-## What the paper proves
+## Build from the source archive
 
-The quadratic center family is $\dot x=-y+B_0 x^2$, $\dot y=x(1+y)$. Its outer period-annulus boundary gives the elliptic graphic $I_{6b}^1$ for $1/2<B_0<1$, the critical graphic $DI_{2b}$ at $B_0=1$, and the saddle graphic $I_{14}^1$ for $B_0>1$.
+Run the commands from the directory containing this README, the Makefile
+and SHA256SUMS. The source archive supplies all the manuscript inputs.
+The PDF is distributed separately and is recreated by the build.
 
-| Result | What it means |
-| --- | --- |
-| **Uniform upper bound of three near the transition** | The same small coefficient and graphic neighborhoods can be used across $B_0=1$. The bound counts multiplicities under general small quadratic perturbations. At the critical graphic, three distinct cycles can occur in a single perturbed field. |
-| **Sharp bound of two at each fixed $1<B_0<9/8$** | When the right-hand base parameter is fixed, sufficiently small perturbations give at most two cycles near its marked graphic, and two can be attained. |
-| **A sharp two-parameter boundary** | When the normalized parameter $B$ and a second parameter $k$ move together, three cycles remain possible slightly to the right of $B=1$. The right boundary of that region satisfies $B-1\sim (3/(2\pi))^{2/3}k^{1/3}\approx 0.611\,k^{1/3}$. The paper determines the exact local maximum on both sides of the boundary. |
-| **Where the outermost cycle goes** | Along an explicit path through the transition, the inner two cycles persist. The outer cycle approaches a two-saddle loop involving infinity and disappears. The paper tracks its approach rate and stability. |
-
-## The common idea
-
-Use a single coordinate system that stays valid at $B=1$. Label candidate orbits by their smallest reciprocal height, $s=\min(1+y)^{-1}$. Starting at the corresponding turning point, follow the flow forward and backward to the same transverse section. The two arrivals match precisely when the trajectory closes. Estimates on this displacement and its derivatives, including through the long passage close to infinity, give a common way to count cycles across all three graphics. The same coordinate also tracks individual cycles as parameters change.
-
-## Reproduce the calculations
-
-The [LaTeX source](crossing.tex) contains LaTeX, vector figure generation, seven Python checks, and their expected output. With Python, the dependencies in [requirements.txt](requirements.txt), GNU Make, latexmk, pdfLaTeX and Poppler installed, run:
+Use Python 3 with the versions in [requirements.txt](requirements.txt),
+GNU Make, a TeX installation with latexmk, pdfLaTeX, amsart, Latin Modern,
+geometry, mathtools, microtype, TikZ and hyperref, and Poppler utilities
+(pdftotext, pdffonts and pdfimages). The commands also use sha256sum
+and cmp. Leave Python assertions enabled.
 
 ```sh
 sha256sum -c SHA256SUMS
 make -j1 clean verify
 ```
 
-The build uses the LaTeX `geometry` package for the A4 layout. See the [verification notes](checks/verification.md) for how the algebraic checks, rational witnesses and numerical diagnostics support the paper.
+The build generates the drawings, runs latexmk to resolve the references,
+checks the log and each A4 page, and writes `output/pdf/crossing.pdf`.
+The seven Python checks write `build/checks.txt`. Verification ends with a
+byte comparison against [checks/results.txt](checks/results.txt).
+The commands require no network access once the dependencies are installed.
+
+| Target | Result |
+| --- | --- |
+| `make pdf` | Generate the figures and compile and check the manuscript |
+| `make check` | Run the seven calculations |
+| `make verify` | Build and compare the transcript |
+| `make kit` | Verify, package the listed sources, and write both checksum files |
+
+Run `sha256sum -c output/SHA256SUMS` from this same directory when both
+the PDF and `output/reproduction.zip` are present. The ZIP contains the
+source tree and its own copy of SHA256SUMS. The build fixes the date for
+repeatability. Different TeX, font or compression versions can change the
+binary output. The reference environment uses Python 3.14.4, GNU Make 4.4.1,
+latexmk 4.87, pdfTeX 1.40.28 (TeX Live 2025) and Poppler 26.01.0.
+
+## Which count applies?
+
+For $\dot x=-y+B_0x^2$, $\dot y=x(1+y)$, the entire outer boundary of the
+period annulus meets the equator at one point. Its cyclicity under general
+real quadratic perturbations is three at $B_0=1$ and two at each fixed
+$1<B_0<9/8$. The upper bound of three holds uniformly near $1$, including
+on the elliptic side. The pointwise bound of two on the saddle side has
+no such uniform neighborhoods.
+
+Theorem 2 prescribes $(B,k)$ in the normalized perturbation and allows the
+remaining coefficients to vary. The maximum is two on both boundary branches,
+including $(1,0)$. The three-cycle region extends into $B>1$ with boundary
+$B-1\sim (3/(2\pi))^{2/3}k^{1/3}$ as $k\downarrow0$. Theorem 3 follows
+one particular family in which the outermost cycle disappears while the
+same parameter pair still admits three cycles in other fields.
+
+For the derivative estimates see [the calculation at a turn](checks/variation-bounds.md).
+For explicit examples see [the critical field](checks/witness.md) and
+[the fixed saddle field](checks/right-witness.md). The numerical integrations
+and drawings illustrate the analysis. The proofs are in the manuscript.

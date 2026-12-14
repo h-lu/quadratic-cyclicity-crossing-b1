@@ -1,0 +1,14 @@
+% Schematic only. The curved boundary starts with cubic contact
+% with k=0 in these axes. No values of b_*(h) are sampled here.
+\begin{tikzpicture}[>=stealth,font=\small,line cap=round]
+  \fill[blue!10!cyan!12]
+    (-2.45,0) -- (0,0) .. controls (1.04,0) and (2.08,0) ..
+    (3.12,2.15) -- (-2.45,2.15) -- cycle;
+  \draw[->,black!68] (-2.6,0) -- (3.36,0) node[right] {\(B\)};
+  \draw[->,black!68] (0,-.88) -- (0,2.38) node[above] {\(k\)};
+  \draw[blue!80!teal,line width=1.15pt] (-2.45,0) -- (0,0)
+    .. controls (1.04,0) and (2.08,0) .. (3.12,2.15);
+  \fill (0,0) circle[radius=1.8pt] node[below left] {\((1,0)\)};
+  \node at (-1.24,1.14) {\(n=3\)};
+  \node at (2.04,-.51) {\(n=2\)};
+\end{tikzpicture}

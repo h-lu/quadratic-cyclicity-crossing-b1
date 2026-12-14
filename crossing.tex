@@ -20,7 +20,9 @@
   \pdfglyphtounicode{hatwide}{0302}\pdfglyphtounicode{hatwider}{0302}
   \pdfglyphtounicode{hatwidest}{0302}
 \fi
-\hypersetup{pdfauthor={Haibo Lu},pdftitle={Cyclicity across a line of equilibria at infinity in quadratic systems}}
+\hypersetup{pdfauthor={Haibo Lu},
+  pdftitle={Cyclicity across a line of equilibria at infinity in quadratic systems},
+  pdfkeywords={Quadratic vector fields, limit cycles, cyclicity, period annulus, Poincare compactification}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -54,25 +56,13 @@
 \thanks{Haibo Lu, Shanghai Institute of Technology, Shanghai 201418, China.
 \href{mailto:luhaibo1985@gmail.com}{\nolinkurl{luhaibo1985@gmail.com}}.
 ORCID: \href{https://orcid.org/0009-0000-2717-5968}{0009-0000-2717-5968}.}
-\date{December 13, 2026}
+\subjclass[2020]{Primary 34C07. Secondary 37G15}
+\keywords{Quadratic vector fields, limit cycles, cyclicity, period annulus,
+Poincar\'e compactification}
+\date{December 15, 2026}
 \begin{document}
 \begin{abstract}
-How many limit cycles can bifurcate from the outer boundary of a
-quadratic center when a nilpotent singularity at infinity changes
-from elliptic to saddle type? At the critical value \(B_0=1\) the
-entire equator consists of equilibria. We prove that the complete
-graphic \(DI_{2b}\) has cyclicity three under arbitrary real quadratic
-perturbations. For each fixed \(1<B_0<9/8\) the saddle graphic
-\(I_{14}^1\) has cyclicity two. The bound of three holds uniformly
-across the transition, counting multiplicities. We compare two
-transition maps from a common turn to determine which normalized
-pairs \((B,k)\) admit three cycles. Near \((1,0)\) this region
-has two boundary branches, \(k=0,\ B\le1\) and a curve
-with \(B-1\sim(3/(2\pi))^{2/3}k^{1/3}\) as \(k\downarrow0\).
-The maximum at each boundary pair is two. In an explicit family,
-three hyperbolic cycles coexist with exponentially small minima
-of the reciprocal height. The outer cycle approaches a closed chain
-through two saddles at infinity while the other two persist.
+\input{abstract}
 \end{abstract}
 \maketitle
 \raggedbottom
@@ -88,11 +78,21 @@ through two saddles at infinity while the other two persist.
 \input{sections/attainment-edge}
 \input{sections/loss}
 \input{sections/right}
+\section*{Reproducibility}
+The accompanying source archive includes a guide to the estimates
+and calculations in \texttt{checks/verification.md}. The command
+\texttt{make verify} rebuilds the figures and paper and compares
+the output of seven checks with the supplied transcript. The guide
+distinguishes symbolic identities and rational inequalities from
+numerical diagnostics.
+
 \section*{Declaration of generative AI use}
-During the preparation of this manuscript, the author used OpenAI's
-GPT-6.3 Astra to assist with research, drafting, and revision. The author
-reviewed and edited the resulting material and takes full responsibility
-for the content of the manuscript.
+In preparing the original manuscript, the author used OpenAI's
+GPT-6.3 Astra to assist with research, drafting, and revision.
+The author reviewed and edited the resulting material. OpenAI's
+Codex assisted with checking references, editing the text, preparing
+diagrams, and running reproducibility checks for this revision.
+The author takes full responsibility for the content of the manuscript.
 
 \begin{thebibliography}{99}
 \raggedright
@@ -188,5 +188,24 @@ D.~Mar\'in and J.~Villadelprat,
 \emph{The cyclicity of hyperbolic hemicycles},
 J. Differential Equations \textbf{433} (2025), article~113281,
 \href{https://doi.org/10.1016/j.jde.2025.113281}{doi:10.1016/j.jde.2025.113281}.
+
+\bibitem{BL04}
+A.~Buic\u{a} and J.~Llibre,
+\emph{Averaging methods for finding periodic orbits via Brouwer degree},
+Bull. Sci. Math. \textbf{128} (2004), 7--22,
+\href{https://doi.org/10.1016/j.bulsci.2003.09.002}{doi:10.1016/j.bulsci.2003.09.002}.
+
+\bibitem{Huzak18}
+R.~Huzak,
+\emph{Cyclicity of degenerate graphic \(DF_{2a}\) of
+Dumortier--Roussarie--Rousseau program},
+Commun. Pure Appl. Anal. \textbf{17} (2018), 1305--1316,
+\href{https://doi.org/10.3934/cpaa.2018063}{doi:10.3934/cpaa.2018063}.
+
+\bibitem{Iliev98}
+I.~D.~Iliev,
+\emph{Perturbations of quadratic centers},
+Bull. Sci. Math. \textbf{122} (1998), 107--161,
+\href{https://doi.org/10.1016/S0007-4497(98)80080-8}{doi:10.1016/S0007-4497(98)80080-8}.
 \end{thebibliography}
 \end{document}

@@ -1,7 +1,7 @@
 # Checking the two differentiations at a turn
 
 This is an expanded calculation for Proposition 7 of the
-[paper](../output/pdf/crossing.pdf). Start from the bounds of Lemmas
+[paper](../sections/derivatives.tex). Start from the bounds of Lemmas
 8 and 9 for a single branch. The two cuts may be different.
 Hold the numerical cut $l=\delta V^2$ fixed when taking derivatives.
 Write

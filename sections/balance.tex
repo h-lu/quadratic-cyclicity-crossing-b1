@@ -7,7 +7,7 @@ we count cycles and zeros with multiplicity.
 
 Suppose that at least three cycles occur along the sequence of
 \secnum{sec:return}. For each field we select a finite list of
-\(m+1\ge3\) cycles in order of nondecreasing depth, repeating each
+\(n_0+1\ge3\) cycles in order of nondecreasing depth, repeating each
 depth at most as often as its multiplicity allows. To each
 consecutive pair we associate a zero \(X_i^*\) of \(\LL\).
 
@@ -20,11 +20,11 @@ to isolation.
 
 For two equal depths we take their common value. By
 \eqref{eq:displacement}, a zero of \(\Delta\) of order \(j\ge2\)
-is a zero of \(\LL\) of order \(j-1\). Thus the \(m\) chosen zeros
+is a zero of \(\LL\) of order \(j-1\). Thus the \(n_0\) chosen zeros
 of \(\LL\) respect their multiplicities. We use the same convention
 when applying Rolle's theorem to \(\LL\) and to \(\LL_X\). Write
 \[
- I=[X_1^*,X_m^*],\qquad k_+=\max(k,0).
+ I=[X_1^*,X_{n_0}^*],\qquad k_+=\max(k,0).
 \]
 The interval \(I\) may consist of a single point. All estimates on
 such intervals are uniform along the sequence. Equivalently, we
@@ -41,7 +41,7 @@ without assuming comparability of the speeds.
 
 \begin{lemma}\label{lem:small}
 At every chosen zero and throughout the interval from the first listed
-cycle to \(X_m^*\),
+cycle to \(X_{n_0}^*\),
 \begin{equation}\label{eq:small}
  |\alpha|=o(\sqrt{k_++s}),\qquad
  \alpha=o(D),\qquad \mu=o(D).
@@ -61,9 +61,9 @@ estimate, one has
 We begin at the deepest chosen zero, derive bounds for both
 speeds, and then compare \(\alpha\) and \(\mu\) with \(D\).
 
-\step{Step 1. Smallness of \(\alpha\) at \(X_m^*\).}
+\step{Step 1. Smallness of \(\alpha\) at \(X_{n_0}^*\).}
 Suppose that \(|\alpha|\ge c_4\sqrt{k_++s}\) along a
-subsequence at \(X_m^*\), for some \(c_4>0\). We choose
+subsequence at \(X_{n_0}^*\), for some \(c_4>0\). We choose
 \(t_0=C_4\alpha^2\) with \(C_4\) fixed large enough that
 \(t_0\ge4s\), and set \(L_0=\log(t_0/s)\).
 On \([s,t_0]\), \(A=O(\alpha^2)\) and
@@ -90,7 +90,7 @@ by Young's inequality. Integration gives
 \(u_\ee\le C(\sqrt t+|\alpha|(t/s)^{1/8})\), whose integral
 in \(\dd\tau\) is bounded. At the chosen zero,
 \eqref{eq:log} would now give \(|\alpha|J=o(|\alpha|J)\).
-This proves the first estimate in \eqref{eq:small} at \(X_m^*\),
+This proves the first estimate in \eqref{eq:small} at \(X_{n_0}^*\),
 hence at all smaller depths.
 
 \step{Step 2. Bounds for the speeds.}

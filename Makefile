@@ -7,7 +7,7 @@ export OPENBLAS_NUM_THREADS := 1
 export OMP_NUM_THREADS := 1
 export MKL_NUM_THREADS := 1
 export TZ := UTC
-export SOURCE_DATE_EPOCH := 1797033600
+export SOURCE_DATE_EPOCH := 1797292800
 export FORCE_SOURCE_DATE := 1
 
 all: pdf check
@@ -37,6 +37,6 @@ kit: verify
 
 # Only generated TeX and diagnostic intermediates are removed.
 clean:
-	rm -f build/transition.tex build/loss.tex build/crossing.aux build/crossing.fdb_latexmk \
+	rm -f build/graphics.tex build/transition.tex build/loss.tex build/crossing.aux build/crossing.fdb_latexmk \
 	  build/crossing.fls build/crossing.log build/crossing.out \
 	  build/crossing.pdf build/checks.txt

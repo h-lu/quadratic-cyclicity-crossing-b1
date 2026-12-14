@@ -22,21 +22,11 @@ The outer boundary of its period annulus in the Poincar\'e disk is
 \end{equation}
 where \(N\) is the point at infinity in the positive \(y\)-direction.
 The classification of Roussarie and Rousseau
-\cite[Figure~1(a), (b), (d) and Theorem~3.1]{RR} gives the following
-three graphics.
+\cite[Figure~1(a), (b), (d) and Theorem~3.1]{RR} gives three
+graphics. The disks show \(\Gamma_{B_0}\) for \(B_0=3/4,1,11/10\),
+respectively. The dot at the top of each disk marks \(N\).
 \begin{center}
-\vspace{.25\baselineskip}
-\renewcommand{\arraystretch}{1.26}
-\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}lcl@{}}
-\hline
-Parameter & Graphic \(\Gamma_{B_0}\) & Singularity at \(N\)\\
-\hline
-\(1/2<B_0<1\) & \(I_{6b}^1\) & Elliptic\\
-\(B_0=1\) & \(DI_{2b}\) & On a line of equilibria\\
-\(B_0>1\) & \(I_{14}^1\) & Saddle\\
-\hline
-\end{tabular*}
-\par\vspace{.25\baselineskip}
+\paperfigure{graphics}
 \end{center}
 At \(B_0=1\) the quadratic part is radial. Every point on the
 equator is then an equilibrium, but only \(N\) lies on \(\Gamma_1\).
@@ -67,55 +57,54 @@ on a regular analytic section. Analytic conjugacy preserves this
 order under a change of section. All counts are local to the marked
 graphic.
 
-At \(B_0=1\) we can see explicitly how the choice of limiting
-set affects the question. In the coordinates \(v=-x/(1+y)\),
-\(t=1/(1+y)\) of \secnum{sec:return}, the unperturbed equations
-are \(\dot v=1-t\), \(\dot t=v\). The bound of three in Bautin's
-theorem, for which \.Zo{\l}\k{a}dek \cite{Z94} gave an algebraic
-proof, concerns small cycles shrinking to the center \((0,1)\).
-Chicone and Jacobs \cite{CJ91} studied bifurcation from the ovals
-of quadratic isochronous centers under analytic one-parameter
-perturbations. Here the ovals are the circles \(v^2+(t-1)^2=q\)
-with \(0<q<1\). We count cycles approaching the circle \(q=1\),
-whose point of tangency with \(t=0\) corresponds to \(N\).
+\step{Sharp counts and the transition.}
+A single displacement function counts cycles near the complete
+graphic at all scales of approach to infinity. At \(B_0=1\) three
+distinct cycles can occur in a single perturbed field. On the
+elliptic side we obtain a uniform upper bound near \(1\), leaving
+the exact cyclicity at a fixed elliptic graphic undetermined.
 
-\step{Methods and neighboring graphics.}
-Dumortier, El Morsalani and Rousseau \cite{DEMR96} proved finite
-cyclicity for several elementary graphics with nonidentity return
-map. For a triple nilpotent point of saddle or elliptic type, Zhu
-and Rousseau \cite{ZR02} used a blow-up of the family to decompose
-the return map into regular transitions and Dulac maps. Their
-convex saddle criterion requires a return derivative different
-from one \cite[Table~I]{ZR02}. For each center in our table the
-return map is the identity. Rousseau, Shan and Zhu \cite{RSZ16}
-proved finite cyclicity for two other graphics through a triple
-nilpotent saddle, \(I_{12}^1\) and \(I_{13}^1\). Neither surrounds
-a center.
+\outlineentry{2}{Theorem 1. Sharp and uniform bounds}{main-statement}
+\begin{theorem}\label{thm:main}
+The cyclicity is three at \(B_0=1\) and two at every fixed
+\(1<B_0<9/8\). There are \(\eta_0,\xi,\eta>0\) such that,
+whenever \(|B_0-1|<\eta_0\) and \(\|Y-X_{B_0}\|<\xi\),
+the sum of multiplicities of the limit cycles of \(Y\) contained in
+\(U_\eta(\Gamma_{B_0})\) is at most three.
+At each fixed \(1<B_0<9/8\) the same sum is at most two for
+suitable radii \(\xi,\eta\) depending on \(B_0\).
+No pair of positive radii gives the bound of two on any interval
+\(1<B_0<1+\eta_1\) with \(\eta_1>0\).
+\end{theorem}
 
-On the elliptic side, a pp-graphic joins two parabolic sectors
-of the nilpotent point. Dumortier, Ilyashenko and Rousseau
-\cite{DIR02} developed smooth normal forms for analytic families
-near a saddle-node. One application concerns pp-graphics with
-an additional saddle-node. For a triple nilpotent elliptic
-point, Rousseau and Zhu \cite{RZ04} proved finite cyclicity of
-quadratic pp-graphics that do not surround a center. Roussarie and
-Rousseau \cite{RR08} then proved finiteness for four pp-graphics
-surrounding a center. Their count of two, up to a possible discrete
-exceptional set, applies to \(I_{6a}^1\). The elliptic member of
-\eqref{graphic} is \(I_{6b}^1\).
+The right endpoint \(9/8\) comes from the range of the
+two-cycle construction. In Sections~\ref{sec:variation}
+and~\ref{sec:comparable} we take \(|B_0-1|<1/8\), or equivalently
+\(3/4<2B_0-1<5/4\), to use common estimates for the first variation
+and the same three sign tests. For \(B_0>1\) in this range we
+combine that construction with the upper bound of
+Proposition~\ref{prop:right}. We make no claim about a change
+in cyclicity at \(9/8\).
 
-\step{The critical field and the blow-up of the family.}
-At \(B_0=1\) the translation \(Y=1+y\) puts \eqref{base} in
-the form \(\dot x=1-Y+x^2,\ \dot Y=xY\). This is the case
-\(c_0=0\) in Dumortier and Rousseau \cite[Section~2.2]{DR09},
-who gave a five-parameter quadratic unfolding for a line of
-equilibria at infinity. Their cyclicity analysis concerned
-\(DF_{1a}\) and \(DF_{2a}\), with a line of equilibria in the
-finite plane. The strip of hyperbolas studied by Art\'es,
-Dumortier and Llibre \cite{ADL09} belongs to \(DI_{2a}\).
-In \(DI_{2b}\) the affine part of the marked graphic is the
-parabola in \eqref{graphic}.
+\step{Which orbits give rise to the cycles?}
+At \(B_0=1\), \eqref{base} is the quadratic isochronous center
+\(S_2\) of \cite[Example~1, equation~(5.30)]{BL04}. In the
+coordinates \(v=-x/(1+y),\ t=1/(1+y)\) the equations become
+\(\dot v=1-t,\ \dot t=v\). Write \(q=v^2+(t-1)^2\).
+Bautin's bound of three, for which \.Zo{\l}\k{a}dek \cite{Z94}
+gave an algebraic proof, concerns cycles shrinking to the center
+\(q=0\). Chicone and Jacobs \cite{CJ91} showed that under analytic
+one-parameter quadratic perturbations at most two continuous families
+of limit cycles bifurcate from the ovals \(0<q<1\) of this center
+(see also Iliev \cite[p.~153]{Iliev98}).
 
+Here the limiting circle is \(q=1\). Its point of tangency with
+\(t=0\) represents \(N\). Even along a single analytic path of
+quadratic fields, three cycles can approach this circle together
+as their minimum values of \(t\) tend to zero
+(Theorem~\ref{thm:branches}(2) with \(b=0\)).
+
+\step{The complete graphic and its limits after blow-up.}
 Roussarie and Rousseau \cite[Theorem~3.1]{RR} placed all three
 graphics in \eqref{base} and gave separate normalizations for
 \(B_0=1\) and \(B_0\ne1\). The outer boundary of
@@ -133,10 +122,10 @@ points \(P_3,P_4\) of the blow-up. In their notation,
 \(\sigma_0=2(1-2a_0)=2(2B_0-1)\), since \(a_0=1-B_0\)
 \cite[Table~1 and Theorem~3.1(6)]{RR}. At \(B_0=1\) the exponent
 is two, and their integer case gives an upper bound of three
-\cite[Theorem~5.12]{RR}. For \(1<B_0<9/8\) the exponent lies
-strictly between \(2\) and \(5/2\), and their noninteger case
-gives an upper bound of two \cite[Appendix~II, application of
-Theorem~5.8]{RR}.
+\cite[Theorem~5.12]{RR}. For \(1<B_0<9/8\) we have
+\(2<\sigma_0<5/2\). The noninteger case of their calculation
+then gives an upper bound of two for the boundary set
+\cite[Appendix~II, Section~5.3, application of Theorem~5.8]{RR}.
 
 To deduce finite cyclicity of the complete graphic by this method,
 one must also control the other limits. Roussarie and Rousseau
@@ -146,27 +135,44 @@ the sharp count for \(I_{14}^1\) undetermined. For \(DI_{2b}\)
 and \(I_{6b}^1\) their finiteness result concerns the boundary set
 alone.
 
-\step{Sharp counts and the transition.}
-A single displacement function counts cycles near the complete
-graphic at all scales of approach to infinity. We prove that
-\(DI_{2b}\) has cyclicity three, with all three cycles realized
-simultaneously. The sharp bound of two at fixed \(1<B_0<9/8\)
-cannot hold uniformly as \(B_0\downarrow1\). The uniform bound
-of three extends to nearby \(I_{6b}^1\), without a claim of
-sharpness at a fixed elliptic graphic.
+\step{Methods and neighboring graphics.}
+Dumortier, El Morsalani and Rousseau \cite{DEMR96} proved finite
+cyclicity for several elementary graphics with nonidentity return
+map. For a triple nilpotent point of saddle or elliptic type, Zhu
+and Rousseau \cite{ZR02} used a blow-up of the family to decompose
+the return map into regular transitions and Dulac maps. Their
+criterion for a convex hh-graphic through a triple nilpotent
+saddle of codimension three requires a return derivative different
+from one \cite[Table~I and Theorem~5.4]{ZR02}. For each center
+in \eqref{base} the return map is the identity. Rousseau, Shan and Zhu \cite{RSZ16}
+proved finite cyclicity for two other graphics through a triple
+nilpotent saddle, \(I_{12}^1\) and \(I_{13}^1\). Neither surrounds
+a center.
 
-\outlineentry{2}{Theorem 1. Sharp and uniform bounds}{main-statement}
-\begin{theorem}\label{thm:main}
-The cyclicity is three at \(B_0=1\) and two at every fixed
-\(1<B_0<9/8\). There are \(\eta_0,\xi,\eta>0\) such that,
-whenever \(|B_0-1|<\eta_0\) and \(\|Y-X_{B_0}\|<\xi\),
-the sum of multiplicities of the limit cycles of \(Y\) contained in
-\(U_\eta(\Gamma_{B_0})\) is at most three.
-At each fixed \(1<B_0<9/8\) the same sum is at most two for
-suitable radii \(\xi,\eta\) depending on \(B_0\).
-No pair of positive radii gives the bound of two on any interval
-\(1<B_0<1+\eta_1\) with \(\eta_1>0\).
-\end{theorem}
+On the elliptic side, a pp-graphic joins two parabolic sectors
+of the nilpotent point. Dumortier, Ilyashenko and Rousseau
+\cite{DIR02} developed smooth normal forms for analytic families
+near a saddle-node. One application concerns pp-graphics with
+an additional saddle-node. For a triple nilpotent elliptic
+point, Rousseau and Zhu \cite{RZ04} proved finite cyclicity of
+quadratic pp-graphics that do not surround a center. Roussarie and
+Rousseau \cite{RR08} then proved finiteness for four pp-graphics
+surrounding a center. Their count of two, up to a possible discrete
+exceptional set, applies to \(I_{6a}^1\). The elliptic member of
+\eqref{graphic} is \(I_{6b}^1\).
+
+\step{Lines of equilibria.}
+At \(B_0=1\) the translation \(Y=1+y\) puts \eqref{base} in
+the form \(\dot x=1-Y+x^2,\ \dot Y=xY\). This is the case
+\(c_0=0\) in Dumortier and Rousseau \cite[Section~2.2]{DR09},
+who gave a five-parameter quadratic unfolding for a line of
+equilibria at infinity. Their cyclicity analysis concerned
+\(DF_{1a}\) and \(DF_{2a}\), with a line of equilibria in the
+finite plane. Huzak \cite{Huzak18} completed the proof of finite
+cyclicity for \(DF_{2a}\). The strip of hyperbolas studied by Art\'es,
+Dumortier and Llibre \cite{ADL09} belongs to \(DI_{2a}\).
+In \(DI_{2b}\) the affine part of the marked graphic is the
+parabola in \eqref{graphic}.
 
 \step{Prescribing two parameters.}
 How far into the saddle region can three cycles coexist?
@@ -211,11 +217,17 @@ allow the other coefficients to vary. For each cycle we record
 multiplicities we list the minimum of a cycle of multiplicity \(j\)
 exactly \(j\) times.
 
+For \(k>0\) write \(h=k^{1/3}\) and \(b=(B-1)/h\).
+The boundary of the three-cycle region for \(k>0\) is determined
+by a scalar function \(\HH(h,b)\). In Section~\ref{sec:scalar}
+we compute it from one-dimensional integrals along a single orbit
+at \(d=0\) using \eqref{eq:balanceedge}--\eqref{eq:Hexplicit}.
+For small \(h>0\) it has a unique zero in \(b\) near \(\bc\).
+
 \outlineentry{2}{Theorem 2. The maximum for prescribed parameters}{transition-statement}
 \begin{theorem}\label{thm:transition}
 There is a continuous function \(b_*(h)\) for small \(h>0\),
-given by the zero near \(\bc\) of \(\HH\) in
-\eqref{eq:Hexplicit}, with
+given by the zero near \(\bc\) of \(\HH(h,\cdot)\), with
 \begin{equation}\label{eq:boundary}
  b_*(h)=\bc+\tfrac{17}{9}\bc^2 h+O(h^2).
 \end{equation}
@@ -266,15 +278,28 @@ away from \(0\) and \(1\).
 \end{enumerate}
 \end{theorem}
 
-Near \((1,0)\) the relative boundary of the region \(n(B,k)=3\)
-has two branches. One is \(k=0,\ B\le1\). For each such \(B\),
-all sufficiently small \(k>0\) give \(n(B,k)=3\) since \(b_*(h)>0\).
-The branch in \(k>0\) is \(B=1+h b_*(h)\) with \(h=k^{1/3}\).
+\begin{center}
+\begin{minipage}{.43\linewidth}
+\centering
+\input{figures/parameters}
+\end{minipage}\hfill
+\begin{minipage}{.55\linewidth}
+The shaded region in this schematic diagram is the set of
+pairs admitting three cycles near \((1,0)\). Its two boundary
+branches are
+\[
+ k=0,\ B\le1
+ \quad\text{and}\quad
+ k=h^3,\ B=1+h b_*(h),\ h>0.
+\]
+Both have \(n(B,k)=2\) by the strict inequalities in
+\eqref{eq:number}. For each nearby \(B\le1\) all sufficiently
+small \(k>0\) give \(n(B,k)=3\) since \(b_*(h)>0\).
+\end{minipage}
+\end{center}
 
-The local maximum is two on both branches since the inequalities
-in \eqref{eq:number} are strict. At their common endpoint
-\((1,0)\), Theorem~\ref{thm:transition}(\ref{it:two}) realizes
-two cycles with \(B=1\) and \(k=0\) fixed. Theorem~\ref{thm:main}
+At the common endpoint \((1,0)\), Theorem~\ref{thm:transition}(\ref{it:two})
+realizes two cycles with the pair fixed. Theorem~\ref{thm:main}
 allows both parameters to vary and gives cyclicity three at \(X_1\).
 Since the linear term in \eqref{eq:boundary} is positive, the path
 \(B=1+\bc h,\ k=h^3\) lies in the three-cycle region for small \(h>0\).
@@ -358,8 +383,11 @@ maps must therefore agree somewhere.
 Retaining \(d x^2\) in \(\dot y\) changes the comparison of
 derivatives. The logarithm of their ratio now involves both an
 integral of the speed and a singular integral of its reciprocal.
-We estimate both integrals
-for arbitrarily long passages near infinity. In the only range
+For arbitrarily long passages near infinity, we split each
+integral at a height chosen separately on each branch. Below it
+we differentiate at fixed \(\log(t/s)\) to keep the turn at zero
+in this variable. Above it we differentiate at fixed \(t\) to
+retain the variation of the energy with the depth. In the only range
 where the logarithm can have an interior maximum between its zeros,
 we prove strict concavity in the depth \(\log(T/s)\).
 
@@ -372,23 +400,51 @@ of the logarithm can change sign twice on the scale
 displacement yield three crossings for a single field.
 
 \step{Organization.}
-Section~\ref{sec:return} relates zeros of the displacement to
-first returns. In Section~\ref{sec:balance} we use a cycle and
-a critical point of the displacement to constrain the coefficients.
-The derivative estimates in Sections~\ref{sec:derivatives}
-and~\ref{sec:upper} then bound the total multiplicity by three.
-Section~\ref{sec:scale} gives the leading restriction
-\eqref{limit:bound}, which we sharpen to \eqref{eq:number} in
-Section~\ref{sec:edge}. The constructions in
-Sections~\ref{sec:realization} and~\ref{sec:rates} attain these
-bounds. Section~\ref{sec:loss} follows the cycles of
-Theorem~\ref{thm:branches} up to the connection at infinity.
-In Section~\ref{sec:right} we prove strict monotonicity for a fixed
-base field on the saddle side and complete the proof of
-Theorem~\ref{thm:main}.
+In \secnum{sec:return} we use the depth \(X=\log(T/s)\) to
+compare the arrival energies. Their difference \(\Delta\) vanishes
+on cycles, and the logarithm \(\LL\) of the derivative ratio
+vanishes at critical points of \(\Delta\) by \eqref{eq:displacement}.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llp{.60\linewidth}@{}}
+\hline
+Result & Sections & Main steps \\
+\hline
+Theorem~\ref{thm:main}, upper bounds
+ & \ref{sec:balance}--\ref{sec:upper}, \ref{sec:right}
+ & Proposition~\ref{prop:derivatives} and Lemma~\ref{lem:shallow} control
+   \(\LL_X\) on complementary ranges in Proposition~\ref{prop:upper}.
+   Proposition~\ref{prop:right} treats a fixed saddle.\\
+Theorem~\ref{thm:transition}(1)
+ & \ref{sec:scale}--\ref{sec:edge}
+ & The asymptote in Lemma~\ref{lem:asymptote} gives the signs in
+   Proposition~\ref{prop:signs}. Lemma~\ref{lem:envelope} and
+   Propositions~\ref{prop:edge}--\ref{prop:escape} locate the boundary and the cycles.\\
+Theorem~\ref{thm:transition}(2)--(3)
+ & \ref{sec:realization}--\ref{sec:rates}
+ & Lemmas~\ref{lem:error}--\ref{lem:profile} and the sign tests give the
+   lower bounds. Section~\ref{sec:rates} covers the two limiting regimes.\\
+Theorem~\ref{thm:branches}
+ & \ref{sec:loss}
+ & We combine Theorem~\ref{thm:transition} with the sign tests for both families.
+   Lemma~\ref{lem:lossslope} locates the loss of the outer cycle in \eqref{eq:selected}.\\
+Theorem~\ref{thm:main}, sharpness
+ & \ref{sec:right}
+ & The example \eqref{eq:rational} and Theorem~\ref{thm:transition}(2)--(3)
+   give sharpness and rule out a uniform bound of two.\\
+\hline
+\end{tabular*}
+\end{center}
 
 \step{Conventions and notation.}
 We write \(p=2B-1,\ r=1-B,\ R=(p+1)/p\), so \(p+2r=1\).
+The speed and reciprocal speed enter through \(K\) and \(J\)
+in \eqref{eq:log}. For fixed parameters in Lemma~\ref{lem:asymptote},
+\(\mathcal D\) is the limit of \(\Delta/d\) as \(X\to\infty\).
+The asymptote of \(\LL/d\) has slope \(w_0\Sigma\) and intercept
+\(\Pi\) in \eqref{eq:asymptote}.
+
 For positive functions, \(f\asymp g\) means that both ratios are
 bounded. Unless otherwise specified, limits in the upper bounds
 are taken along sequences approaching the critical field with all

@@ -1,11 +1,11 @@
-"""Generate both vector figures of the crossing paper from its formulas.
+"""Generate the disk views and both numbered figures from their formulas.
 
 Run from the paper directory. Figure 1 uses cubic Hermite interpolation
 on 64 subintervals, evaluating the functions and slopes in double
 precision. Figure 2 uses bracketed zeros of a limiting function and
 two exact parabolic arcs. No ODE integration is used.
 """
-from math import atan, atanh, exp, log1p, pi, sqrt
+from math import atan, atanh, cos, exp, log1p, pi, sin, sqrt
 from pathlib import Path
 
 output = Path("build/transition.tex")
@@ -245,3 +245,39 @@ text(5.09, 0, "$w/w_0$")
 commands.extend([r"\end{scope}", r"\end{tikzpicture}"])
 output.write_text("\n".join(commands)+"\n")
 print("Wrote", output, "from the limiting zeros and the two parabolic arcs.")
+
+# The introductory disks show (1.2) on the upper hemisphere, projected
+# stereographically from its south pole. For x = tan(a), multiply the
+# homogeneous coordinates (x, y, 1) by cos(a)**2 before projecting.
+output = Path("build/graphics.tex")
+commands[:] = [commands[0]]
+examples = [
+    (3/4, r"$1/2<B_0<1$", r"$I_{6b}^1$", "Elliptic point"),
+    (1, r"$B_0=1$", r"$DI_{2b}$", "Line of equilibria"),
+    (11/10, r"$B_0>1$", r"$I_{14}^1$", "Saddle point"),
+]
+for i, (base, interval, name, kind) in enumerate(examples):
+    commands.append(fr"\begin{{scope}}[xshift={4.75*i}cm]")
+    rim = "orange!70!red,line width=1pt" if base == 1 else "black!60,thin"
+    draw("(0,0) circle[radius=1.06cm]", rim)
+    arc = []
+    for j in range(193):
+        angle = pi*(j/192-0.5)
+        c, s = cos(angle), sin(angle)
+        X, Y, Z = s*c, ((2*base-1)*s*s-c*c/base)/2, c*c
+        scale = 1/(Z+sqrt(X*X+Y*Y+Z*Z))
+        x, y = scale*X, scale*Y
+        if j in (0, 192):
+            assert abs(x)+abs(y-1) < 1e-14
+            x, y = 0, 1
+        else:
+            assert x*x+y*y < 1
+        arc.append(fmt(1.06*x, 1.06*y))
+    draw(" --\n".join(arc), f"{blue},line width=1pt")
+    commands.append(r"\fill (0,1.06) circle[radius=1.7pt];")
+    text(0, 1.42, interval)
+    text(0, -1.43, name+r"\enspace "+kind)
+    commands.append(r"\end{scope}")
+commands.append(r"\end{tikzpicture}")
+output.write_text("\n".join(commands)+"\n")
+print("Wrote", output, "from the marked parabolas.")
