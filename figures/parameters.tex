@@ -1,14 +1,39 @@
-% Schematic only. The curved boundary starts with cubic contact
-% with k=0 in these axes. No values of b_*(h) are sampled here.
-\begin{tikzpicture}[>=stealth,font=\small,line cap=round]
-  \fill[blue!10!cyan!12]
-    (-2.45,0) -- (0,0) .. controls (1.04,0) and (2.08,0) ..
-    (3.12,2.15) -- (-2.45,2.15) -- cycle;
-  \draw[->,black!68] (-2.6,0) -- (3.36,0) node[right] {\(B\)};
-  \draw[->,black!68] (0,-.88) -- (0,2.38) node[above] {\(k\)};
-  \draw[blue!80!teal,line width=1.15pt] (-2.45,0) -- (0,0)
-    .. controls (1.04,0) and (2.08,0) .. (3.12,2.15);
-  \fill (0,0) circle[radius=1.8pt] node[below left] {\((1,0)\)};
-  \node at (-1.24,1.14) {\(n=3\)};
-  \node at (2.04,-.51) {\(n=2\)};
+% Two views of the same schematic boundary. With 0 <= u <= 1,
+% use h proportional to u and B-1 proportional to .88 u + .12 u^2.
+% The cubic Bezier segments are exact for this illustrative profile.
+% The coefficients set the drawing scale only. No roots are sampled.
+\begin{tikzpicture}[font=\small,>=stealth,line cap=round,
+  axis/.style={->,black!75,thin},
+  edgecurve/.style={blue!70!teal,line width=1.1pt},
+  patharrow/.style={->,orange!65!red!65!black,line width=1pt},
+  pathlabel/.style={text=orange!65!red!52!black,font=\footnotesize}]
+  % Left: k is proportional to u^3. The width arrow is at u=.8.
+  \fill[cyan!11] (-2.20,0) rectangle (0,2.55);
+  \fill[cyan!23] (0,0) .. controls (.9856,0) and (2.1056,0)
+     .. (3.36,2.55) -- (0,2.55) -- cycle;
+  \draw[axis] (-2.36,0) -- (3.94,0) node[right] {\(B\)};
+  \draw[axis] (0,-.77) -- (0,2.85) node[above] {\(k\)};
+  \draw[edgecurve] (-2.20,0) -- (0,0) .. controls (.9856,0) and
+     (2.1056,0) .. (3.36,2.55);
+  \draw[<->,black!85] (0,1.3056) -- (2.623488,1.3056)
+     node[midway,above] {\(h b_*(h)\)};
+  \fill (0,0) circle[radius=1.6pt] node[below left] {\((1,0)\)};
+  \node at (-1.10,1.30) {\(n=3\)};
+  \node at (2.68,-.39) {\(n=2\)};
+  \begin{scope}[xshift=6.35cm]
+    % Right: h >= 0 and B >= 1. Both paths point toward smaller h.
+    \fill[cyan!23] (0,0) .. controls (1.85,.748) and (3.70,1.598)
+       .. (5.55,2.55) -- (5.55,0) -- cycle;
+    \draw[axis] (0,0) -- (6.05,0) node[right] {\(h\)};
+    \draw[axis] (0,0) -- (0,2.85) node[above] {\(B-1\)};
+    \draw[edgecurve] (0,0) .. controls (1.85,.748) and (3.70,1.598)
+       .. (5.55,2.55) node[pos=.65,above,sloped] {\(h b_*(h)\)};
+    \node at (1.18,2.08) {\(n=2\)};
+    \node at (4.57,1.32) {\(n=3\)};
+    \draw[patharrow] (2.10,1.07) -- (.18,1.07)
+       node[midway,above,pathlabel] {fixed \(B>1\)};
+    \draw[patharrow] (5.55,.73466) -- (.32,.04236);
+    \node[pathlabel,rotate=7.54] at (4.10,.275) {\(B=1+h/5\)};
+    \fill (0,0) circle[radius=1.6pt] node[below left] {\(0\)};
+  \end{scope}
 \end{tikzpicture}

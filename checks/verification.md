@@ -48,9 +48,14 @@ shrink independently.
 | Theorem 2 | Prescribed pairs $(B,k)$ in the coordinates (1.3)–(1.4) | One coefficient neighborhood and one tube at $1$ for the piecewise bound. For every sequence tending to $(1,0)$, choose fields attaining that bound for all sufficiently late pairs. The fields converge to $X_1$ and the cycles to $\Gamma_1$ |
 | Theorem 3 | All coefficients follow the specified analytic families | An exact count in one moving tube of fixed radius. In (1.11), first hold $h>0$ fixed and let $b$ increase to its exit value, then consider the behavior of the exponent as $h\downarrow0$ |
 
-In particular a field selected to realize three at $B=1+bh>1$ varies
-with $h$ and approaches $X_1$. Its existence is compatible with the
-pointwise bound of two at each fixed $1<B_0<9/8$.
+To check the example after Theorem 1, take $b=1/5$ in (1.9).
+By (1.10) and Theorem 3(2), $1/5<b_{\rm out}(h)<1/4$ for small
+$h>0$. The last sentence of Theorem 3 gives convergence to the
+moving field and graphic at $B_0(h)=1+h/5$. The two radii for the
+pointwise upper bound may depend on that base value. In contrast,
+both $b=1/5$ and $b=1/4$ lie below $b_*(h)$ by (1.5), so
+Theorem 2(2) permits three cycles for either choice of $b$ when
+the remaining coefficients are free.
 
 Near $(1,0)$ the region $n(B,k)=3$ has boundary branches $k=0,\ B\le1$
 and $k=h^3>0,\ B=1+h b_*(h)$. Both give $n=2$. At the common endpoint,
@@ -363,9 +368,14 @@ $(X,Y)/(Z+\sqrt{X^2+Y^2+Z^2})$, up to the radius of the drawing.
 This is stereographic projection of the normalized hemisphere from
 the south pole. At $a=\pm\pi/2$ the displayed point is $N$. The
 highlighted rim of the middle disk indicates the line of equilibria.
-The [parameter diagram](../figures/parameters.tex) is a schematic
-of (1.6). Its curved stroke illustrates the cubic contact in the
-$(B,k)$ axes. Use (7.8)–(7.9) for values of the actual boundary.
+The two [parameter diagrams](../figures/parameters.tex) illustrate
+(1.6). On the left, for $k>0$ the horizontal segment has length
+$h b_*(h)$ in $B$, where $h=k^{1/3}$. On the right the vertical
+coordinate is $B-1$ and the horizontal coordinate is $h$.
+The arrows follow a fixed $B>1$ and the path $B=1+h/5$.
+Both drawings use the same schematic boundary profile with a positive
+linear and quadratic term in $h$. The scales are arbitrary. Use
+(7.8)–(7.9) to compute the actual boundary.
 
 Figure 1 evaluates two analytic functions by
 cubic Hermite interpolation in 64 subintervals. The interpolation

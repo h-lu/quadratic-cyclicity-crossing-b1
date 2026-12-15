@@ -1,15 +1,6 @@
 \section{The change in cyclicity}\label{sec:intro}
 
-The finiteness part of Hilbert's sixteenth problem for quadratic
-vector fields asks for a uniform bound on the number of limit
-cycles. Dumortier, Roussarie and Rousseau \cite{DRR94} reduced
-this problem to proving finite cyclicity for a list of 121 graphics
-\cite[Section~1]{RR}. Three entries occur in a single family of
-centers. In each case the outer boundary of the period annulus
-meets the equator at just one point.
-
-For \(B_0>1/2\) consider the center at the origin of the quadratic
-vector field
+For \(B_0>1/2\) consider the center at the origin of the quadratic field
 \begin{equation}\label{base}
  X_{B_0}\qquad
  \dot x=-y+B_0x^2,\qquad \dot y=x(1+y).
@@ -21,16 +12,21 @@ The outer boundary of its period annulus in the Poincar\'e disk is
    \cup\{N\},
 \end{equation}
 where \(N\) is the point at infinity in the positive \(y\)-direction.
-The classification of Roussarie and Rousseau
-\cite[Figure~1(a), (b), (d) and Theorem~3.1]{RR} gives three
-graphics. The disks show \(\Gamma_{B_0}\) for \(B_0=3/4,1,11/10\),
-respectively. The dot at the top of each disk marks \(N\).
+As \(B_0\) passes through \(1\), the singularity at \(N\) changes
+from elliptic to saddle type. At \(B_0=1\) the quadratic part is
+radial. Every point of the equator is then an equilibrium, and
+only \(N\) belongs to \(\Gamma_1\).
+
+In their approach to Hilbert's sixteenth problem, Dumortier,
+Roussarie and Rousseau \cite{DRR94} reduced the question of a uniform
+bound on the number of limit cycles of quadratic fields to finite
+cyclicity for 121 graphics \cite[Section~1]{RR}. Three occur in \eqref{graphic}
+\cite[Figure~1(a), (b), (d) and Theorem~3.1]{RR}.
+The disks show \(\Gamma_{B_0}\) for \(B_0=3/4,1,11/10\),
+respectively. The dot marks \(N\).
 \begin{center}
 \paperfigure{graphics}
 \end{center}
-At \(B_0=1\) the quadratic part is radial. Every point on the
-equator is then an equilibrium, but only \(N\) lies on \(\Gamma_1\).
-What bound on cyclicity holds uniformly across this transition?
 
 \step{Local cyclicity.}
 We identify the plane with the open upper hemisphere by mapping
@@ -57,12 +53,10 @@ on a regular analytic section. Analytic conjugacy preserves this
 order under a change of section. All counts are local to the marked
 graphic.
 
-\step{Sharp counts and the transition.}
-A single displacement function counts cycles near the complete
-graphic at all scales of approach to infinity. At \(B_0=1\) three
-distinct cycles can occur in a single perturbed field. On the
-elliptic side we obtain a uniform upper bound near \(1\), leaving
-the exact cyclicity at a fixed elliptic graphic undetermined.
+\step{Fixed and moving boundaries.}
+At each fixed \(1<B_0<9/8\) we can choose the coefficient radius
+\(\xi\) and the tube radius \(\eta\) so that at most two cycles
+occur. Can we choose these radii uniformly as \(B_0\downarrow1\)?
 
 \outlineentry{2}{Theorem 1. Sharp and uniform bounds}{main-statement}
 \begin{theorem}\label{thm:main}
@@ -77,6 +71,21 @@ No pair of positive radii gives the bound of two on any interval
 \(1<B_0<1+\eta_1\) with \(\eta_1>0\).
 \end{theorem}
 
+For example, take \(B_0(h)=1+h/5\). In Theorem~\ref{thm:branches}(2)
+we exhibit, for all sufficiently small \(h>0\), a perturbation
+\(Y_h\) of \(X_{B_0(h)}\) with three distinct limit cycles
+\(\gamma_1(h),\gamma_2(h),\gamma_3(h)\) such that
+\[
+ \|Y_h-X_{B_0(h)}\|\longrightarrow0,\qquad
+ \max_{1\le i\le3}d_H\bigl(\gamma_i(h),\Gamma_{B_0(h)}\bigr)
+     \longrightarrow0
+ \qquad (h\downarrow0).
+\]
+Thus for any fixed \(\xi,\eta>0\), eventually \(Y_h\) is within
+\(\xi\) of \(X_{B_0(h)}\) and all three cycles are in the
+\(\eta\)-tube of \(\Gamma_{B_0(h)}\). To obtain the bound of two,
+we first fix \(1<B_0<9/8\) and then choose both radii.
+
 The right endpoint \(9/8\) comes from the range of the
 two-cycle construction. In Sections~\ref{sec:variation}
 and~\ref{sec:comparable} we take \(|B_0-1|<1/8\), or equivalently
@@ -84,7 +93,224 @@ and~\ref{sec:comparable} we take \(|B_0-1|<1/8\), or equivalently
 and the same three sign tests. For \(B_0>1\) in this range we
 combine that construction with the upper bound of
 Proposition~\ref{prop:right}. We make no claim about a change
-in cyclicity at \(9/8\).
+in cyclicity at \(9/8\). On the elliptic side the exact cyclicity at a
+fixed \(B_0\) remains undetermined here.
+
+\step{How far into the saddle region can three cycles coexist?}
+To locate the transition we use the normalization of Roussarie
+and Rousseau near \(X_1\),
+\begin{equation}\label{slice}
+ \begin{aligned}
+ \dot x&=-y+Bx^2+m y^2+a x,\\
+ \dot y&=x(1+y)+d x^2+\mu y^2 .
+ \end{aligned}
+\end{equation}
+In the notation of \cite[(3.3)]{RR},
+\(B=1+\mu_0,\ m=\mu_2,\ \mu=\mu_3,\ a=\mu_5,\ d=\mu_4+\mu_5\).
+In \secnum{sec:return} we show that \eqref{slice} represents all
+sufficiently small quadratic perturbations of \(X_1\).
+The base value \(B_0\) specifies the unperturbed field in
+Theorem~\ref{thm:main}. Even when \(B_0\) is fixed, the coefficient
+\(B\) of \(x^2\) in the normalized perturbation may vary.
+
+Let \(v_0\) be the small solution of \(v_0-dv_0^2=\mu\)
+and set
+\begin{equation}\label{def:k}
+ k=\frac{-m-Bv_0^2}{1-2d v_0},\qquad
+ \bc=\left(\frac{3}{2\pi}\right)^{2/3}.
+\end{equation}
+To interpret \(k\), let \(t=(1+y)^{-1}\) be the reciprocal height.
+At a turn near \(N\), the acceleration of \(t\) has the
+sign of \(k+(1+o(1))t\).
+For \(k>0\) the minimum \(s=\min_\gamma t\) can therefore be
+arbitrarily small compared with \(k\).
+
+Even with \(B,k\) prescribed we can still choose \(a,d,\mu\)
+near zero and recover \(m\) from \eqref{def:k}. For instance,
+varying \(a\) alone leaves \(k\) unchanged. Thus \(k\) describes
+the turn, while \(\|Y-X_{B_0}\|\) measures the size of the
+perturbation.
+
+We write \(n(B,k)\) for the maximum number of cycles near
+\(\Gamma_1\) over these choices of the remaining coefficients.
+One coefficient neighborhood and one tube suffice for the upper
+bound. To show sharpness we prescribe any sequence of pairs tending
+to \((1,0)\) and attain the maximum for all sufficiently late pairs.
+When counting with multiplicities we list the minimum of a cycle of
+multiplicity \(j\) exactly \(j\) times.
+
+For \(k>0\) write \(h=k^{1/3}\) and \(b=(B-1)/h\).
+The boundary of the three-cycle region for \(k>0\) is determined
+by a scalar function \(\HH(h,b)\). In Section~\ref{sec:scalar}
+we compute it from one-dimensional integrals along a single orbit
+at \(d=0\) using \eqref{eq:balanceedge}--\eqref{eq:Hexplicit}.
+For small \(h>0\) it has a unique zero in \(b\) near \(\bc\).
+
+\outlineentry{2}{Theorem 2. The maximum for prescribed parameters}{transition-statement}
+\begin{theorem}\label{thm:transition}
+There is a continuous function \(b_*(h)\) for small \(h>0\),
+given by the zero near \(\bc\) of \(\HH(h,\cdot)\), with
+\begin{equation}\label{eq:boundary}
+ b_*(h)=\bc+\tfrac{17}{9}\bc^2 h+O(h^2).
+\end{equation}
+For \((B,k)\) near \((1,0)\) put
+\begin{equation}\label{eq:number}
+ n(B,k)=
+ \begin{cases}
+ 3,& k>0,\quad B<1+k^{1/3} b_*(k^{1/3}),\\
+ 2,& \text{otherwise}.
+ \end{cases}
+\end{equation}
+\begin{enumerate}
+\item\label{it:necessary}
+For some coefficient neighborhood of \(X_1\) and some tube
+about \(\Gamma_1\), every field \eqref{slice} in that neighborhood
+has at most \(n(B,k)\) limit cycles contained in the tube,
+counted with multiplicities.
+Along any sequence of such fields tending to \(X_1\) with
+three cycles counted with multiplicities in shrinking tubes
+about \(\Gamma_1\), \(k>0\) eventually, the smallest minimum of
+\(t\) is \(o(k)\), and
+\begin{equation}\label{limit:bound}
+ \limsup (B-1)/k^{1/3}\le\bc .
+\end{equation}
+If the quotient in \eqref{limit:bound} has positive lower limit,
+the second smallest minimum is also \(o(k)\). If the quotient
+tends to \(\bc\), all three
+minima \(s\) satisfy \(k^{1/3}\log(k/s)\to+\infty\).
+\item\label{it:three}
+For every sequence \((B,k)\to(1,0)\) there are, for all sufficiently
+late pairs, fields tending to \(X_1\) with the prescribed pair
+and \(n(B,k)\) distinct limit cycles in the tube of
+part~\textup{(\ref{it:necessary})}. The maximum of their
+Hausdorff distances to \(\Gamma_1\) tends to zero.
+For each fixed \(b<\bc\), along \(k=h^3,\ B=1+bh\)
+the three cycles can be chosen with minima
+\begin{equation}\label{exp:scale}
+ s=k\exp(-z/h)
+\end{equation}
+with the three \(z\)'s in disjoint compact subintervals of
+\((0,\infty)\).
+\item\label{it:two}
+For each fixed \(B_0\) with \(|B_0-1|<1/8\) there are fields
+with \(B=B_0,\ k=0\) tending to \(X_{B_0}\), each with at least two
+distinct limit cycles converging to \(\Gamma_{B_0}\).
+For these two cycles the ratio of the smaller minimum to the larger stays bounded
+away from \(0\) and \(1\).
+\end{enumerate}
+\end{theorem}
+
+\step{The width of the three-cycle region.}
+At each sufficiently small \(k>0\), the part of the region
+\(n(B,k)=3\) on the saddle side is the interval
+\[
+  0<B-1<h b_*(h),\qquad
+  h b_*(h)\sim \bc k^{1/3}\quad (h=k^{1/3}\downarrow0).
+\]
+The shaded region in the left diagram has \(n=3\). On the right
+we plot the portion with \(B>1\) in the variables \(h,B-1\).
+The arrows point toward smaller \(h\). Both diagrams are schematic.
+\begin{center}
+\input{figures/parameters}
+\end{center}
+For fixed \(B>1\) near \(1\), eventually \(B-1>h b_*(h)\), so
+\(n=2\). The path \(B=1+h/5\) stays in the three-cycle region
+for all sufficiently small \(h>0\), as does every path \(B=1+bh\)
+with fixed \(0<b<\bc\).
+
+Even the path \(b=\bc\) lies inside, since the linear term in
+\eqref{eq:boundary} is positive. What changes is the location of the
+cycles. For fixed \(0<b<\bc\) we can keep the three values of
+\(z=h\log(k/s)\) bounded and separated in \eqref{exp:scale}.
+For \(b=\bc\) all three must tend to infinity along any sequence
+as in Theorem~\ref{thm:transition}(\ref{it:necessary}).
+
+The strict inequalities in \eqref{eq:number} give \(n=2\) on
+both boundary branches
+\[
+ k=0,\ B\le1
+ \qquad\text{and}\qquad
+ k=h^3,\ B=1+h b_*(h),\ h>0.
+\]
+In particular, the maximum at the fixed pair \((1,0)\) is two by
+parts~(\ref{it:necessary}) and~(\ref{it:two}) of
+Theorem~\ref{thm:transition}. In Theorem~\ref{thm:main} the pair
+can vary, and three cycles can approach \(\Gamma_1\).
+
+\step{Cycles along prescribed families.}
+We now specify all the coefficients and follow individual cycles.
+In the first family \(k=0\), and \(h\) is an independent small
+parameter. Two cycles persist across \(B=1\).
+In the second family \(k=h^3\). We increase \(b\) at fixed \(h>0\)
+until the outermost of three cycles disappears. For this family
+put \(p=2B-1\) and use \eqref{slice} with
+\begin{equation}\label{eq:selected}
+ \begin{gathered}
+ B=1+bh,\qquad k=h^3,\qquad d=h^{10},\\
+ a=d\left(\frac1p-\frac{33}{5}h^2\right),\qquad
+ v_0=d\,\frac{h^3-7h^2}{p},\\
+ m=-k(1-2dv_0)-Bv_0^2,\qquad \mu=v_0-dv_0^2.
+ \end{gathered}
+\end{equation}
+Let \(b_\dagger=V_\dagger^{-2}\), where \(V_\dagger\) is the
+unique zero in \((2,\sqrt5)\) of
+\begin{equation}\label{eq:polyloss}
+ P_\dagger(V)=\frac{2\pi}{5}-2\pi V^2+7V^3-V^5 .
+\end{equation}
+In particular \(1/5<b_\dagger<1/4<\bc\).
+We order the cycles by decreasing minimum of \(t\), from the
+innermost to the outermost.
+
+\outlineentry{2}{Theorem 3. Persistence and loss of cycles}{branches-statement}
+\begin{theorem}\label{thm:branches}
+There are \(\delta,\eta,h_0>0\) such that for \(0<h<h_0\)
+the following counts hold in the \(\eta\)-tube of \(\Gamma_B\).
+\begin{enumerate}
+\item There is a family with \(k=0\), real analytic in \((B,h)\)
+for \(|B-1|<\delta\) and \(0<h<h_0\), having exactly two cycles,
+attracting and repelling in that order, with minima comparable
+to \(h\).
+\item For \(-1/32\le b\le 3/10\) the family \eqref{eq:selected}
+has an attracting and a repelling cycle throughout the interval.
+There is exactly one further cycle for \(b<b_{\rm out}(h)\)
+and none for \(b\ge b_{\rm out}(h)\).
+Here \(b_{\rm out}(h)\) is real analytic for \(h>0\) small and
+tends to \(b_\dagger\) as \(h\downarrow0\). The additional
+cycle is attracting and has the smallest minimum. At fixed \(h\), as \(b\) increases
+to \(b_{\rm out}(h)\), it converges to a closed chain formed by
+two saddles at infinity, an equatorial connection and an affine
+connection. Its return derivative tends to zero and its minimum
+satisfies
+\begin{equation}\label{eq:powerloss}
+ s\sim C_h(b_{\rm out}(h)-b)^{1/\nu_h},\qquad
+ C_h,\nu_h>0,\qquad \lim_{h\downarrow0}\nu_h/h=2b_\dagger .
+\end{equation}
+\end{enumerate}
+All these cycles are hyperbolic and their minima are real analytic
+in the parameters where they exist. In both families the fields
+and cycles approach \(X_B,\Gamma_B\) uniformly as \(h\downarrow0\).
+\end{theorem}
+
+The values \(b=1/5\) and \(b=1/4\) illustrate the distinction
+between the two thresholds. For all sufficiently small \(h>0\),
+\[
+  1/5 < b_{\rm out}(h) < 1/4 < b_*(h),
+\]
+since \(b_{\rm out}(h)\to b_\dagger\) and \(b_*(h)\to\bc\).
+At \(b=1/5\), \eqref{eq:selected} gives the field \(Y_h\) described
+after Theorem~\ref{thm:main}, with three cycles approaching
+\(\Gamma_{1+h/5}\).
+At \(b=1/4\) only the inner two remain in \eqref{eq:selected},
+although by Theorem~\ref{thm:transition}(\ref{it:three}) we can
+still obtain three cycles at the same pair \((B,k)=(1+h/4,h^3)\)
+by choosing the remaining coefficients differently.
+
+The two saddles in the limiting chain occur at fixed \(h>0\).
+For comparison, Mar\'in and Villadelprat \cite[Theorem~B]{MVhem}
+study the cyclicity of each of two hyperbolic hemicycles surrounding
+distinct quadratic centers. There the unperturbed graphic already
+contains two saddles at infinity, joined by a straight line in
+the plane and half the equator.
 
 \step{Which orbits give rise to the cycles?}
 At \(B_0=1\), \eqref{base} is the quadratic isochronous center
@@ -174,202 +400,15 @@ Dumortier and Llibre \cite{ADL09} belongs to \(DI_{2a}\).
 In \(DI_{2b}\) the affine part of the marked graphic is the
 parabola in \eqref{graphic}.
 
-\step{Prescribing two parameters.}
-How far into the saddle region can three cycles coexist?
-The base value \(B_0\) in Theorem~\ref{thm:main} specifies the
-center about which we perturb. To locate the transition we
-follow two parameters of the normalized field, the coefficient
-\(B\) and a quantity \(k\) governing turns near infinity.
-
-The choice of coordinates matters here. In coordinates
+\step{The two normalizations.}
+In coordinates
 \((u,w)=(-y,x)\), \eqref{base} belongs to the Loud family
 \(\dot u=w(u-1)\), \(\dot w=u+D_0u^2+F_0w^2\) with
 \((D_0,F_0)=(0,B_0)\). The versality statement for the unfolding
 in Mar\'in and Villadelprat \cite[Section~6, equation~(21)]{MVsep}
 assumes \(F_0\ne1\). At \(B_0=1\) the normalization used in
 \secnum{sec:right} to eliminate the \(x^2\) term from \(\dot y\)
-loses rank. We keep this term throughout the transition by using
-the critical normalization of Roussarie and Rousseau,
-\begin{equation}\label{slice}
- \begin{aligned}
- \dot x&=-y+Bx^2+m y^2+a x,\\
- \dot y&=x(1+y)+d x^2+\mu y^2 .
- \end{aligned}
-\end{equation}
-In the notation of \cite[(3.3)]{RR},
-\(B=1+\mu_0,\ m=\mu_2,\ \mu=\mu_3,\ a=\mu_5,\ d=\mu_4+\mu_5\).
-The normalization in \secnum{sec:return} shows that this family
-represents all sufficiently small quadratic perturbations of
-\(X_1\). Let \(v_0\) be the small solution of \(v_0-dv_0^2=\mu\)
-and set
-\begin{equation}\label{def:k}
- k=\frac{-m-Bv_0^2}{1-2d v_0},\qquad
- \bc=\left(\frac{3}{2\pi}\right)^{2/3}.
-\end{equation}
-The role of \(k\) is most apparent in the reciprocal height
-\(t=(1+y)^{-1}\). At a turn near \(t=0\), the acceleration of \(t\)
-has the sign of \(k+(1+o(1))t\). For \(k>0\) a turn can therefore
-occur at a value of \(t\) arbitrarily small compared with \(k\).
-
-We prescribe \((B,k)\) in \eqref{slice} and \eqref{def:k} and
-allow the other coefficients to vary. For each cycle we record
-\(s=\min_\gamma t\) in these coordinates. When counting with
-multiplicities we list the minimum of a cycle of multiplicity \(j\)
-exactly \(j\) times.
-
-For \(k>0\) write \(h=k^{1/3}\) and \(b=(B-1)/h\).
-The boundary of the three-cycle region for \(k>0\) is determined
-by a scalar function \(\HH(h,b)\). In Section~\ref{sec:scalar}
-we compute it from one-dimensional integrals along a single orbit
-at \(d=0\) using \eqref{eq:balanceedge}--\eqref{eq:Hexplicit}.
-For small \(h>0\) it has a unique zero in \(b\) near \(\bc\).
-
-\outlineentry{2}{Theorem 2. The maximum for prescribed parameters}{transition-statement}
-\begin{theorem}\label{thm:transition}
-There is a continuous function \(b_*(h)\) for small \(h>0\),
-given by the zero near \(\bc\) of \(\HH(h,\cdot)\), with
-\begin{equation}\label{eq:boundary}
- b_*(h)=\bc+\tfrac{17}{9}\bc^2 h+O(h^2).
-\end{equation}
-For \((B,k)\) near \((1,0)\) put
-\begin{equation}\label{eq:number}
- n(B,k)=
- \begin{cases}
- 3,& k>0,\quad B<1+k^{1/3} b_*(k^{1/3}),\\
- 2,& \text{otherwise}.
- \end{cases}
-\end{equation}
-\begin{enumerate}
-\item\label{it:necessary}
-For some coefficient neighborhood of \(X_1\) and some tube
-about \(\Gamma_1\), every field \eqref{slice} in that neighborhood
-has at most \(n(B,k)\) limit cycles contained in the tube,
-counted with multiplicities.
-Along any sequence of such fields tending to \(X_1\) with
-three cycles counted with multiplicities in shrinking tubes
-about \(\Gamma_1\), \(k>0\) eventually, the smallest minimum of
-\(t\) is \(o(k)\), and
-\begin{equation}\label{limit:bound}
- \limsup (B-1)/k^{1/3}\le\bc .
-\end{equation}
-If the quotient in \eqref{limit:bound} has positive lower limit,
-the second smallest minimum is also \(o(k)\). If the quotient
-tends to \(\bc\), all three
-minima \(s\) satisfy \(k^{1/3}\log(k/s)\to+\infty\).
-\item\label{it:three}
-For every sequence \((B,k)\to(1,0)\) there are, for all sufficiently
-late pairs, fields tending to \(X_1\) with the prescribed pair
-and \(n(B,k)\) distinct limit cycles in the tube of
-part~\textup{(\ref{it:necessary})}. The maximum of their
-Hausdorff distances to \(\Gamma_1\) tends to zero.
-For each fixed \(b<\bc\), along \(k=h^3,\ B=1+bh\)
-the three cycles can be chosen with minima
-\begin{equation}\label{exp:scale}
- s=k\exp(-z/h)
-\end{equation}
-with the three \(z\)'s in disjoint compact subintervals of
-\((0,\infty)\).
-\item\label{it:two}
-For each fixed \(B_0\) with \(|B_0-1|<1/8\) there are fields
-with \(B=B_0,\ k=0\) tending to \(X_{B_0}\), each with at least two
-distinct limit cycles converging to \(\Gamma_{B_0}\).
-For these two cycles the ratio of the smaller minimum to the larger stays bounded
-away from \(0\) and \(1\).
-\end{enumerate}
-\end{theorem}
-
-\begin{center}
-\begin{minipage}{.43\linewidth}
-\centering
-\input{figures/parameters}
-\end{minipage}\hfill
-\begin{minipage}{.55\linewidth}
-The shaded region in this schematic diagram is the set of
-pairs admitting three cycles near \((1,0)\). Its two boundary
-branches are
-\[
- k=0,\ B\le1
- \quad\text{and}\quad
- k=h^3,\ B=1+h b_*(h),\ h>0.
-\]
-Both have \(n(B,k)=2\) by the strict inequalities in
-\eqref{eq:number}. For each nearby \(B\le1\) all sufficiently
-small \(k>0\) give \(n(B,k)=3\) since \(b_*(h)>0\).
-\end{minipage}
-\end{center}
-
-At the common endpoint \((1,0)\), Theorem~\ref{thm:transition}(\ref{it:two})
-realizes two cycles with the pair fixed. Theorem~\ref{thm:main}
-allows both parameters to vary and gives cyclicity three at \(X_1\).
-Since the linear term in \eqref{eq:boundary} is positive, the path
-\(B=1+\bc h,\ k=h^3\) lies in the three-cycle region for small \(h>0\).
-
-\step{Cycles along prescribed families.}
-In Theorem~\ref{thm:transition} we maximize over the remaining
-coefficients. We now prescribe them as well and follow the
-individual cycles. Along one family two cycles persist
-across \(B=1\). Along a second family we locate the loss of the
-outermost of three cycles.
-
-For the second family put \(p=2B-1\) and use \eqref{slice} with
-\begin{equation}\label{eq:selected}
- \begin{gathered}
- B=1+bh,\qquad k=h^3,\qquad d=h^{10},\\
- a=d\left(\frac1p-\frac{33}{5}h^2\right),\qquad
- v_0=d\,\frac{h^3-7h^2}{p},\\
- m=-k(1-2dv_0)-Bv_0^2,\qquad \mu=v_0-dv_0^2.
- \end{gathered}
-\end{equation}
-Let \(b_\dagger=V_\dagger^{-2}\), where \(V_\dagger\) is the
-unique zero in \((2,\sqrt5)\) of
-\begin{equation}\label{eq:polyloss}
- P_\dagger(V)=\frac{2\pi}{5}-2\pi V^2+7V^3-V^5 .
-\end{equation}
-In particular \(1/5<b_\dagger<1/4<\bc\).
-We order the cycles by decreasing minimum of \(t\), from the
-innermost to the outermost.
-
-\outlineentry{2}{Theorem 3. Persistence and loss of cycles}{branches-statement}
-\begin{theorem}\label{thm:branches}
-There are \(\delta,\eta,h_0>0\) such that for \(0<h<h_0\)
-the following counts hold in the \(\eta\)-tube of \(\Gamma_B\).
-\begin{enumerate}
-\item There is a family with \(k=0\), real analytic in \((B,h)\)
-for \(|B-1|<\delta\) and \(0<h<h_0\), having exactly two cycles,
-attracting and repelling in that order, with minima comparable
-to \(h\).
-\item For \(-1/32\le b\le 3/10\) the family \eqref{eq:selected}
-has an attracting and a repelling cycle throughout the interval.
-There is exactly one further cycle for \(b<b_{\rm out}(h)\)
-and none for \(b\ge b_{\rm out}(h)\).
-Here \(b_{\rm out}(h)\) is real analytic for \(h>0\) small and
-tends to \(b_\dagger\) as \(h\downarrow0\). The additional
-cycle is attracting and has the smallest minimum. At fixed \(h\), as \(b\) increases
-to \(b_{\rm out}(h)\), it converges to a closed chain formed by
-two saddles at infinity, an equatorial connection and an affine
-connection. Its return derivative tends to zero and its minimum
-satisfies
-\begin{equation}\label{eq:powerloss}
- s\sim C_h(b_{\rm out}(h)-b)^{1/\nu_h},\qquad
- C_h,\nu_h>0,\qquad \lim_{h\downarrow0}\nu_h/h=2b_\dagger .
-\end{equation}
-\end{enumerate}
-All these cycles are hyperbolic and their minima are real analytic
-in the parameters where they exist. In both families the fields
-and cycles approach \(X_B,\Gamma_B\) uniformly as \(h\downarrow0\).
-\end{theorem}
-
-Since \(b_\dagger<\bc\), we have \(b_{\rm out}(h)<b_*(h)\) for
-small \(h>0\). When the outer cycle of \eqref{eq:selected}
-disappears, the same pair \((B,k)\) still admits three cycles
-for other choices of the remaining coefficients.
-
-The two saddles in the limiting chain occur at fixed \(h>0\).
-For comparison, Mar\'in and Villadelprat \cite[Theorem~B]{MVhem}
-study the cyclicity of each of two hyperbolic hemicycles surrounding
-distinct quadratic centers. There the unperturbed graphic already
-contains two saddles at infinity, joined by a straight line in
-the plane and half the equator.
+loses rank. We therefore retain \(d x^2\) in \eqref{slice}.
 
 \step{Idea of the proof.}
 We use the minimum of \(t\) as a coordinate on a section. From
@@ -391,13 +430,23 @@ retain the variation of the energy with the depth. In the only range
 where the logarithm can have an interior maximum between its zeros,
 we prove strict concavity in the depth \(\log(T/s)\).
 
-On the saddle side the speed can approach a positive equilibrium
-of the equation on the equator. The slope and intercept of the
-asymptote to the logarithm then bound its maximum even as the
-depth tends to infinity. For fixed \(b<\bc\), the first variation
-of the logarithm can change sign twice on the scale
-\eqref{exp:scale}. The resulting minimum and maximum of the
-displacement yield three crossings for a single field.
+Why does the width scale as \(k^{1/3}\)? Consider a sequence as in
+Theorem~\ref{thm:transition}(\ref{it:necessary}) with three cycles and
+\((B-1)/h\) bounded below by a positive constant. In the equation on
+the equator the speed scale is \(w_0=\sqrt{k/(B-1)}\).
+Comparing the contributions to the logarithm from the finite part
+of the orbit and the passage near infinity, we obtain in the proof
+of Proposition~\ref{prop:signs}
+\[
+  4\pi\le 6Q_0+o(1),\qquad
+  Q_0=\frac{w_0}{B-1}=\left(\frac{h}{B-1}\right)^{3/2}.
+\]
+This gives \eqref{limit:bound}. Near equality we use
+\(\HH(h,b)\) to locate the exact boundary. For fixed \(b<\bc\)
+we can arrange two sign changes of the first variation of the
+logarithm on the scale \eqref{exp:scale}. The resulting minimum
+and maximum of the displacement yield three crossings for a single
+field.
 
 \step{Organization.}
 In \secnum{sec:return} we use the depth \(X=\log(T/s)\) to

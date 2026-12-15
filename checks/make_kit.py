@@ -29,7 +29,7 @@ def digest(data, filename):
 
 
 def member(filename):
-    info = ZipInfo(f"quadratic-cyclicity-crossing-b1-candidate/{filename}",
+    info = ZipInfo(f"quadratic-cyclicity-crossing-b1-revision/{filename}",
                    (2026, 12, 15, 0, 0, 0))
     info.create_system = 3
     info.compress_type = ZIP_DEFLATED
